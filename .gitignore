@@ -13,3 +13,8 @@ __pycache__/
 
 # Office 임시파일
 ~$*
+
+# 분석 실행 중 설치되는 로컬 패키지 및 캐시
+**/.Rlibrary/
+**/.python_packages/
+**/.matplotlib/
