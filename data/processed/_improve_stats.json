@@ -1,0 +1,371 @@
+{
+  "kspo": {
+    "files": [
+      "eventInfoListAjax_202412.json",
+      "eventInfoListAjax_202501.json",
+      "eventInfoListAjax_202502.json",
+      "eventInfoListAjax_202503.json",
+      "eventInfoListAjax_202504.json",
+      "eventInfoListAjax_202505.json",
+      "eventInfoListAjax_202506.json",
+      "eventInfoListAjax_202507.json",
+      "eventInfoListAjax_202508.json",
+      "eventInfoListAjax_202509.json",
+      "eventInfoListAjax_202510.json",
+      "eventInfoListAjax_202511.json",
+      "eventInfoListAjax_202512.json"
+    ],
+    "raw_rows": 165,
+    "unique_evt": 141,
+    "collected_at": "2026-12-06T13:21:24",
+    "events_overlapping_2025": 125,
+    "long_run_events": 7,
+    "del_yn": {
+      "N": 125
+    },
+    "event_date_rows": 293,
+    "date_basis": {
+      "explicit_date_in_time_text": 231,
+      "begin_or_end_date": 47,
+      "weekday_schedule_in_time_text": 15
+    },
+    "start_time_found": 280
+  },
+  "concert_match": {
+    "concerts": 105,
+    "matched": 105,
+    "unmatched": [],
+    "comparable_venue_codes": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "06"
+    ]
+  },
+  "parser_check": {
+    "n_675_event_dates": 219,
+    "n_official_event_dates": 218,
+    "both": 215,
+    "only_675": 4,
+    "only_official": 3,
+    "only_official_examples": [
+      [
+        4963,
+        "2025-06-13"
+      ],
+      [
+        4964,
+        "2025-05-09"
+      ],
+      [
+        4977,
+        "2025-06-21"
+      ]
+    ],
+    "only_675_examples": [
+      [
+        4934,
+        "2025-02-21"
+      ],
+      [
+        4963,
+        "2025-06-14"
+      ],
+      [
+        5004,
+        "2025-09-13"
+      ],
+      [
+        5004,
+        "2025-09-14"
+      ]
+    ]
+  },
+  "concerts_enhanced": {
+    "rows": 251,
+    "venue_filled": 251,
+    "start_time_filled": 237,
+    "sessions_date_listed_in_official": 246
+  },
+  "concerts_daily_enhanced": {
+    "rows": 365,
+    "status_original": {
+      "no_concert_full_coverage": 183,
+      "concert_recorded": 136,
+      "unknown_partial_coverage": 46
+    },
+    "status_enhanced": {
+      "no_concert_full_coverage": 183,
+      "concert_recorded": 136,
+      "unknown_partial_coverage": 34,
+      "concert_confirmed_official_schedule": 12
+    },
+    "changed_dates": [
+      "2025-11-14",
+      "2025-11-21",
+      "2025-11-22",
+      "2025-11-28",
+      "2025-11-29",
+      "2025-11-30",
+      "2025-12-13",
+      "2025-12-21",
+      "2025-12-25",
+      "2025-12-26",
+      "2025-12-27",
+      "2025-12-28"
+    ],
+    "still_unknown": [
+      "2025-01-06",
+      "2025-01-07",
+      "2025-03-11",
+      "2025-04-30",
+      "2025-06-30",
+      "2025-07-31",
+      "2025-09-02",
+      "2025-09-04",
+      "2025-09-16",
+      "2025-09-30",
+      "2025-11-11",
+      "2025-11-12",
+      "2025-11-17",
+      "2025-11-18",
+      "2025-11-19",
+      "2025-11-20",
+      "2025-11-24",
+      "2025-11-25",
+      "2025-11-26",
+      "2025-11-27",
+      "2025-12-08",
+      "2025-12-09",
+      "2025-12-10",
+      "2025-12-11",
+      "2025-12-15",
+      "2025-12-16",
+      "2025-12-17",
+      "2025-12-18",
+      "2025-12-22",
+      "2025-12-23",
+      "2025-12-24",
+      "2025-12-29",
+      "2025-12-30",
+      "2025-12-31"
+    ],
+    "full_coverage_conflicts": [
+      "2025-06-13",
+      "2025-10-24",
+      "2025-11-07"
+    ],
+    "recorded_without_official": 2
+  },
+  "api675_verify": {
+    "pages": [
+      {
+        "file": "page_0001.xml",
+        "pageNo": "1",
+        "resultCode": "0000",
+        "items": 1000,
+        "totalCount": "7803"
+      },
+      {
+        "file": "page_0002.xml",
+        "pageNo": "2",
+        "resultCode": "0000",
+        "items": 1000,
+        "totalCount": "7803"
+      },
+      {
+        "file": "page_0003.xml",
+        "pageNo": "3",
+        "resultCode": "0000",
+        "items": 1000,
+        "totalCount": "7803"
+      },
+      {
+        "file": "page_0004.xml",
+        "pageNo": "4",
+        "resultCode": "0000",
+        "items": 1000,
+        "totalCount": "7803"
+      },
+      {
+        "file": "page_0005.xml",
+        "pageNo": "5",
+        "resultCode": "0000",
+        "items": 1000,
+        "totalCount": "7803"
+      },
+      {
+        "file": "page_0006.xml",
+        "pageNo": "6",
+        "resultCode": "0000",
+        "items": 1000,
+        "totalCount": "7803"
+      },
+      {
+        "file": "page_0007.xml",
+        "pageNo": "7",
+        "resultCode": "0000",
+        "items": 1000,
+        "totalCount": "7803"
+      },
+      {
+        "file": "page_0008.xml",
+        "pageNo": "8",
+        "resultCode": "0000",
+        "items": 803,
+        "totalCount": "7803"
+      }
+    ],
+    "records": 7803,
+    "unique_local_id": 7803,
+    "local_id_min": 1,
+    "local_id_max": 7803,
+    "local_id_contiguous": true,
+    "local_id_increasing_with_time": true,
+    "unparsed_issued_date": 0,
+    "non_hourly": 0,
+    "duplicate_datetime": 0,
+    "missing_hours": 957,
+    "collected_date_values": {
+      "2026-11-18": 7803
+    },
+    "api_recheck": "2026-12-06 numOfRows=1 재호출: resultCode 0000, totalCount 7803 (신규 레코드 없음)",
+    "collection_log": {
+      "status": "success",
+      "name": "올림픽공원 2025 차량입출차·공연·날씨 연계 데이터 (XML 응답)",
+      "endpoint": "https://api.kcisa.kr/openapi/API_CPM_009/request",
+      "spec": "https://www.culture.go.kr/data/openapi/openapiView.do?id=675",
+      "dir": "data/raw/api/675_xml",
+      "total_count": 7803,
+      "records_saved": 7803,
+      "pages": 8,
+      "num_of_rows": 1000,
+      "format": "xml",
+      "collected_at": "2026-12-06T04:45:56"
+    }
+  },
+  "coverage": {
+    "rows": 8760,
+    "observed": 7803,
+    "not_observed": 957,
+    "recovered": 0,
+    "precipitation_blank_among_observed": 6692
+  },
+  "subway_common_hours": {
+    "source_rows": 32120,
+    "excluded_rows": 5840,
+    "excluded_slots": {
+      "before_06": 730,
+      "after_24": 730,
+      "00-01": 730,
+      "01-02": 730,
+      "02-03": 730,
+      "03-04": 730,
+      "04-05": 730,
+      "05-06": 730
+    },
+    "rows": 26280,
+    "hour_min": 6,
+    "hour_max": 23,
+    "dup_keys": 0,
+    "values_identical_boarding": true,
+    "values_identical_alighting": true,
+    "na_boarding": 0,
+    "na_alighting": 72,
+    "na_alighting_in_source_same_hours": 72,
+    "days_per_station": {
+      "5-2556": 365,
+      "8-2814": 365,
+      "9-4135": 365,
+      "9-4136": 365
+    },
+    "date_min": "2025-01-01",
+    "date_max": "2025-12-31",
+    "rows_per_station": {
+      "2556": 6570,
+      "2814": 6570,
+      "4135": 6570,
+      "4136": 6570
+    }
+  },
+  "bus_monthly_ready": {
+    "rows": 11088,
+    "source_rows": 11088,
+    "dup_keys": 0,
+    "equals_route_sum_boarding": true,
+    "equals_route_sum_alighting": true,
+    "equals_bus_hourly": true,
+    "month_day_partition_ok": true,
+    "unknown_days_by_month": {
+      "1": 2,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 0,
+      "6": 1,
+      "7": 1,
+      "8": 0,
+      "9": 4,
+      "10": 0,
+      "11": 10,
+      "12": 14
+    }
+  },
+  "subway9_verify": {
+    "quarantined": 4,
+    "prev_date_checks": [
+      {
+        "quarantined_date": "2025-03-22",
+        "station_code": "4135",
+        "prev_date": "2025-03-21",
+        "prev_date_has_alighting_row": false
+      },
+      {
+        "quarantined_date": "2025-03-22",
+        "station_code": "4136",
+        "prev_date": "2025-03-21",
+        "prev_date_has_alighting_row": false
+      },
+      {
+        "quarantined_date": "2025-06-22",
+        "station_code": "4135",
+        "prev_date": "2025-06-21",
+        "prev_date_has_alighting_row": false
+      },
+      {
+        "quarantined_date": "2025-06-22",
+        "station_code": "4136",
+        "prev_date": "2025-06-21",
+        "prev_date_has_alighting_row": false
+      }
+    ],
+    "station_days_missing_a_direction_in_raw": 26,
+    "portal_file_list": "OA-22441 페이지(2026-12-06 확인): 2025년 파일은 '…_20251231.csv'(수정일 2026.10.02) 1개뿐, 정정본·정정 공지 없음",
+    "decision": "근거 불충분 → 날짜 수정하지 않고 2025-03-21, 2025-06-21 하차 결측 유지"
+  },
+  "name_verify": {
+    "unverified_total": 13,
+    "unverified_confirmed": 13,
+    "suspected_mis_split": [],
+    "official_titles_with_comma": [
+      "2025 정승환의 안녕, 겨울",
+      "2025-26 로이킴 LIVE TOUR ［ja, daumm］ - 서울"
+    ],
+    "corrections_applied": 0
+  },
+  "subway_ready": {
+    "rows_before": 26280,
+    "rows_after": 26280,
+    "dup_keys": 0,
+    "concert_known_rate_original": 0.874,
+    "concert_known_rate_enhanced": 0.9068,
+    "weather_match_rate": 0.8986,
+    "temperature_nonnull": 0.8986
+  },
+  "weather_enhancement": {
+    "status": "failed",
+    "reason": "기상청 ASOS 시간자료는 API허브(apihub.kma.go.kr: 401 '유효한 인증키가 아닙니다')와 공공데이터포털(apis.data.go.kr AsosHourlyInfoService: SERVICE_KEY_IS_NULL) 모두 별도 인증키 필요, 기상자료개방포털 파일 내려받기는 회원 로그인 필요 → 지시에 따라 진행하지 않음",
+    "output_created": false
+  }
+}

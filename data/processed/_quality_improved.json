@@ -1,0 +1,439 @@
+{
+  "files": {
+    "concerts_daily_enhanced.csv": {
+      "rows": 365,
+      "cols": 25,
+      "dtypes": {
+        "date": "str",
+        "year": "int64",
+        "month": "int64",
+        "day": "int64",
+        "day_of_week": "int64",
+        "is_weekend": "int64",
+        "is_holiday": "int64",
+        "is_concert_day_original": "float64",
+        "is_concert_day_enhanced": "float64",
+        "concert_count_original": "float64",
+        "concert_count_enhanced": "float64",
+        "concert_count_is_lower_bound": "float64",
+        "concert_status_original": "str",
+        "concert_status_enhanced": "str",
+        "hours_observed_675": "int64",
+        "missing_hours_675": "str",
+        "missing_hours_in_9_23": "int64",
+        "concert_names": "str",
+        "official_event_count": "int64",
+        "official_evt_seqs": "str",
+        "official_events": "str",
+        "official_date_basis": "str",
+        "official_schedule_conflict": "int64",
+        "verification_source": "str",
+        "verification_note": "str"
+      },
+      "missing_rate": {
+        "is_concert_day_original": 0.126,
+        "is_concert_day_enhanced": 0.0932,
+        "concert_count_original": 0.126,
+        "concert_count_enhanced": 0.0932,
+        "concert_count_is_lower_bound": 0.0932,
+        "missing_hours_675": 0.8329,
+        "concert_names": 0.6274,
+        "official_evt_seqs": 0.5918,
+        "official_events": 0.5918,
+        "official_date_basis": 0.5918
+      },
+      "dup_keys": 0,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "source": "KCISA OpenAPI 675 + KSPO&CO 공식 공연/행사 일정"
+    },
+    "concerts_enhanced.csv": {
+      "rows": 251,
+      "cols": 30,
+      "dtypes": {
+        "session_id": "str",
+        "concert_id": "str",
+        "concert_name": "str",
+        "date": "str",
+        "concert_start_date": "str",
+        "concert_end_date": "str",
+        "concert_days": "int64",
+        "flag_first_hour": "int64",
+        "flag_last_hour": "int64",
+        "flag_hours": "int64",
+        "audience_count": "float64",
+        "audience_shared_with_concurrent": "int64",
+        "concurrent_concerts": "str",
+        "venue": "float64",
+        "venue_source": "float64",
+        "source": "str",
+        "evt_seq": "int64",
+        "match_score": "float64",
+        "official_title": "str",
+        "official_venue": "str",
+        "official_venue_code": "str",
+        "official_begin_date": "str",
+        "official_end_date": "str",
+        "official_time_text": "str",
+        "official_date_listed": "int64",
+        "official_date_basis": "str",
+        "official_start_time": "str",
+        "start_time_basis": "str",
+        "venue_enhanced": "str",
+        "venue_enhanced_source": "str"
+      },
+      "missing_rate": {
+        "audience_count": 0.7809,
+        "concurrent_concerts": 0.2191,
+        "venue": 1.0,
+        "venue_source": 1.0,
+        "official_time_text": 0.008,
+        "official_date_basis": 0.0199,
+        "official_start_time": 0.0558,
+        "start_time_basis": 0.0558
+      },
+      "dup_keys": 0,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-20",
+      "source": "KCISA OpenAPI 675 + KSPO&CO 공식 공연/행사 일정"
+    },
+    "kspo_events_2025.csv": {
+      "rows": 125,
+      "cols": 15,
+      "dtypes": {
+        "evt_seq": "int64",
+        "title": "str",
+        "begin_date": "str",
+        "end_date": "str",
+        "span_days": "int64",
+        "long_run": "int64",
+        "time_text": "str",
+        "venue_raw": "str",
+        "venue_code": "str",
+        "duration_text": "str",
+        "organizer": "str",
+        "reg_date": "str",
+        "del_yn": "str",
+        "source_files": "str",
+        "source": "str"
+      },
+      "missing_rate": {
+        "time_text": 0.008,
+        "duration_text": 0.248,
+        "organizer": 0.008
+      },
+      "dup_keys": 0,
+      "date_min": "2024-12-31",
+      "date_max": "2025-12-25",
+      "source": "KSPO&CO 올림픽공원 누리집 일정안내"
+    },
+    "kspo_event_dates_2025.csv": {
+      "rows": 293,
+      "cols": 10,
+      "dtypes": {
+        "evt_seq": "int64",
+        "date": "str",
+        "title": "str",
+        "venue_raw": "str",
+        "venue_code": "str",
+        "date_basis": "str",
+        "official_start_time": "str",
+        "start_time_basis": "str",
+        "time_text": "str",
+        "source": "str"
+      },
+      "missing_rate": {
+        "official_start_time": 0.0444,
+        "start_time_basis": 0.0444,
+        "time_text": 0.0068
+      },
+      "dup_keys": 0,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-28",
+      "source": "KSPO&CO 올림픽공원 누리집 일정안내(시간 안내문 파싱)"
+    },
+    "park_observation_coverage.csv": {
+      "rows": 8760,
+      "cols": 17,
+      "dtypes": {
+        "datetime": "str",
+        "date": "str",
+        "hour": "int64",
+        "api675_observed": "int64",
+        "local_id_675": "float64",
+        "vehicle_data_present": "int64",
+        "visitor_data_present": "int64",
+        "temperature_present": "int64",
+        "humidity_present": "int64",
+        "wind_raw_present": "int64",
+        "precipitation_value_present": "int64",
+        "concert_info_675": "str",
+        "concert_day_status_enhanced": "str",
+        "official_events_on_date": "int64",
+        "supplementary_source": "str",
+        "recovered_record": "int64",
+        "recovery_note": "str"
+      },
+      "missing_rate": {
+        "local_id_675": 0.1092,
+        "supplementary_source": 0.5918,
+        "recovery_note": 0.8908
+      },
+      "dup_keys": 0,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "source": "KCISA OpenAPI 675 (XML) + KSPO&CO 일정"
+    },
+    "subway_common_hours.csv": {
+      "rows": 26280,
+      "cols": 9,
+      "dtypes": {
+        "date": "str",
+        "hour": "int64",
+        "line": "str",
+        "station_name": "str",
+        "station_code": "str",
+        "boarding_count": "int64",
+        "alighting_count": "float64",
+        "count_definition": "str",
+        "source_file": "str"
+      },
+      "missing_rate": {
+        "alighting_count": 0.0027
+      },
+      "dup_keys": 0,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "source": "서울교통공사 OA-12921, OA-22441"
+    },
+    "bus_monthly_ready.csv": {
+      "rows": 11088,
+      "cols": 24,
+      "dtypes": {
+        "year_month": "str",
+        "year": "int64",
+        "month": "int64",
+        "hour": "int64",
+        "stop_id": "str",
+        "ars_id": "str",
+        "stop_name": "str",
+        "lat": "float64",
+        "lon": "float64",
+        "distance_m": "float64",
+        "boarding_count": "int64",
+        "alighting_count": "int64",
+        "n_routes": "int64",
+        "routes": "str",
+        "days_in_month": "int64",
+        "weekend_days_in_month": "int64",
+        "holiday_days_in_month": "int64",
+        "concert_days_in_month": "int64",
+        "concert_unknown_days_in_month": "int64",
+        "concert_days_in_month_enhanced": "int64",
+        "concert_unknown_days_in_month_enhanced": "int64",
+        "no_concert_confirmed_days_in_month": "int64",
+        "observation_unit": "str",
+        "source": "str"
+      },
+      "missing_rate": {},
+      "dup_keys": 0,
+      "date_min": "202501",
+      "date_max": "202512",
+      "source": "서울 열린데이터광장 OA-12913, OA-15067"
+    },
+    "exit_on_subway_ready.csv": {
+      "rows": 26280,
+      "cols": 35,
+      "dtypes": {
+        "date": "str",
+        "hour": "int64",
+        "line": "str",
+        "station_name": "str",
+        "station_code": "str",
+        "boarding_count": "int64",
+        "alighting_count": "float64",
+        "count_definition": "str",
+        "year": "int64",
+        "month": "int64",
+        "day": "int64",
+        "day_of_week": "int64",
+        "day_name": "str",
+        "is_weekend": "int64",
+        "is_holiday": "int64",
+        "holiday_name": "str",
+        "is_concert_day_enhanced": "float64",
+        "concert_count_enhanced": "float64",
+        "concert_count_is_lower_bound": "float64",
+        "concert_status_enhanced": "str",
+        "is_concert_day_original": "float64",
+        "concert_count_original": "float64",
+        "temperature_c_675": "float64",
+        "humidity_pct_675": "float64",
+        "precipitation_mm_675": "float64",
+        "wind_direction_raw_675": "float64",
+        "api675_observed": "int64",
+        "precipitation_value_present": "int64",
+        "obs_parking_count_675": "float64",
+        "obs_visitor_count_675": "float64",
+        "obs_concert_audience_at_hour_675": "float64",
+        "obs_concert_names_at_hour_675": "str",
+        "subway_source": "str",
+        "concert_verification_source": "str",
+        "weather_source": "str"
+      },
+      "missing_rate": {
+        "alighting_count": 0.0027,
+        "holiday_name": 0.9479,
+        "is_concert_day_enhanced": 0.0932,
+        "concert_count_enhanced": 0.0932,
+        "concert_count_is_lower_bound": 0.0932,
+        "is_concert_day_original": 0.126,
+        "concert_count_original": 0.126,
+        "temperature_c_675": 0.1014,
+        "humidity_pct_675": 0.1014,
+        "precipitation_mm_675": 0.8721,
+        "wind_direction_raw_675": 0.1014,
+        "obs_parking_count_675": 0.1014,
+        "obs_visitor_count_675": 0.1014,
+        "obs_concert_audience_at_hour_675": 0.1014,
+        "obs_concert_names_at_hour_675": 0.8823,
+        "weather_source": 0.1014
+      },
+      "dup_keys": 0,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "source": "서울교통공사 + calendar(holidays) + 675 + KSPO&CO"
+    },
+    "subway9_duplicate_verification.csv": {
+      "rows": 20,
+      "cols": 9,
+      "dtypes": {
+        "quarantined_seq": "int64",
+        "seq": "int64",
+        "date": "str",
+        "line": "str",
+        "station_code": "str",
+        "station_name": "str",
+        "direction": "str",
+        "is_quarantined_row": "int64",
+        "row_total": "int64"
+      },
+      "missing_rate": {},
+      "dup_keys": null,
+      "date_min": "2025-03-20",
+      "date_max": "2025-06-22",
+      "source": "서울교통공사 OA-22441 원본 CSV"
+    },
+    "concert_name_verification.csv": {
+      "rows": 105,
+      "cols": 9,
+      "dtypes": {
+        "concert_id": "str",
+        "concert_name": "str",
+        "was_unverified": "int64",
+        "evt_seq": "int64",
+        "official_title": "str",
+        "match_score": "float64",
+        "official_title_has_comma_space": "int64",
+        "n_concerts_same_official_event": "int64",
+        "verdict": "str"
+      },
+      "missing_rate": {},
+      "dup_keys": 0,
+      "source": "KCISA 675 공연명 vs KSPO&CO 공식 제목"
+    }
+  },
+  "concert_days": {
+    "original": {
+      "no_concert_full_coverage": 183,
+      "concert_recorded": 136,
+      "unknown_partial_coverage": 46
+    },
+    "enhanced": {
+      "no_concert_full_coverage": 183,
+      "concert_recorded": 136,
+      "unknown_partial_coverage": 34,
+      "concert_confirmed_official_schedule": 12
+    },
+    "original_values_preserved_for_non_unknown": true,
+    "no_unknown_set_to_zero": true
+  },
+  "weather_missing": {
+    "basis_8760_hours": {
+      "temperature": 0.1094,
+      "humidity": 0.1094,
+      "precipitation_value": 0.8732
+    },
+    "basis_675_observed_rows": {
+      "temperature": 0.0001,
+      "humidity": 0.0001,
+      "precipitation_value": 0.8576
+    },
+    "after_enhancement": "보완 자료(ASOS) 미확보 → 보완 후 결측률 = 보완 전과 동일"
+  },
+  "preservation": {
+    "subway_common_vs_subway_hourly": {
+      "values_identical_boarding": true,
+      "values_identical_alighting": true,
+      "na_alighting": 72,
+      "na_alighting_in_source_same_hours": 72
+    },
+    "ready_vs_common_boarding": true,
+    "ready_vs_common_alighting": true,
+    "bus_monthly_ready": {
+      "equals_route_sum_boarding": true,
+      "equals_route_sum_alighting": true,
+      "equals_bus_hourly": true,
+      "month_day_partition_ok": true
+    }
+  },
+  "common_hours_check": {
+    "hour_range": [
+      6,
+      23
+    ],
+    "dup_keys": 0,
+    "days_per_station": {
+      "5-2556": 365,
+      "8-2814": 365,
+      "9-4135": 365,
+      "9-4136": 365
+    },
+    "rows_subway_hourly": 32120,
+    "rows_common": 26280,
+    "excluded": {
+      "before_06": 730,
+      "after_24": 730,
+      "00-01": 730,
+      "01-02": 730,
+      "02-03": 730,
+      "03-04": 730,
+      "04-05": 730,
+      "05-06": 730
+    }
+  },
+  "joins": {
+    "exit_on_subway_ready": [
+      26280,
+      26280
+    ],
+    "bus_monthly_ready": [
+      11088,
+      11088
+    ],
+    "concert_known_rate_original": 0.874,
+    "concert_known_rate_enhanced": 0.9068,
+    "weather_match_rate": 0.8986
+  },
+  "tasks": {
+    "P0-1 공연 미확정일 보완": "부분 성공: 46일 중 12일 공식 일정으로 확정, 34일 미확정 유지",
+    "P0-2 API 675 누락 재검증": "성공(검증) / 복구 0건: 원천 미제공 확인",
+    "P0-3 지하철 공통 시간대": "성공",
+    "P0-4 변수 가용성 문서화": "성공 (reports/feature_availability.md)",
+    "P1-1 기상 보완(ASOS)": "실패: 인증키·회원 로그인 필요",
+    "P1-2 버스 월별 분석용": "성공",
+    "P1-3 9호선 중복 재검증": "검증 완료 / 수정 없음(근거 불충분)",
+    "P2-1 공연명 분리 확인": "성공: 미검증 13개 모두 공식 제목과 단일 대응, 수정 0건",
+    "P2-2 공연 장소·시작시각": "부분 성공: 장소 251/251, 시작시각 237/251 세션"
+  }
+}

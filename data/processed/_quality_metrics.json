@@ -1,0 +1,814 @@
+{
+  "files": {
+    "concerts_clean.csv": {
+      "rows": 251,
+      "cols": 16,
+      "dtypes": {
+        "session_id": "str",
+        "concert_id": "str",
+        "concert_name": "str",
+        "date": "str",
+        "concert_start_date": "str",
+        "concert_end_date": "str",
+        "concert_days": "int64",
+        "flag_first_hour": "int64",
+        "flag_last_hour": "int64",
+        "flag_hours": "int64",
+        "audience_count": "float64",
+        "audience_shared_with_concurrent": "int64",
+        "concurrent_concerts": "str",
+        "venue": "float64",
+        "venue_source": "float64",
+        "source": "str"
+      },
+      "missing": {
+        "audience_count": {
+          "n": 196,
+          "rate": 0.7809
+        },
+        "concurrent_concerts": {
+          "n": 55,
+          "rate": 0.2191
+        },
+        "venue": {
+          "n": 251,
+          "rate": 1.0
+        },
+        "venue_source": {
+          "n": 251,
+          "rate": 1.0
+        }
+      },
+      "duplicate_full_rows": 0,
+      "duplicate_keys": 0,
+      "key": [
+        "session_id"
+      ],
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-20",
+      "date_unparsed": 0,
+      "abnormal": {
+        "audience_count": 0
+      }
+    },
+    "concerts_daily.csv": {
+      "rows": 365,
+      "cols": 13,
+      "dtypes": {
+        "date": "str",
+        "year": "int64",
+        "month": "int64",
+        "day": "int64",
+        "day_of_week": "int64",
+        "is_weekend": "int64",
+        "is_holiday": "int64",
+        "hours_observed_675": "int64",
+        "concert_count": "float64",
+        "concert_names": "str",
+        "is_concert_day": "float64",
+        "concert_status": "str",
+        "source": "str"
+      },
+      "missing": {
+        "concert_count": {
+          "n": 46,
+          "rate": 0.126
+        },
+        "concert_names": {
+          "n": 229,
+          "rate": 0.6274
+        },
+        "is_concert_day": {
+          "n": 46,
+          "rate": 0.126
+        }
+      },
+      "duplicate_full_rows": 0,
+      "duplicate_keys": 0,
+      "key": [
+        "date"
+      ],
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "date_unparsed": 0,
+      "abnormal": {}
+    },
+    "subway_hourly.csv": {
+      "rows": 32120,
+      "cols": 12,
+      "dtypes": {
+        "date": "str",
+        "hour": "float64",
+        "time_slot": "str",
+        "time_slot_raw": "str",
+        "line": "str",
+        "station_name": "str",
+        "station_code": "str",
+        "station_name_raw": "str",
+        "boarding_count": "int64",
+        "alighting_count": "float64",
+        "count_definition": "str",
+        "source_file": "str"
+      },
+      "missing": {
+        "hour": {
+          "n": 1460,
+          "rate": 0.0455
+        },
+        "alighting_count": {
+          "n": 96,
+          "rate": 0.003
+        }
+      },
+      "duplicate_full_rows": 0,
+      "duplicate_keys": 0,
+      "key": [
+        "date",
+        "time_slot",
+        "line",
+        "station_code"
+      ],
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "date_unparsed": 0,
+      "abnormal": {
+        "boarding_count": 0,
+        "alighting_count": 0,
+        "hour": 0
+      }
+    },
+    "bus_hourly.csv": {
+      "rows": 11088,
+      "cols": 16,
+      "dtypes": {
+        "year_month": "str",
+        "year": "int64",
+        "month": "int64",
+        "hour": "int64",
+        "stop_id": "str",
+        "boarding_count": "int64",
+        "alighting_count": "int64",
+        "n_routes": "int64",
+        "routes": "str",
+        "ars_id": "str",
+        "stop_name": "str",
+        "lat": "float64",
+        "lon": "float64",
+        "distance_m": "float64",
+        "observation_unit": "str",
+        "source": "str"
+      },
+      "missing": {},
+      "duplicate_full_rows": 0,
+      "duplicate_keys": 0,
+      "key": [
+        "year_month",
+        "hour",
+        "stop_id"
+      ],
+      "date_min": "202501",
+      "date_max": "202512",
+      "abnormal": {
+        "boarding_count": 0,
+        "alighting_count": 0,
+        "hour": 0,
+        "distance_m": 0
+      }
+    },
+    "bus_route_hourly.csv": {
+      "rows": 46008,
+      "cols": 12,
+      "dtypes": {
+        "year_month": "str",
+        "year": "int64",
+        "month": "int64",
+        "hour": "int64",
+        "route_no": "str",
+        "route_name": "str",
+        "stop_id": "str",
+        "ars_id": "str",
+        "stop_name_raw": "str",
+        "boarding_count": "int64",
+        "alighting_count": "int64",
+        "source_file": "str"
+      },
+      "missing": {},
+      "duplicate_full_rows": 0,
+      "duplicate_keys": 0,
+      "key": [
+        "year_month",
+        "route_no",
+        "stop_id",
+        "stop_name_raw",
+        "hour"
+      ],
+      "date_min": "202501",
+      "date_max": "202512",
+      "abnormal": {
+        "boarding_count": 0,
+        "alighting_count": 0,
+        "hour": 0
+      }
+    },
+    "park_vehicle_weather_hourly.csv": {
+      "rows": 7803,
+      "cols": 21,
+      "dtypes": {
+        "datetime": "str",
+        "date": "str",
+        "hour": "int64",
+        "parking_count": "int64",
+        "visitor_count": "int64",
+        "temperature_c": "float64",
+        "wind_direction_raw": "float64",
+        "precipitation_mm": "float64",
+        "humidity_pct": "float64",
+        "holiday_name_675": "str",
+        "concert_names_raw": "str",
+        "concert_audience_count": "int64",
+        "local_id_675": "int64",
+        "collected_date_675": "str",
+        "year": "int64",
+        "month": "int64",
+        "day": "int64",
+        "day_of_week": "int64",
+        "is_weekend": "int64",
+        "is_holiday": "int64",
+        "source": "str"
+      },
+      "missing": {
+        "temperature_c": {
+          "n": 1,
+          "rate": 0.0001
+        },
+        "wind_direction_raw": {
+          "n": 1,
+          "rate": 0.0001
+        },
+        "precipitation_mm": {
+          "n": 6692,
+          "rate": 0.8576
+        },
+        "humidity_pct": {
+          "n": 1,
+          "rate": 0.0001
+        },
+        "holiday_name_675": {
+          "n": 7371,
+          "rate": 0.9446
+        },
+        "concert_names_raw": {
+          "n": 7030,
+          "rate": 0.9009
+        }
+      },
+      "duplicate_full_rows": 0,
+      "duplicate_keys": 0,
+      "key": [
+        "datetime"
+      ],
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "date_unparsed": 0,
+      "abnormal": {
+        "parking_count": 0,
+        "visitor_count": 0,
+        "concert_audience_count": 0,
+        "humidity_pct": 0,
+        "precipitation_mm": 0,
+        "temperature_c": 0,
+        "hour": 0
+      }
+    },
+    "exit_on_subway_master.csv": {
+      "rows": 32120,
+      "cols": 33,
+      "dtypes": {
+        "date": "str",
+        "hour": "float64",
+        "time_slot": "str",
+        "time_slot_raw": "str",
+        "line": "str",
+        "station_name": "str",
+        "station_code": "str",
+        "station_name_raw": "str",
+        "boarding_count": "int64",
+        "alighting_count": "float64",
+        "count_definition": "str",
+        "source_file": "str",
+        "year": "int64",
+        "month": "int64",
+        "day": "int64",
+        "day_of_week": "int64",
+        "is_weekend": "int64",
+        "is_holiday": "int64",
+        "holiday_name": "str",
+        "is_concert_day": "float64",
+        "concert_count": "float64",
+        "concert_status": "str",
+        "concert_names": "str",
+        "hours_observed_675": "int64",
+        "parking_count": "float64",
+        "visitor_count": "float64",
+        "temperature_c": "float64",
+        "wind_direction_raw": "float64",
+        "precipitation_mm": "float64",
+        "humidity_pct": "float64",
+        "concert_names_at_hour": "str",
+        "concert_audience_at_hour": "float64",
+        "park_record_found": "int64"
+      },
+      "missing": {
+        "hour": {
+          "n": 1460,
+          "rate": 0.0455
+        },
+        "alighting_count": {
+          "n": 96,
+          "rate": 0.003
+        },
+        "holiday_name": {
+          "n": 30448,
+          "rate": 0.9479
+        },
+        "is_concert_day": {
+          "n": 4048,
+          "rate": 0.126
+        },
+        "concert_count": {
+          "n": 4048,
+          "rate": 0.126
+        },
+        "concert_names": {
+          "n": 20152,
+          "rate": 0.6274
+        },
+        "parking_count": {
+          "n": 4706,
+          "rate": 0.1465
+        },
+        "visitor_count": {
+          "n": 4706,
+          "rate": 0.1465
+        },
+        "temperature_c": {
+          "n": 4708,
+          "rate": 0.1466
+        },
+        "wind_direction_raw": {
+          "n": 4708,
+          "rate": 0.1466
+        },
+        "precipitation_mm": {
+          "n": 28218,
+          "rate": 0.8785
+        },
+        "humidity_pct": {
+          "n": 4708,
+          "rate": 0.1466
+        },
+        "concert_names_at_hour": {
+          "n": 29028,
+          "rate": 0.9037
+        },
+        "concert_audience_at_hour": {
+          "n": 4706,
+          "rate": 0.1465
+        }
+      },
+      "duplicate_full_rows": 0,
+      "duplicate_keys": 0,
+      "key": [
+        "date",
+        "time_slot",
+        "line",
+        "station_code"
+      ],
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "date_unparsed": 0,
+      "abnormal": {
+        "boarding_count": 0,
+        "alighting_count": 0,
+        "parking_count": 0,
+        "visitor_count": 0,
+        "humidity_pct": 0,
+        "precipitation_mm": 0,
+        "temperature_c": 0,
+        "hour": 0
+      }
+    },
+    "exit_on_bus_master.csv": {
+      "rows": 11088,
+      "cols": 22,
+      "dtypes": {
+        "year_month": "str",
+        "year": "int64",
+        "month": "int64",
+        "hour": "int64",
+        "stop_id": "str",
+        "boarding_count": "int64",
+        "alighting_count": "int64",
+        "n_routes": "int64",
+        "routes": "str",
+        "ars_id": "str",
+        "stop_name": "str",
+        "lat": "float64",
+        "lon": "float64",
+        "distance_m": "float64",
+        "observation_unit": "str",
+        "source": "str",
+        "days_in_month": "int64",
+        "weekend_days_in_month": "int64",
+        "holiday_days_in_month": "int64",
+        "concert_days_in_month": "int64",
+        "concert_unknown_days_in_month": "int64",
+        "concert_count_in_month": "float64"
+      },
+      "missing": {},
+      "duplicate_full_rows": 0,
+      "duplicate_keys": 0,
+      "key": [
+        "year_month",
+        "hour",
+        "stop_id"
+      ],
+      "date_min": "202501",
+      "date_max": "202512",
+      "abnormal": {
+        "boarding_count": 0,
+        "alighting_count": 0,
+        "hour": 0,
+        "distance_m": 0
+      }
+    },
+    "calendar_2025.csv": {
+      "rows": 365,
+      "cols": 9,
+      "dtypes": {
+        "date": "str",
+        "year": "int64",
+        "month": "int64",
+        "day": "int64",
+        "day_of_week": "int64",
+        "day_name": "str",
+        "is_weekend": "int64",
+        "holiday_name": "str",
+        "is_holiday": "int64"
+      },
+      "missing": {
+        "holiday_name": {
+          "n": 346,
+          "rate": 0.9479
+        }
+      },
+      "duplicate_full_rows": 0,
+      "duplicate_keys": 0,
+      "key": [
+        "date"
+      ],
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "date_unparsed": 0,
+      "abnormal": {}
+    },
+    "bus_stops_nearby.csv": {
+      "rows": 44,
+      "cols": 13,
+      "dtypes": {
+        "stop_id": "str",
+        "ars_id": "str",
+        "stop_name": "str",
+        "lat": "float64",
+        "lon": "float64",
+        "distance_m": "float64",
+        "stop_type": "str",
+        "master_version": "int64",
+        "versions_within_radius": "str",
+        "versions_present": "str",
+        "radius_m": "int64",
+        "park_ref_lat": "float64",
+        "park_ref_lon": "float64"
+      },
+      "missing": {},
+      "duplicate_full_rows": 0,
+      "duplicate_keys": 0,
+      "key": [
+        "stop_id"
+      ],
+      "abnormal": {
+        "distance_m": 0
+      }
+    }
+  },
+  "join": {
+    "subway_master_rows_before": 32120,
+    "subway_master_rows_after": 32120,
+    "bus_master_rows_before": 11088,
+    "bus_master_rows_after": 11088,
+    "subway_concert_daily_match_rate": 1.0,
+    "subway_concert_known_rate(is_concert_day not NaN)": 0.874,
+    "subway_weather_match_rate_all_rows": 0.8535,
+    "subway_weather_match_rate_hourly_slots": 0.8941,
+    "subway_temperature_nonnull_rate": 0.8534,
+    "bus_calendar_match_rate": 1.0
+  },
+  "subway_obs_per_station": [
+    {
+      "line": "5",
+      "station_name": "올림픽공원",
+      "station_code": "2556",
+      "rows": 7300
+    },
+    {
+      "line": "8",
+      "station_name": "몽촌토성",
+      "station_code": "2814",
+      "rows": 7300
+    },
+    {
+      "line": "9",
+      "station_name": "올림픽공원",
+      "station_code": "4136",
+      "rows": 8760
+    },
+    {
+      "line": "9",
+      "station_name": "한성백제",
+      "station_code": "4135",
+      "rows": 8760
+    }
+  ],
+  "subway_days_per_station": [
+    {
+      "line": "5",
+      "station_code": "2556",
+      "days": 365
+    },
+    {
+      "line": "8",
+      "station_code": "2814",
+      "days": 365
+    },
+    {
+      "line": "9",
+      "station_code": "4135",
+      "days": 365
+    },
+    {
+      "line": "9",
+      "station_code": "4136",
+      "days": 365
+    }
+  ],
+  "bus_obs_per_stop": [
+    {
+      "stop_id": "123000024",
+      "stop_name": "풍납동극동.쌍용아파트",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000025",
+      "stop_name": "풍납중학교",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000026",
+      "stop_name": "풍성중학교.잠실올림픽아이파크",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000033",
+      "stop_name": "올림픽대교남단",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000034",
+      "stop_name": "잠실파크리오아파트상가.올림픽회관",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000038",
+      "stop_name": "몽촌토성역",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000122",
+      "stop_name": "한성백제역4번출구",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000128",
+      "stop_name": "올림픽베어스타운아파트앞",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000132",
+      "stop_name": "올림픽공원남2문",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000133",
+      "stop_name": "올림픽공원장미광장",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000142",
+      "stop_name": "올림픽회관",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000143",
+      "stop_name": "풍납동극동.쌍용아파트",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000144",
+      "stop_name": "서울체육중.고등학교",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000149",
+      "stop_name": "올림픽공원장미광장",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000150",
+      "stop_name": "올림픽공원남2문",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000151",
+      "stop_name": "몽촌토성역.한성백제역",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000152",
+      "stop_name": "보성중고등학교",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000153",
+      "stop_name": "보성중고등학교",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000154",
+      "stop_name": "올림픽공원역",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000155",
+      "stop_name": "올림픽공원역",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000156",
+      "stop_name": "올림픽공원테니스장",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000305",
+      "stop_name": "몽촌토성역.한성백제역",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000342",
+      "stop_name": "풍납중학교앞",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000353",
+      "stop_name": "올림픽대교남단교차로",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000376",
+      "stop_name": "풍납현대아파트",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000584",
+      "stop_name": "한성백제박물관",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123000610",
+      "stop_name": "잠실4동주민센터.파크리오B상가",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "123900003",
+      "stop_name": "풍납동극동.쌍용아파트",
+      "rows": 144,
+      "months": 6
+    },
+    {
+      "stop_id": "123900006",
+      "stop_name": "송파.잠실세무서",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "124000088",
+      "stop_name": "오륜교회앞",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "124000119",
+      "stop_name": "JYP엔터테인먼트.윤선생영어교실",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "124000120",
+      "stop_name": "JYP엔터테인먼트.윤선생영어교실",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "124000171",
+      "stop_name": "강동보건소앞",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "124000172",
+      "stop_name": "강동보건소건너",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "124000173",
+      "stop_name": "한양수자인아파트",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "124000174",
+      "stop_name": "한양수자인아파트",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "124000196",
+      "stop_name": "강동구청역.농협중앙회",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "124000422",
+      "stop_name": "성내유수지체육공원",
+      "rows": 288,
+      "months": 12
+    },
+    {
+      "stop_id": "124000423",
+      "stop_name": "현대토파즈아파트",
+      "rows": 288,
+      "months": 12
+    }
+  ],
+  "concerts_daily_status": {
+    "no_concert_full_coverage": 183,
+    "concert_recorded": 136,
+    "unknown_partial_coverage": 46
+  },
+  "park_missing_hours": 957,
+  "park_visitor_to_parking_ratio_values": {
+    "3.0": 5224,
+    "5.0": 2579
+  },
+  "park_wind_direction_raw_range": [
+    0.0,
+    8.4
+  ]
+}

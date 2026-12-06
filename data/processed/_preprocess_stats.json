@@ -1,0 +1,391 @@
+{
+  "holidays": {
+    "n_holidays": 19,
+    "dates": [
+      "2025-01-01",
+      "2025-01-27",
+      "2025-01-28",
+      "2025-01-29",
+      "2025-01-30",
+      "2025-03-01",
+      "2025-03-03",
+      "2025-05-05",
+      "2025-05-06",
+      "2025-06-03",
+      "2025-06-06",
+      "2025-08-15",
+      "2025-10-03",
+      "2025-10-05",
+      "2025-10-06",
+      "2025-10-07",
+      "2025-10-08",
+      "2025-10-09",
+      "2025-12-25"
+    ],
+    "api675_dates": [
+      "2025-01-01",
+      "2025-01-27",
+      "2025-01-28",
+      "2025-01-29",
+      "2025-01-30",
+      "2025-03-01",
+      "2025-03-03",
+      "2025-05-05",
+      "2025-05-06",
+      "2025-06-03",
+      "2025-06-06",
+      "2025-08-15",
+      "2025-10-03",
+      "2025-10-05",
+      "2025-10-06",
+      "2025-10-07",
+      "2025-10-08",
+      "2025-10-09"
+    ],
+    "lib_not_in_675": [
+      "2025-12-25"
+    ],
+    "in_675_not_lib": []
+  },
+  "api675": {
+    "raw_rows": 7803,
+    "raw_files": 8,
+    "title_parse_fail": 0
+  },
+  "api96": {
+    "raw_rows": 2502,
+    "rows": 2502,
+    "dup_full": 605,
+    "dup_title": 836,
+    "title_with_2025": 0
+  },
+  "api353": {
+    "raw_rows": 717,
+    "rows": 717,
+    "dup_full": 6,
+    "has_date_field": 0,
+    "title_with_2025": 0
+  },
+  "concerts": {
+    "n_raw_name_strings": 148,
+    "n_vocab_solo": 68,
+    "merged_comma_titles": [
+      "2025 정승환의 안녕, 겨울"
+    ],
+    "unverified_tokens_single_occurrence": [
+      "2025 2NE1 CONCERT ［WELCOME BACK］ ENCORE IN SEOUL",
+      "2025 IRENE & SEULGI Concert Tour [ BALANCE ] in SEOUL",
+      "2025 IVE THE 3RD FAN CONCERT 〈IVE SCOUT〉",
+      "2025 OH MY GIRL CONCERT [Milky Way]",
+      "2025 STAYC TOUR STAY TUNED",
+      "2025 박지현 팬콘서트 멤버쉽 MEMBERSHIP",
+      "2025 이승철 콘서트 <오케스트락3> 서울공연",
+      "EUNHYUK LIVE TOUR 2025 -Limitless: Time- Special in SEOUL",
+      "YUURI ARENA LIVE 2025 at SEOUL",
+      "보이위드우크 첫 단독 내한공연 BoyWithUke BURNOUT WORLD TOUR 2025",
+      "이승환 35주년 콘서트 HEAVEN [ ENCORE ] - 서울",
+      "임영웅 IM HERO TOUR 2025 - 서울",
+      "크리스토퍼 내한공연 CHRISTOPHER LIVE IN SEOUL 2025"
+    ],
+    "venue_matched_sessions": 0,
+    "sessions": 251,
+    "n_concerts": 105,
+    "dup_sessions": 0
+  },
+  "concerts_daily": {
+    "rows": 365,
+    "no_concert_full_coverage": 183,
+    "concert_recorded": 136,
+    "unknown_partial_coverage": 46
+  },
+  "park_vehicle_weather": {
+    "dup_datetime": 0,
+    "out_of_2025": 0,
+    "rows": 7803,
+    "expected_hours": 8760,
+    "missing_hours": 957
+  },
+  "subway_1_8": {
+    "files": [
+      "서울교통공사_역별 일별 시간대별 승하차인원 정보_20251231.csv",
+      "서울교통공사_역별 일별 시간대별 승하차인원_20251231.csv"
+    ],
+    "md5": [
+      "3915cf8fc34859d92be6cbb0a907c5b8",
+      "3915cf8fc34859d92be6cbb0a907c5b8"
+    ],
+    "identical": true,
+    "used": "서울교통공사_역별 일별 시간대별 승하차인원_20251231.csv",
+    "encoding": "cp949",
+    "raw_rows": 199424,
+    "raw_cols": 26,
+    "empty_rows_removed": 134,
+    "target_rows": 1460,
+    "dup_keys": 0
+  },
+  "subway_9": {
+    "서울교통공사_9호선2_3단계 역별일별시간대별승하차인원_20251231.csv": {
+      "encoding": "cp949",
+      "raw_rows": 9490,
+      "raw_cols": 30,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31"
+    },
+    "target_rows": 1460,
+    "dup_keys": 4,
+    "dup_full_excl_seq": 0,
+    "quarantined_rows": 4,
+    "quarantined_keys": [
+      [
+        "2025-03-22",
+        "9",
+        "4135",
+        "순하차"
+      ],
+      [
+        "2025-03-22",
+        "9",
+        "4136",
+        "순하차"
+      ],
+      [
+        "2025-06-22",
+        "9",
+        "4135",
+        "순하차"
+      ],
+      [
+        "2025-06-22",
+        "9",
+        "4136",
+        "순하차"
+      ]
+    ],
+    "conflicting_dup_keys_after": 0,
+    "서울교통공사_9호선2_3단계 역별일별시간대별승하차인원_20260131.csv": {
+      "encoding": "cp949",
+      "raw_rows": 806,
+      "raw_cols": 30,
+      "date_min": "2026-01-01",
+      "date_max": "2026-01-31"
+    }
+  },
+  "subway_hourly": {
+    "rows": 32120,
+    "dup_keys": 0,
+    "neg": 0,
+    "na_boarding": 0,
+    "na_alighting": 96
+  },
+  "bus_stop_master": {
+    "20241209": {
+      "rows": 11262,
+      "dup_stop_id": 0,
+      "na_coord": 0
+    },
+    "20250624": {
+      "rows": 11323,
+      "dup_stop_id": 0,
+      "na_coord": 0
+    },
+    "20251209": {
+      "rows": 11245,
+      "dup_stop_id": 0,
+      "na_coord": 0
+    },
+    "nearby_stops": 44
+  },
+  "bus_2025": {
+    "files": {
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(01월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 42980,
+        "raw_cols": 57,
+        "사용년월": [
+          "202501"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 4124,
+        "nearby_rows": 157
+      },
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(02월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 41844,
+        "raw_cols": 57,
+        "사용년월": [
+          "202502"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 3018,
+        "nearby_rows": 162
+      },
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(03월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 41833,
+        "raw_cols": 57,
+        "사용년월": [
+          "202503"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 2981,
+        "nearby_rows": 169
+      },
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(04월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 43005,
+        "raw_cols": 57,
+        "사용년월": [
+          "202504"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 4148,
+        "nearby_rows": 162
+      },
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(05월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 42301,
+        "raw_cols": 57,
+        "사용년월": [
+          "202505"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 3425,
+        "nearby_rows": 157
+      },
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(06월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 41961,
+        "raw_cols": 57,
+        "사용년월": [
+          "202506"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 3221,
+        "nearby_rows": 157
+      },
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(07월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 42152,
+        "raw_cols": 57,
+        "사용년월": [
+          "202507"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 3398,
+        "nearby_rows": 163
+      },
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(08월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 42323,
+        "raw_cols": 57,
+        "사용년월": [
+          "202508"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 3382,
+        "nearby_rows": 157
+      },
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(09월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 44126,
+        "raw_cols": 57,
+        "사용년월": [
+          "202509"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 5166,
+        "nearby_rows": 157
+      },
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(10월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 41960,
+        "raw_cols": 57,
+        "사용년월": [
+          "202510"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 3052,
+        "nearby_rows": 157
+      },
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(11월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 42196,
+        "raw_cols": 57,
+        "사용년월": [
+          "202511"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 3275,
+        "nearby_rows": 162
+      },
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(12월).csv": {
+        "encoding": "cp949",
+        "raw_rows": 42817,
+        "raw_cols": 57,
+        "사용년월": [
+          "202512"
+        ],
+        "same_header_as_first": true,
+        "dup_route_stop": 3830,
+        "nearby_rows": 157
+      }
+    },
+    "stop_id_in_master_rate": {
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(01월).csv": 0.9152,
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(02월).csv": 0.9159,
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(03월).csv": 0.9156,
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(04월).csv": 0.916,
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(05월).csv": 0.9168,
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(06월).csv": 0.9158,
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(07월).csv": 0.9185,
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(08월).csv": 0.9183,
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(09월).csv": 0.9231,
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(10월).csv": 0.9195,
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(11월).csv": 0.9178,
+      "2025년_버스노선별_정류장별_시간대별_승하차_인원_정보(12월).csv": 0.9186
+    }
+  },
+  "bus_route_hourly": {
+    "rows": 46008,
+    "dup_keys": 2808,
+    "na_boarding": 0,
+    "neg": 0
+  },
+  "bus_hourly": {
+    "rows": 11088,
+    "stops": 39,
+    "months": [
+      "202501",
+      "202502",
+      "202503",
+      "202504",
+      "202505",
+      "202506",
+      "202507",
+      "202508",
+      "202509",
+      "202510",
+      "202511",
+      "202512"
+    ],
+    "nearby_stops_without_ridership": [
+      "123000538",
+      "123000641",
+      "123000642",
+      "123000643",
+      "124000353"
+    ]
+  },
+  "subway_master": {
+    "rows_before": 32120,
+    "rows_after": 32120,
+    "concert_daily_match": 1.0,
+    "weather_match_all_rows": 0.8535,
+    "weather_match_hourly_slots": 0.8941
+  },
+  "bus_master": {
+    "rows_before": 11088,
+    "rows_after": 11088,
+    "calendar_match": 1.0
+  }
+}
