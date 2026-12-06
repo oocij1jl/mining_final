@@ -1,0 +1,982 @@
+{
+  "status": "completed_verified",
+  "started": "2026-12-06 15:46:10.547405",
+  "finished": "2026-12-06 15:49:26.489559",
+  "engine": "R version 4.6.1 (2026-06-24)",
+  "seed": 20261206,
+  "checks_passed": 732,
+  "candidate_fits": 18,
+  "total_model_fits": 106,
+  "saved_models": 88,
+  "recommendation_before_evaluation": "xgboost_A",
+  "independence": "All outer periods were previously inspected; exploratory only",
+  "packages": [
+    {
+      "package": "dplyr",
+      "version": "1.2.1"
+    },
+    {
+      "package": "tidyr",
+      "version": "1.3.2"
+    },
+    {
+      "package": "ggplot2",
+      "version": "4.0.4"
+    },
+    {
+      "package": "rpart",
+      "version": "4.1.27"
+    },
+    {
+      "package": "ranger",
+      "version": "0.18.0"
+    },
+    {
+      "package": "Matrix",
+      "version": "1.7.5"
+    },
+    {
+      "package": "jsonlite",
+      "version": "2.0.0"
+    },
+    {
+      "package": "digest",
+      "version": "0.6.39"
+    },
+    {
+      "package": "xgboost",
+      "version": "3.2.1.1"
+    },
+    {
+      "package": "glmnet",
+      "version": "5.2"
+    }
+  ],
+  "limitations": [
+    "No independent future data",
+    "Boarding/weather publication latency unverified",
+    "C uses retrospectively reconstructed events",
+    "B uses prior-day weather, not forecasts",
+    "No post-fit probability calibration",
+    "No GAM: optional and unnecessary for bounded comparison"
+  ],
+  "files": [
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/candidate_grid.json",
+      "bytes": 2516,
+      "sha256": "5c732026ca85da447f393a7c987262f71196e3650d4d203974f307362f38f3b6",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/candidate_grid.json"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/codex_handoff.md",
+      "bytes": 4067,
+      "sha256": "d16fbe2f6b0531659d3ffa50e01ed3d32f31650dfc1e369470c6b21a5ec2ac69",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/codex_handoff.md"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/execution_attempt1.log",
+      "bytes": 4008,
+      "sha256": "6bbe1280c2080e3f8abab1196abd14c0837cc0db1a0133e674c08fc2ed45899c",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/execution_attempt1.log"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/execution.log",
+      "bytes": 4008,
+      "sha256": "6bbe1280c2080e3f8abab1196abd14c0837cc0db1a0133e674c08fc2ed45899c",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/execution.log"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/01_temporal_comparison.png",
+      "bytes": 184437,
+      "sha256": "ed5deae0764d959d9c96a883242604e6474f0dd628aacf3df79aeff15676e36f",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/01_temporal_comparison.png"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/02_abc_q4.png",
+      "bytes": 173107,
+      "sha256": "7e97a736171d1400e6cd8d5e5c734b56b89aa92def980d5e27bb99d907d4ca8f",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/02_abc_q4.png"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/03_threshold_tradeoff.png",
+      "bytes": 193497,
+      "sha256": "d10bc189e170aa2b1b6bc89067facc245d54e4d4629ee2bf120f2c27ce3af723",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/03_threshold_tradeoff.png"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/04_pr_curves.png",
+      "bytes": 173608,
+      "sha256": "c3de0ff8ae3d9291b8ee4b1b2c5939a8dc86be35e5a3529a9b9d68b20ec087be",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/04_pr_curves.png"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/05_calibration.png",
+      "bytes": 262918,
+      "sha256": "af3f2dff9c98a6ca51484fac295231314d137e8654e4976a459f2f066471c3ca",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/05_calibration.png"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/06_confusion_recommended.png",
+      "bytes": 108530,
+      "sha256": "64979ae884a8b523a8d0b8d019e5fadac26914b2a5d8cef143944c72f717db04",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/06_confusion_recommended.png"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/07_ablation.png",
+      "bytes": 120924,
+      "sha256": "06e78876f395159675f07cc7f216658d110026cba177ddb65bd8a1e4cd45e5a2",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/figures/07_ablation.png"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glm_A.rds",
+      "bytes": 25308790,
+      "sha256": "6ccc6c0c71af2b118640eb1ecd9a2cd26f85c85979588079dbdc4c9c1d1868d7",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glm_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glm_B.rds",
+      "bytes": 26054639,
+      "sha256": "d47b296900f0885d88112d7f3c798a4efdef7bd6ace4d91523604674c1bd8bbc",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glm_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glm_C.rds",
+      "bytes": 26751991,
+      "sha256": "f99760b4c317615fd5a84920293f301e1114d1887a6387d8c00ae033018a3fc0",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glm_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glmnet_A.rds",
+      "bytes": 4524387,
+      "sha256": "fb8b72fdc3c97389c5b8b402d8e30bb0f8210fcc2f5556569ddeb889cd8088c0",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glmnet_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glmnet_B.rds",
+      "bytes": 4550203,
+      "sha256": "5075dd8d28fe3de1664b00aecae586d411d0db79760903449732b57dd4f46895",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glmnet_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glmnet_C.rds",
+      "bytes": 4553959,
+      "sha256": "b10d45cbb5ab7aa9acbdbdb65aed0ca2971e58b9711bc79a5dae9103d22d8cab",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__glmnet_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__ranger_A.rds",
+      "bytes": 4177700,
+      "sha256": "3d379fd3ce63e6583115125e8d66e1641005b8fd6a839ef42968fcc378b746aa",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__ranger_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__ranger_B.rds",
+      "bytes": 3917730,
+      "sha256": "e0facf458470f46777360239b5044fbbaf3e275294518407a172fe5e81ed1915",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__ranger_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__ranger_C.rds",
+      "bytes": 4000793,
+      "sha256": "6a56dcbc4b2843179f7afca9802682c11ab63c647ffbae084ff0844b5626b116",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__ranger_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_calendar_B.rds",
+      "bytes": 2431685,
+      "sha256": "dd308a8552d70e10bbd8905b75d3dcccc9d4ea8432e13a5e900b9df47726cb3f",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_calendar_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_full_B.rds",
+      "bytes": 3918666,
+      "sha256": "0020319d5071e5ab633621460896b14b9063dc69e55ccf5a086f934303689ce6",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_full_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_month_B.rds",
+      "bytes": 4136554,
+      "sha256": "1b14f2e2904533326f7d6036f4db26f6bd74e2195d6d43fa791975fcedfcb277",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_month_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_observed_B.rds",
+      "bytes": 4055756,
+      "sha256": "78b71d64f06da9217942c9d6a3fa5db6928590f29d9a348792d6992848f38c55",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_observed_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_reference_B.rds",
+      "bytes": 4219720,
+      "sha256": "581dbcf80e2e1cc2b5dd04c45df94ebdd58890d636ec17d985c0c1488796350b",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_reference_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_weight3_B.rds",
+      "bytes": 3917739,
+      "sha256": "71fd1793d40bfa6ab537e03e1b027bf1b858be809b19c06ec602fdeb31f0b6fb",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_ablation_weight3_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_legacy_B.rds",
+      "bytes": 3591588,
+      "sha256": "947bcc437a2f01881c54ff5872791a55e47be20ef7156c7e6c7b49fe86a3beab",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rf_legacy_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rpart_A.rds",
+      "bytes": 3654208,
+      "sha256": "d31a76783a066794d1a6296b0f8c84f8d6bd6e5ec48a9be13cce1a4594423fa0",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rpart_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rpart_B.rds",
+      "bytes": 3672800,
+      "sha256": "69451abf14a40fbb34a51019d472acbe6a7b8fa23a5a0c01e51286398688cc60",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rpart_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rpart_C.rds",
+      "bytes": 3669268,
+      "sha256": "61c1cb3dcfbbbacff986c45d31dd97753365b06f93f3b831112a4dfc6dcf359b",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__rpart_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__xgboost_A.rds",
+      "bytes": 4519923,
+      "sha256": "4aa66e4e6c2712a3be504f410f9a370185524875210756c8a74c71a969fc38e4",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__xgboost_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__xgboost_B.rds",
+      "bytes": 4545845,
+      "sha256": "f204413c4cfcacac732747f1d6bc4ac4323c542f989f8535be6d251b8a0c98c7",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__xgboost_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__xgboost_C.rds",
+      "bytes": 4547790,
+      "sha256": "f5383845cda46b7a9a55b4004da2a41c40d3c10d0702cc243bb446076c82ba3e",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/august__xgboost_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glm_A.rds",
+      "bytes": 21549731,
+      "sha256": "f5ec6aee9b03b08dda919e64558d97e44b930e15567063f5f4c5f1027312ca48",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glm_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glm_B.rds",
+      "bytes": 22185496,
+      "sha256": "e0cbce1d0aafebd68fa49f4da2c487bea96a137988cd8b633b2a2381eb71b28d",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glm_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glm_C.rds",
+      "bytes": 22776570,
+      "sha256": "bde1ad38c1c8ba59934848b521b6db9f7c698e908d4a68b32f6e7f20a3aaadd7",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glm_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glmnet_A.rds",
+      "bytes": 3848633,
+      "sha256": "d2ec5aa84ad1ee89509b99d41f76f861ad935121653bc029c16f84d35b143dbf",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glmnet_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glmnet_B.rds",
+      "bytes": 3875606,
+      "sha256": "c917a8f770a01feb290eba453075546492befb4e4b7ec9fd35029f854d2c2eac",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glmnet_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glmnet_C.rds",
+      "bytes": 3879160,
+      "sha256": "3d6e96f875038da3cf9b0366b67cc1439d0670deefb90485d6095c0630c96bc5",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__glmnet_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__ranger_A.rds",
+      "bytes": 3397282,
+      "sha256": "109b0adede48d0c6995ec8e620e75f43df904f70246c34fa94bf5d17d4bcf2ad",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__ranger_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__ranger_B.rds",
+      "bytes": 3044279,
+      "sha256": "6b2686e959a581623ff49674d79468d06594a9775be53d0f85be68e1d6ee571f",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__ranger_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__ranger_C.rds",
+      "bytes": 3104859,
+      "sha256": "e91a5b473aaf69010d9428f1026e3d74951f13bb89b7b2e0396e05cd87aed3e8",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__ranger_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_calendar_B.rds",
+      "bytes": 2000542,
+      "sha256": "78f9c55aaac80d84d5fa5064473e3989f9633e97776597452cb6a9d937a30300",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_calendar_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_full_B.rds",
+      "bytes": 3045513,
+      "sha256": "9834f9dc7ff05e4f4651a460fc6f2a078b1001cfaf219d0a59d17021bb666867",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_full_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_month_B.rds",
+      "bytes": 3311239,
+      "sha256": "29393b270824857736e2ea62f6ac9859bc3001be65146a3586470629f1ce1e49",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_month_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_observed_B.rds",
+      "bytes": 3141772,
+      "sha256": "00a675a953099e240ca921a4d8587cca96df36ed5c9f6e988a60af37c953ff30",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_observed_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_reference_B.rds",
+      "bytes": 3425924,
+      "sha256": "b623c079802637056935812dbac876ae4e6b91a7a0dd6bb4e1c17b7559fc4bd3",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_reference_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_weight3_B.rds",
+      "bytes": 3044288,
+      "sha256": "b8c635fcdd170e56206e93858484f2138d84be35f3877d48356c4a03242b4a6d",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_ablation_weight3_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_legacy_B.rds",
+      "bytes": 2978319,
+      "sha256": "f8769f99ba7a3d638a62f731c7d5806da47297668e9044dc61ca4b081c91c8ef",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rf_legacy_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rpart_A.rds",
+      "bytes": 3129297,
+      "sha256": "2ec5afa6f907d6b237bb25937eb7ca7b2b76af8b0e656b90767a4e0f775d2605",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rpart_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rpart_B.rds",
+      "bytes": 3131620,
+      "sha256": "0fbc5b78dc3ea12a49d7eb802056a5909aa407c737e065902aca6c50b3fa3667",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rpart_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rpart_C.rds",
+      "bytes": 3123159,
+      "sha256": "7a3b8855cf3da4b59f1f42862b856c1ef45607241a304812a64f89c02f89fbb6",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__rpart_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__xgboost_A.rds",
+      "bytes": 3857518,
+      "sha256": "2bd5d8e3bb025086c050fcd9eab8363ff27efab7b76133adf64fd676b98bec5a",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__xgboost_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__xgboost_B.rds",
+      "bytes": 3882019,
+      "sha256": "00f9eff61e09623a0535e6376ca363a7699aec130a5be37d7979821427907b55",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__xgboost_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__xgboost_C.rds",
+      "bytes": 3883681,
+      "sha256": "9ac3f855245b8f18713c665e7be42708544bb3b7feac466a2f7e1fcc88735105",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/calibrate__xgboost_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glm_A.rds",
+      "bytes": 32570169,
+      "sha256": "6230244b143fa6e41017c00aeceeb213bba5326c3cbe805cb56c7195ba2cc20d",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glm_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glm_B.rds",
+      "bytes": 33535721,
+      "sha256": "479fad58dc7346fd96523b9895a54693b976807ea7ef590887607dcba1ccd46b",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glm_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glm_C.rds",
+      "bytes": 34407689,
+      "sha256": "30843abc049e092e3b36d5640bcbaa53e45b8ba67d305b2717b42b55b4477a7f",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glm_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glmnet_A.rds",
+      "bytes": 6034170,
+      "sha256": "4f574faa80107d824f9a9fc67d62f39adbb7d21058b4747154f5b65e3a1f6cd7",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glmnet_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glmnet_B.rds",
+      "bytes": 6044823,
+      "sha256": "76b64d1dc850f185aab5cfa50b95d0a2fe9d7600e15e861f5ffa983c94af0c1b",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glmnet_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glmnet_C.rds",
+      "bytes": 6048912,
+      "sha256": "797bed4580d493e9bbcafe0dd8de8d20d6fb85d65c77e441899fe7aa5bae7279",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__glmnet_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__ranger_A.rds",
+      "bytes": 5185938,
+      "sha256": "eca023071661ae61b658ddae671f7a11c6adb5cb260e5e6cbb1f0c3181714815",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__ranger_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__ranger_B.rds",
+      "bytes": 5018355,
+      "sha256": "8084fdf75d4128a1b0cfdfd6b6422a40101a46bf73b0ab2815e5d105f02a6cd8",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__ranger_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__ranger_C.rds",
+      "bytes": 5033010,
+      "sha256": "b3af4c7d2ac70b3b091319a4c46f7bc6fb86937e124589358594010ab984e89e",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__ranger_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_calendar_B.rds",
+      "bytes": 3069116,
+      "sha256": "b9c1b848287612427dc6818feadba1a7f86954592c90930652460fd64dbb9fb7",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_calendar_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_full_B.rds",
+      "bytes": 5020438,
+      "sha256": "d1e177706fbd5297e4be9641a7f231a1430e98c62feeaa81725090fe7b72e988",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_full_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_month_B.rds",
+      "bytes": 5160597,
+      "sha256": "17fa11b5140ab6468a969007bc240458b1a48a64a8e8f289f6255de6dd6acdb9",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_month_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_observed_B.rds",
+      "bytes": 5110399,
+      "sha256": "ff4140a96bcfe261cb4e341c72644a61d6d344b34fc0589ea97f571a8050c9a5",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_observed_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_reference_B.rds",
+      "bytes": 5237678,
+      "sha256": "119bbb427971db5091af10e686a12457c8d659b4a0c888f2d15775b7e2346b66",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_reference_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_weight3_B.rds",
+      "bytes": 5018362,
+      "sha256": "96e9dbb9accdff32db5526fb65bb535eecffeba11e62799eb2e3aeb87e135118",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_ablation_weight3_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_legacy_B.rds",
+      "bytes": 4539683,
+      "sha256": "ff0ac6171877b9232b6778b96a2879a9c67b0ac4600c25261ccd10b2b18ece99",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rf_legacy_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rpart_A.rds",
+      "bytes": 4884881,
+      "sha256": "828ea1208c2cffad24039106c53401c11820c54a3fd3c238171b89a0c20b7c78",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rpart_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rpart_B.rds",
+      "bytes": 4887266,
+      "sha256": "8757b463725da2594a09c7d82641b275ce4c93c038ab62d19edfb64e2ec19ba4",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rpart_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rpart_C.rds",
+      "bytes": 4928977,
+      "sha256": "0dae75cd49fc9710fd11fdde66e1387bb47868a39547555efbe2611007edaa1c",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__rpart_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__xgboost_A.rds",
+      "bytes": 5991558,
+      "sha256": "11a6bfe9f3228c99b8db522ccb467d847728015e5d2d3f8c7d37166f521dcd9b",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__xgboost_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__xgboost_B.rds",
+      "bytes": 6036660,
+      "sha256": "abee814c65b07030d87fdc08770907207c32e809d62a2e81ac393175497fa761",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__xgboost_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__xgboost_C.rds",
+      "bytes": 6039347,
+      "sha256": "3fc93d155a21644fc8992de19d9d1c47a3610f8cccd1917b69de5ca0f1da48e9",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/q4__xgboost_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glm_A.rds",
+      "bytes": 29033054,
+      "sha256": "cdad450e2b3495e375ccc93ff6bd49f1076df96df8a529906b111ceea79fff17",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glm_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glm_B.rds",
+      "bytes": 29900931,
+      "sha256": "51fffbd5b14e27fe3c5e146b191239a6c6d2ae3584dc8ec0220112ce8defc489",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glm_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glm_C.rds",
+      "bytes": 30692105,
+      "sha256": "8d5459bdbe50420fc5e932a02c7e08144413217c28052029e213e56d7ef0d2f1",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glm_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glmnet_A.rds",
+      "bytes": 5103581,
+      "sha256": "ae423fa9a6b56296afd4b0b1b48b6258f5f1fd0e2cf8f8c8c2eab5a9c9db2e20",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glmnet_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glmnet_B.rds",
+      "bytes": 5146511,
+      "sha256": "a4780f94d3f90cef607bc2a270fd5af442ce635b9df0a816c8b399d4218ef290",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glmnet_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glmnet_C.rds",
+      "bytes": 5149910,
+      "sha256": "0fbb8f50f1f82c94c020b459f845217e247403d7937733a801c9e31820f5a666",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__glmnet_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__ranger_A.rds",
+      "bytes": 4903100,
+      "sha256": "fa15eef8ab3568c692ca070d870b8aee530cb53d30bc25a1e5a18bb10013e7fa",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__ranger_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__ranger_B.rds",
+      "bytes": 4669053,
+      "sha256": "de36c23a2ed6bc82adc07433cbcf2685248e474c3277989a0422e41c85913698",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__ranger_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__ranger_C.rds",
+      "bytes": 4704049,
+      "sha256": "1e0d3bcbb5e65db3d4e524a2856e811e4e8f3e7dceda6be46c007e4d87804642",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__ranger_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_calendar_B.rds",
+      "bytes": 2711344,
+      "sha256": "58ea3b0fbd192ef16595935af72b8c09dff2e56494e58078e8fd35d869efe3d4",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_calendar_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_full_B.rds",
+      "bytes": 4669361,
+      "sha256": "d0d551bacad8201961394491a91caac5b3c9c71b90167716ca9b8201f65c6183",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_full_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_month_B.rds",
+      "bytes": 4650637,
+      "sha256": "ec3ec32a5fb14ac6a8062abf6a74ae37ce3b740cd2cecaec86f09c8667486154",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_month_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_observed_B.rds",
+      "bytes": 4782303,
+      "sha256": "d33c7cabcadef1162afd17293cae377fd1cbed6cb306e3b9b58564f474c63f74",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_observed_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_reference_B.rds",
+      "bytes": 4834108,
+      "sha256": "d0d386471173e53cd1147e7f88cea423149fafcd66b9793f85f431f157c59d79",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_reference_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_weight3_B.rds",
+      "bytes": 4669066,
+      "sha256": "eb324cd45a56eaf75fc7c45ddb6d2cb148f57e374ca4a61c63ce3eb908422fe9",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_ablation_weight3_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_legacy_B.rds",
+      "bytes": 3927847,
+      "sha256": "4491ce143bb0369d0a6fa9675d740d5751443ff87d5037b268dda0eac3ae9713",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rf_legacy_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rpart_A.rds",
+      "bytes": 4140212,
+      "sha256": "ec58b83f8b5fffa6fe099ad7d6892e0f7ece94bc343c2036d0c8d5bf07fe9444",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rpart_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rpart_B.rds",
+      "bytes": 4155928,
+      "sha256": "4199ad714552def1f7b824acc751aa9ca72055dc5f66139f996bac62143a99a3",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rpart_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rpart_C.rds",
+      "bytes": 4155895,
+      "sha256": "c928ba3fe4979abfd67dca9f57adcfad8d82d25cc6e446a9ff36ed95706f7c15",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__rpart_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__xgboost_A.rds",
+      "bytes": 5105851,
+      "sha256": "9b4a417e24c3de11dfd2cde0f8c69a3db24b43cd649b76f66ad4e53f121d26f7",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__xgboost_A.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__xgboost_B.rds",
+      "bytes": 5132068,
+      "sha256": "602edd50f48be865a9c4f0b45e3c793549da510e857e8b3f91bf930a8e37dc4c",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__xgboost_B.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__xgboost_C.rds",
+      "bytes": 5130389,
+      "sha256": "3bca37cdf1d6d6a70a7f369f2a51807d8ddd4b50acfe8eea62eac0f5de783508",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/models/september__xgboost_C.rds"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/package_install_attempt1.log",
+      "bytes": 1058,
+      "sha256": "a8f3627271a0a1cd55efe137a8879480ed830f42485f930b6bb3daca63617cf6",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/package_install_attempt1.log"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/package_install.log",
+      "bytes": 1284,
+      "sha256": "b736d5f22f386747857c81450205c71efff7ad844b4cdb3fa0ba8c55cc879350",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/package_install.log"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/parameter_selection.json",
+      "bytes": 4907,
+      "sha256": "77ba713fda1595822849d24b38c9f5757618d2826731f2695179ff965e70f472",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/parameter_selection.json"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/parse_check.log",
+      "bytes": 35398,
+      "sha256": "06a8c84c7afb22d3ff9ed878c0fe26a8dd9865f8c1b386334b686a18f3a6b6f8",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/parse_check.log"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/protocol.md",
+      "bytes": 5124,
+      "sha256": "f3415cddf402642e01cc71c1291fef6266e9308935565570f0df0e7d1087d8c0",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/protocol.md"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/README.md",
+      "bytes": 2139,
+      "sha256": "a3bda798c71fad98cade9f7caa8904ef6afd82005ec20d5e6f8cacc30eabb80a",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/README.md"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/recipes.json",
+      "bytes": 5408,
+      "sha256": "6dd4a1a00b8fe8c2c4f2710e43eb93943a34cd3b1889724f67cc3d4314ae508d",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/recipes.json"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/recommended_model.json",
+      "bytes": 123,
+      "sha256": "f75fad004192768ba4c83b820f5876189fd8fd018a9b9b5570bef871c78acead",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/recommended_model.json"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/render_execution.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/render_execution.log"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/results.md",
+      "bytes": 18904,
+      "sha256": "9bce39b55e6afa0e2ad0652bc0642000abad47408fd7dbeb286f77aa01f9fcd9",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/results.md"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/scripts/install_packages.R",
+      "bytes": 1024,
+      "sha256": "772698559dd721bf4d037e4e563be9d4248a8fde3ba3f9887551ace6066e696a",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/scripts/install_packages.R"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/scripts/render_results.R",
+      "bytes": 32479,
+      "sha256": "5daab6bd71b52e8235dabb34d123998fc86f6ea0e0c251ef6aea9c43183ecc61",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/scripts/render_results.R"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/scripts/run_improvement.R",
+      "bytes": 26635,
+      "sha256": "fbe02c8bb6586845b5a507ba2fd70fe71d843fcac42a2d4386b05a3281361cb9",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/scripts/run_improvement.R"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/scripts/verify_improvement.R",
+      "bytes": 8899,
+      "sha256": "216a8452679925850813aac567366bba71be2a04a0edc32116c5f190b4988f6a",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/scripts/verify_improvement.R"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/selected_thresholds.json",
+      "bytes": 2688,
+      "sha256": "2edb0e78a5eaedb567543826a3f9020d34d56a33ee51abc36778edbb0cbbc113",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/selected_thresholds.json"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/sessionInfo.txt",
+      "bytes": 1435,
+      "sha256": "708df6dfaff0d184b963596c1ba15c67fa932f5c34992a5cf80c99948f74f5b3",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/sessionInfo.txt"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/abc_comparison.csv",
+      "bytes": 41933,
+      "sha256": "99973cf9c217e045a3a7bbcc7a4b5d2ece2793ae0fd997e07b1701948a49d5fc",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/abc_comparison.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/calibration_bins.csv",
+      "bytes": 53283,
+      "sha256": "3a273cde36c75f59fbf0bac4db6bb97b68e83da209adc9dcaf2c31e548c2d877",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/calibration_bins.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/coefficient_stability.csv",
+      "bytes": 278,
+      "sha256": "3959c3ad04b373e051704b9fcc65c8b94ecf982d25b148ab16c95af5c165c6c3",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/coefficient_stability.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/coefficients.csv",
+      "bytes": 81365,
+      "sha256": "76dbbc8f3518f58cba7b4d056bb5f6affd973acbfcd6f5883730d7acd88cdd2c",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/coefficients.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/confusion_matrices.csv",
+      "bytes": 50542,
+      "sha256": "cd4556078f8ba5629b4e935bc27975a710355bea318d2a2eb38c5d3e4fa2bf8e",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/confusion_matrices.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/exclusions.csv",
+      "bytes": 99,
+      "sha256": "d65d3073ce3edf838fdac0a55931b54176d49ee500b34e265255de3a0a5ed54b",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/exclusions.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/experiment_config.csv",
+      "bytes": 46295,
+      "sha256": "bdd8ef1cd759514c9bf1a3c5b57147d41456a29668609751cdeb4e4bc9d67371",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/experiment_config.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/feature_ablation.csv",
+      "bytes": 13944,
+      "sha256": "0c869c09ea19ed28aeae1be5110379ca20326205689511da41d3e2d03a9ece0f",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/feature_ablation.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/feature_availability.csv",
+      "bytes": 542,
+      "sha256": "5a7c7869f515540468c0c471112496069244bd6790dff99c1688741b1a2ae39a",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/feature_availability.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/feature_missingness.csv",
+      "bytes": 464,
+      "sha256": "e987fd76e1d8409ccce089b6267d3ff70bf953a874fa2d4f2a10aa9dc20a14fd",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/feature_missingness.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/fold_labels.csv",
+      "bytes": 6831996,
+      "sha256": "913b85b12a8d35ba3cef95d11c3e075b504d7564352fd7fa2be2c64b573ed9e1",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/fold_labels.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/historical_reference.csv",
+      "bytes": 14018,
+      "sha256": "a8818e16c451b365782f126b9f13bb02574ed119bf63c71bc49e604bffa760fe",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/historical_reference.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/independent_verification.csv",
+      "bytes": 46911,
+      "sha256": "382c66f21c86d075d30933bf3012e15865ebb0c9ff0f43ae7c5b27738c7bb052",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/independent_verification.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/label_thresholds_tmp.csv",
+      "bytes": 25516,
+      "sha256": "908929adbd06a5f0d1133a281630e8351bc19816529a02faa77db3c014952f3f",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/label_thresholds_tmp.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/model_comparison.csv",
+      "bytes": 140927,
+      "sha256": "a474266c9eac5fe1c8259a9e3755a7311d6e3cf1b7945c08287ad007f32f18b6",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/model_comparison.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/model_warnings.csv",
+      "bytes": 31,
+      "sha256": "841cfc34e6672f30126ef6287bf21a4f18877a4da6db972fd85a63dd03839072",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/model_warnings.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/package_status.csv",
+      "bytes": 256,
+      "sha256": "defe320a2f189747c0d9771779c939b5497cce93d47e898eabbbe4ec0e4a7bc2",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/package_status.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/package_versions.csv",
+      "bytes": 194,
+      "sha256": "2581d1bc6d02744bcac1eaadfdaea05512ee503a700db98eb6b718eb3594e6c3",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/package_versions.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/parameter_selection.csv",
+      "bytes": 2588,
+      "sha256": "351f0f61276ded87af802970cd7d5c5187aa31b6419fa4efbf984366dc70aeeb",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/parameter_selection.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/past_feature_audit.csv",
+      "bytes": 4612756,
+      "sha256": "007c546ffdd524ff4bf1ef35cee47acbcf4f0f64d79b7c208fd02a4365286e4a",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/past_feature_audit.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/pre_evaluation_recommendation.csv",
+      "bytes": 861,
+      "sha256": "09b4c0ea96874316ceb93e73d4b3b371834e3f4330d3f4556383344ff254f154",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/pre_evaluation_recommendation.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/predictions.csv",
+      "bytes": 22517316,
+      "sha256": "eabff61e71a95e1a66af8d854adbed6eb03ea1b96becceb84e15012008faebfd",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/predictions.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/preprocessing.csv",
+      "bytes": 121370,
+      "sha256": "8f3d8ea0f2e9848271ae3b8f43897353278b8c5282694b149c6ae6b4646acd63",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/preprocessing.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/prior_diagnostic_inventory.csv",
+      "bytes": 101,
+      "sha256": "823adf9d11fa650e7d0a7c7201546dd55236f9187364a508f46285f2ac146e81",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/prior_diagnostic_inventory.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/probability_summary.csv",
+      "bytes": 17041,
+      "sha256": "73011eff0153050d03e48529ab6233ac26a2a40f26161975b4765c049f787f08",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/probability_summary.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/readonly_after.csv",
+      "bytes": 22666,
+      "sha256": "a401864bcf90ab56bf3238714dccf45e194da608b87ff224a7c34e7da6898211",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/readonly_after.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/readonly_before.csv",
+      "bytes": 22666,
+      "sha256": "a401864bcf90ab56bf3238714dccf45e194da608b87ff224a7c34e7da6898211",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/readonly_before.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/report_value_checks.csv",
+      "bytes": 603,
+      "sha256": "446610d4cb21c8715faf7071990c648282fe7e05e50554aba605bcd0ead3b26f",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/report_value_checks.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/saved_models.csv",
+      "bytes": 12388,
+      "sha256": "81db7a183b2dc46a653ff6e91cb46798067e37aa93a2d2214342ff7a7245e592",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/saved_models.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/split_summary.csv",
+      "bytes": 836,
+      "sha256": "84048ee70ca6e86a4545d2308ae72fdf06843eb099907d82c108298b448433ab",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/split_summary.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/threshold_comparison.csv",
+      "bytes": 3185265,
+      "sha256": "c3a1ee105a409d27c96eb3dad65c7d5277e8251d5dbe4102af77129437a84a44",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/threshold_comparison.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/tree_structure.csv",
+      "bytes": 2340,
+      "sha256": "df1cb72950afe4ae26682fb7713b3f326e06a5935aede562c3c5207f984c43d3",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/tree_structure.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/verification_checks.csv",
+      "bytes": 35208,
+      "sha256": "5aae2091a87875fb82e235452ef44283a1c58e32ce8abbc7de85645ef8bd3984",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/verification_checks.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/weight_comparison.csv",
+      "bytes": 476,
+      "sha256": "438dcce954f9d93f03a335bf69f5491aa5b329574d4e6c31bbdf64e7813259be",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/tables/weight_comparison.csv"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/verification_attempt2.log",
+      "bytes": 150,
+      "sha256": "fbdbc9804f28599bc55aff6b5b162f8e55d8bca32baea31261d2b64b142fc553",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/verification_attempt2.log"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/verification_execution.log",
+      "bytes": 97,
+      "sha256": "846d6be0bd1ef7c95263772b1344ded5c4c7f22545aea490b51f22b598d98397",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/verification_execution.log"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/visual_review.md",
+      "bytes": 1314,
+      "sha256": "93855f8aceb890f7813225f46144b134d3829b35b1de3f2733b4479322acdc86",
+      "_row": "/Users/minseo/Desktop/mining final/analysis/experiments/classification_improvement/visual_review.md"
+    }
+  ],
+  "independent_checks_passed": 976,
+  "independent_verification_at": "2026-12-06 15:50:26.639403",
+  "visual_review": "7 PNGs inspected; legend clipping and colorbar overlap corrected",
+  "final_metadata_checks": "passed: all threshold/ablation rows carry period, n/prevalence or companion cohort fields; verified model metrics file unchanged",
+  "finalized_at": "2026-12-06 15:51:53.318065"
+}

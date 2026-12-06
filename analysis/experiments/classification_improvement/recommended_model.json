@@ -1,0 +1,4 @@
+{
+  "selected_before_outer_evaluation": "xgboost_A",
+  "basis": "July constraints then F1 then AP; no outer scores used"
+}

@@ -1,0 +1,278 @@
+{
+  "glm_A": {
+    "cfg": {
+      "candidate": "glm_log",
+      "algo": "glm",
+      "interaction": false
+    },
+    "group": "A",
+    "variant": "full",
+    "role": "primary"
+  },
+  "glm_B": {
+    "cfg": {
+      "candidate": "glm_log",
+      "algo": "glm",
+      "interaction": false
+    },
+    "group": "B",
+    "variant": "full",
+    "role": "primary"
+  },
+  "glm_C": {
+    "cfg": {
+      "candidate": "glm_log",
+      "algo": "glm",
+      "interaction": false
+    },
+    "group": "C",
+    "variant": "full",
+    "role": "primary"
+  },
+  "glmnet_A": {
+    "cfg": {
+      "candidate": "enet_0_0.01",
+      "algo": "glmnet",
+      "alpha": 0,
+      "lambda": 0.01
+    },
+    "group": "A",
+    "variant": "full",
+    "role": "primary"
+  },
+  "glmnet_B": {
+    "cfg": {
+      "candidate": "enet_0_0.01",
+      "algo": "glmnet",
+      "alpha": 0,
+      "lambda": 0.01
+    },
+    "group": "B",
+    "variant": "full",
+    "role": "primary"
+  },
+  "glmnet_C": {
+    "cfg": {
+      "candidate": "enet_0_0.01",
+      "algo": "glmnet",
+      "alpha": 0,
+      "lambda": 0.01
+    },
+    "group": "C",
+    "variant": "full",
+    "role": "primary"
+  },
+  "ranger_A": {
+    "cfg": {
+      "candidate": "rf_weight3",
+      "algo": "ranger",
+      "mtry": "sqrt",
+      "minnode": 5,
+      "weight": 3
+    },
+    "group": "A",
+    "variant": "full",
+    "role": "primary"
+  },
+  "ranger_B": {
+    "cfg": {
+      "candidate": "rf_weight3",
+      "algo": "ranger",
+      "mtry": "sqrt",
+      "minnode": 5,
+      "weight": 3
+    },
+    "group": "B",
+    "variant": "full",
+    "role": "primary"
+  },
+  "ranger_C": {
+    "cfg": {
+      "candidate": "rf_weight3",
+      "algo": "ranger",
+      "mtry": "sqrt",
+      "minnode": 5,
+      "weight": 3
+    },
+    "group": "C",
+    "variant": "full",
+    "role": "primary"
+  },
+  "rpart_A": {
+    "cfg": {
+      "candidate": "tree_finer",
+      "algo": "rpart",
+      "cp": 0.001,
+      "minsplit": 80,
+      "minbucket": 25,
+      "cost": 1
+    },
+    "group": "A",
+    "variant": "full",
+    "role": "primary"
+  },
+  "rpart_B": {
+    "cfg": {
+      "candidate": "tree_finer",
+      "algo": "rpart",
+      "cp": 0.001,
+      "minsplit": 80,
+      "minbucket": 25,
+      "cost": 1
+    },
+    "group": "B",
+    "variant": "full",
+    "role": "primary"
+  },
+  "rpart_C": {
+    "cfg": {
+      "candidate": "tree_finer",
+      "algo": "rpart",
+      "cp": 0.001,
+      "minsplit": 80,
+      "minbucket": 25,
+      "cost": 1
+    },
+    "group": "C",
+    "variant": "full",
+    "role": "primary"
+  },
+  "xgboost_A": {
+    "cfg": {
+      "candidate": "xgb_shallow",
+      "algo": "xgboost",
+      "depth": 2,
+      "eta": 0.050000000000000003,
+      "rounds": 150,
+      "child": 10,
+      "subsample": 0.80000000000000004,
+      "colsample": 0.80000000000000004,
+      "alpha": 0,
+      "lambda": 5,
+      "weight": 1
+    },
+    "group": "A",
+    "variant": "full",
+    "role": "primary"
+  },
+  "xgboost_B": {
+    "cfg": {
+      "candidate": "xgb_shallow",
+      "algo": "xgboost",
+      "depth": 2,
+      "eta": 0.050000000000000003,
+      "rounds": 150,
+      "child": 10,
+      "subsample": 0.80000000000000004,
+      "colsample": 0.80000000000000004,
+      "alpha": 0,
+      "lambda": 5,
+      "weight": 1
+    },
+    "group": "B",
+    "variant": "full",
+    "role": "primary"
+  },
+  "xgboost_C": {
+    "cfg": {
+      "candidate": "xgb_shallow",
+      "algo": "xgboost",
+      "depth": 2,
+      "eta": 0.050000000000000003,
+      "rounds": 150,
+      "child": 10,
+      "subsample": 0.80000000000000004,
+      "colsample": 0.80000000000000004,
+      "alpha": 0,
+      "lambda": 5,
+      "weight": 1
+    },
+    "group": "C",
+    "variant": "full",
+    "role": "primary"
+  },
+  "rf_ablation_calendar_B": {
+    "cfg": {
+      "candidate": "rf_fixed_reference",
+      "algo": "ranger",
+      "mtry": "sqrt",
+      "minnode": 5,
+      "weight": 1
+    },
+    "group": "B",
+    "variant": "calendar",
+    "role": "ablation"
+  },
+  "rf_ablation_reference_B": {
+    "cfg": {
+      "candidate": "rf_fixed_reference",
+      "algo": "ranger",
+      "mtry": "sqrt",
+      "minnode": 5,
+      "weight": 1
+    },
+    "group": "B",
+    "variant": "reference",
+    "role": "ablation"
+  },
+  "rf_ablation_full_B": {
+    "cfg": {
+      "candidate": "rf_fixed_reference",
+      "algo": "ranger",
+      "mtry": "sqrt",
+      "minnode": 5,
+      "weight": 1
+    },
+    "group": "B",
+    "variant": "full",
+    "role": "ablation"
+  },
+  "rf_ablation_month_B": {
+    "cfg": {
+      "candidate": "rf_fixed_reference",
+      "algo": "ranger",
+      "mtry": "sqrt",
+      "minnode": 5,
+      "weight": 1
+    },
+    "group": "B",
+    "variant": "month",
+    "role": "ablation"
+  },
+  "rf_ablation_observed_B": {
+    "cfg": {
+      "candidate": "rf_fixed_reference",
+      "algo": "ranger",
+      "mtry": "sqrt",
+      "minnode": 5,
+      "weight": 1
+    },
+    "group": "B",
+    "variant": "observed",
+    "role": "ablation"
+  },
+  "rf_ablation_weight3_B": {
+    "cfg": {
+      "candidate": "rf_fixed_weight3",
+      "algo": "ranger",
+      "mtry": "sqrt",
+      "minnode": 5,
+      "weight": 3
+    },
+    "group": "B",
+    "variant": "full",
+    "role": "ablation"
+  },
+  "rf_legacy_B": {
+    "cfg": {
+      "candidate": "rf_fixed_reference",
+      "algo": "ranger",
+      "mtry": "sqrt",
+      "minnode": 5,
+      "weight": 1
+    },
+    "group": "B",
+    "variant": "legacy",
+    "role": "legacy_recipe"
+  }
+}

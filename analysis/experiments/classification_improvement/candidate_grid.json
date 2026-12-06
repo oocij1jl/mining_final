@@ -1,0 +1,139 @@
+[
+  {
+    "candidate": "glm_log",
+    "algo": "glm",
+    "interaction": false
+  },
+  {
+    "candidate": "glm_interaction",
+    "algo": "glm",
+    "interaction": true
+  },
+  {
+    "candidate": "tree_base",
+    "algo": "rpart",
+    "cp": 0.0050000000000000001,
+    "minsplit": 40,
+    "minbucket": 15,
+    "cost": 1
+  },
+  {
+    "candidate": "tree_finer",
+    "algo": "rpart",
+    "cp": 0.001,
+    "minsplit": 80,
+    "minbucket": 25,
+    "cost": 1
+  },
+  {
+    "candidate": "tree_cost3",
+    "algo": "rpart",
+    "cp": 0.001,
+    "minsplit": 80,
+    "minbucket": 25,
+    "cost": 3
+  },
+  {
+    "candidate": "rf_base",
+    "algo": "ranger",
+    "mtry": "sqrt",
+    "minnode": 5,
+    "weight": 1
+  },
+  {
+    "candidate": "rf_smooth",
+    "algo": "ranger",
+    "mtry": "half",
+    "minnode": 30,
+    "weight": 1
+  },
+  {
+    "candidate": "rf_weight3",
+    "algo": "ranger",
+    "mtry": "sqrt",
+    "minnode": 5,
+    "weight": 3
+  },
+  {
+    "candidate": "rf_smooth_weight3",
+    "algo": "ranger",
+    "mtry": "half",
+    "minnode": 30,
+    "weight": 3
+  },
+  {
+    "candidate": "xgb_shallow",
+    "algo": "xgboost",
+    "depth": 2,
+    "eta": 0.050000000000000003,
+    "rounds": 150,
+    "child": 10,
+    "subsample": 0.80000000000000004,
+    "colsample": 0.80000000000000004,
+    "alpha": 0,
+    "lambda": 5,
+    "weight": 1
+  },
+  {
+    "candidate": "xgb_deeper",
+    "algo": "xgboost",
+    "depth": 4,
+    "eta": 0.050000000000000003,
+    "rounds": 200,
+    "child": 20,
+    "subsample": 0.80000000000000004,
+    "colsample": 0.80000000000000004,
+    "alpha": 1,
+    "lambda": 10,
+    "weight": 1
+  },
+  {
+    "candidate": "xgb_weight3",
+    "algo": "xgboost",
+    "depth": 2,
+    "eta": 0.029999999999999999,
+    "rounds": 200,
+    "child": 20,
+    "subsample": 0.90000000000000002,
+    "colsample": 0.90000000000000002,
+    "alpha": 1,
+    "lambda": 10,
+    "weight": 3
+  },
+  {
+    "candidate": "enet_0_0.01",
+    "algo": "glmnet",
+    "alpha": 0,
+    "lambda": 0.01
+  },
+  {
+    "candidate": "enet_0_0.1",
+    "algo": "glmnet",
+    "alpha": 0,
+    "lambda": 0.10000000000000001
+  },
+  {
+    "candidate": "enet_0.5_0.01",
+    "algo": "glmnet",
+    "alpha": 0.5,
+    "lambda": 0.01
+  },
+  {
+    "candidate": "enet_0.5_0.1",
+    "algo": "glmnet",
+    "alpha": 0.5,
+    "lambda": 0.10000000000000001
+  },
+  {
+    "candidate": "enet_1_0.01",
+    "algo": "glmnet",
+    "alpha": 1,
+    "lambda": 0.01
+  },
+  {
+    "candidate": "enet_1_0.1",
+    "algo": "glmnet",
+    "alpha": 1,
+    "lambda": 0.10000000000000001
+  }
+]

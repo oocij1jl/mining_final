@@ -1,0 +1,10 @@
+"split","name","rows","missing_rows","missing_pct"
+"test","precipitation_mm_675",4752,4116,86.6161616161616
+"test","sdot_humidity_pct_median_1km",4752,748,15.7407407407407
+"test","sdot_temp_c_median_1km",4752,580,12.2053872053872
+"train","precipitation_mm_675",14760,12944,87.6964769647696
+"train","sdot_humidity_pct_median_1km",14760,372,2.52032520325203
+"train","sdot_temp_c_median_1km",14760,60,0.40650406504065
+"validation","precipitation_mm_675",4104,3308,80.6042884990253
+"validation","sdot_humidity_pct_median_1km",4104,196,4.77582846003899
+"validation","sdot_temp_c_median_1km",4104,28,0.682261208576998

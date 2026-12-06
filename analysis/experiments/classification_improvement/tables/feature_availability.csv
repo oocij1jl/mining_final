@@ -1,0 +1,8 @@
+"feature","availability","use"
+"calendar_station_hour","known_in_advance","A_B_C"
+"lag_boarding_rollings","past_observed_assumed_available","A_B_C"
+"lag1_SDoT_weather","past_observed_assumed_available","B_C"
+"same_day_SDoT_weather","not_available_next_day","separate_observed_sensitivity_and_legacy_references"
+"enhanced_concert_flag_count","prior_publication_history_unverified","C_conditional_retrospective"
+"actual_audience_API675_names","after_event_excluded","never"
+"current_boarding_alighting","target_or_after_event_excluded","never"

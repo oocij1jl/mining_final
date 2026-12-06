@@ -26,6 +26,8 @@
 | `temperature_c_675` | forecast_required | 실측값이다. 사전 예측에 쓰려면 기상 예보로 바꿔 넣어야 한다. 관측 지점과 산출 방식은 명세에 없다. |
 | `humidity_pct_675` | forecast_required | 위와 같다. |
 | `precipitation_mm_675` | forecast_required + uncertain | 실측값이다. 빈칸(관측 행의 85.8%)이 무강수인지는 공식 명세로 확인되지 않았다. |
+| `sdot_temp_c_*`, `sdot_humidity_pct_median_1km` (S-DoT) | forecast_required | 실측값이다. 사전 예측에는 예보값이 필요하다. 675와 지점·장비가 다르다(기온 평균 +1.3℃, 습도 −5.2%p). |
+| `sdot_temp_n_sensors`, `sdot_humidity_n_sensors`, `temp_availability` | uncertain(데이터 품질 플래그) | 센서 수와 출처 표시일 뿐 설명변수가 아니다. 10월에 S-DoT 결측이 몰려 있다. |
 | `wind_direction_raw_675` | uncertain | 라벨은 '풍향'인데 값이 0~8.4다. 각도가 아니어서 의미를 확인하지 못했다. |
 | `obs_parking_count_675` | observed_after_event + uncertain | 해당 시간이 지나야 확정된다. 시점 재고량인지 시간당 입차량인지 확인되지 않았다(의미를 확정하지 않음). |
 | `obs_visitor_count_675` | observed_after_event + uncertain | parking_count의 정확히 3배 또는 5배다. **독립 관측치가 아닐 가능성이 높다.** |

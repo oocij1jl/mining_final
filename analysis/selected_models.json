@@ -1,0 +1,7 @@
+{
+  "selection_basis": "validation_only",
+  "selected": {
+    "regression": "regression_ranger_A",
+    "classification": "classification_ranger_B"
+  }
+}

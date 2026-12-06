@@ -1,0 +1,16 @@
+"stage","experiment","nodes","leaves","split_variables","predicted_positive_at_half","train_positive_at_half"
+"tune","tree_base",1,1,"",0,0
+"tune","tree_finer",83,42,"temp_lag1;log_ratio7;humidity_lag1;hour;log_ratio1;day_of_week;log_sd28;log_sd7;change_signed_log",281,914
+"tune","tree_cost3",125,63,"temp_lag1;log_ratio7;humidity_lag1;log_lag1;hour;log_sd28;log_mean7;day_of_week;log_lag7;log_mean28;log_ratio1;change_signed_log;log_sd7",176,385
+"calibrate","rpart_A",49,25,"log_ratio7;log_ratio1;log_mean28;hour;log_sd7;change_signed_log;day_of_week;is_holiday;log_lag1;log_lag7",44,399
+"calibrate","rpart_B",73,37,"temp_lag1;log_ratio7;humidity_lag1;log_ratio1;day_of_week;hour;log_sd7;log_mean28;log_lag1;log_mean7;station_line;change_signed_log",72,578
+"calibrate","rpart_C",63,32,"temp_lag1;log_ratio7;humidity_lag1;log_ratio1;concert_count_enhanced;hour;log_mean7;log_sd28;day_of_week;log_lag1",139,623
+"august","rpart_A",45,23,"log_ratio7;log_ratio1;day_of_week;hour;log_lag7;station_line;log_mean7;log_sd28;log_mean28",26,577
+"august","rpart_B",81,41,"temp_lag1;log_ratio1;log_ratio7;hour;change_signed_log;humidity_lag1;day_of_week;log_sd28;log_lag1;log_mean28;log_sd7;log_mean7;log_lag7",32,657
+"august","rpart_C",73,37,"temp_lag1;log_ratio1;log_ratio7;hour;change_signed_log;concert_count_enhanced;humidity_lag1;day_of_week;log_sd28;log_lag1;log_lag7;log_mean7",26,760
+"september","rpart_A",67,34,"log_ratio7;log_ratio1;day_of_week;hour;log_sd28;log_mean28;log_lag7;log_mean7;log_sd7",78,592
+"september","rpart_B",117,59,"log_ratio7;temp_lag1;log_ratio1;humidity_lag1;hour;day_of_week;log_lag7;log_sd28;log_sd7;log_lag1;log_mean28;log_mean7",209,1077
+"september","rpart_C",117,59,"log_ratio7;temp_lag1;log_ratio1;humidity_lag1;hour;day_of_week;log_lag7;log_sd28;log_sd7;log_lag1;concert_count_enhanced;change_signed_log;log_mean28;log_mean7",178,1051
+"q4","rpart_A",51,26,"log_ratio7;log_ratio1;log_lag7;hour;day_of_week;change_signed_log;log_sd28;log_mean28;log_mean7;log_lag1;log_sd7",177,456
+"q4","rpart_B",51,26,"log_ratio7;log_ratio1;log_lag7;temp_lag1;hour;humidity_lag1;day_of_week;change_signed_log;log_sd7;log_mean7;log_mean28;log_lag1",300,636
+"q4","rpart_C",89,45,"log_ratio7;temp_lag1;log_ratio1;humidity_lag1;hour;concert_count_enhanced;day_of_week;log_sd28;change_signed_log;log_lag7;log_mean7;log_lag1",319,1083

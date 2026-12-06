@@ -1,0 +1,977 @@
+"check","passed"
+"raw_recompute_lag1",TRUE
+"raw_recompute_lag7",TRUE
+"raw_recompute_mean7",TRUE
+"raw_recompute_mean28",TRUE
+"raw_recompute_sd7",TRUE
+"raw_recompute_sd28",TRUE
+"raw_recompute_temp_lag1",TRUE
+"raw_recompute_humidity_lag1",TRUE
+"feature_dates_strictly_before_target",TRUE
+"tune training_quantiles",TRUE
+"tune labels",TRUE
+"tune date_disjoint",TRUE
+"tune glm_log same_rows",TRUE
+"tune glm_interaction same_rows",TRUE
+"tune tree_base same_rows",TRUE
+"tune tree_finer same_rows",TRUE
+"tune tree_cost3 same_rows",TRUE
+"tune rf_base same_rows",TRUE
+"tune rf_smooth same_rows",TRUE
+"tune rf_weight3 same_rows",TRUE
+"tune rf_smooth_weight3 same_rows",TRUE
+"tune xgb_shallow same_rows",TRUE
+"tune xgb_deeper same_rows",TRUE
+"tune xgb_weight3 same_rows",TRUE
+"tune enet_0_0.01 same_rows",TRUE
+"tune enet_0_0.1 same_rows",TRUE
+"tune enet_0.5_0.01 same_rows",TRUE
+"tune enet_0.5_0.1 same_rows",TRUE
+"tune enet_1_0.01 same_rows",TRUE
+"tune enet_1_0.1 same_rows",TRUE
+"calibrate training_quantiles",TRUE
+"calibrate labels",TRUE
+"calibrate date_disjoint",TRUE
+"calibrate glm_A same_rows",TRUE
+"calibrate glm_B same_rows",TRUE
+"calibrate glm_C same_rows",TRUE
+"calibrate glmnet_A same_rows",TRUE
+"calibrate glmnet_B same_rows",TRUE
+"calibrate glmnet_C same_rows",TRUE
+"calibrate ranger_A same_rows",TRUE
+"calibrate ranger_B same_rows",TRUE
+"calibrate ranger_C same_rows",TRUE
+"calibrate rpart_A same_rows",TRUE
+"calibrate rpart_B same_rows",TRUE
+"calibrate rpart_C same_rows",TRUE
+"calibrate xgboost_A same_rows",TRUE
+"calibrate xgboost_B same_rows",TRUE
+"calibrate xgboost_C same_rows",TRUE
+"calibrate rf_ablation_calendar_B same_rows",TRUE
+"calibrate rf_ablation_reference_B same_rows",TRUE
+"calibrate rf_ablation_full_B same_rows",TRUE
+"calibrate rf_ablation_month_B same_rows",TRUE
+"calibrate rf_ablation_observed_B same_rows",TRUE
+"calibrate rf_ablation_weight3_B same_rows",TRUE
+"calibrate rf_legacy_B same_rows",TRUE
+"august training_quantiles",TRUE
+"august labels",TRUE
+"august date_disjoint",TRUE
+"august glm_A same_rows",TRUE
+"august glm_B same_rows",TRUE
+"august glm_C same_rows",TRUE
+"august glmnet_A same_rows",TRUE
+"august glmnet_B same_rows",TRUE
+"august glmnet_C same_rows",TRUE
+"august ranger_A same_rows",TRUE
+"august ranger_B same_rows",TRUE
+"august ranger_C same_rows",TRUE
+"august rpart_A same_rows",TRUE
+"august rpart_B same_rows",TRUE
+"august rpart_C same_rows",TRUE
+"august xgboost_A same_rows",TRUE
+"august xgboost_B same_rows",TRUE
+"august xgboost_C same_rows",TRUE
+"august rf_ablation_calendar_B same_rows",TRUE
+"august rf_ablation_reference_B same_rows",TRUE
+"august rf_ablation_full_B same_rows",TRUE
+"august rf_ablation_month_B same_rows",TRUE
+"august rf_ablation_observed_B same_rows",TRUE
+"august rf_ablation_weight3_B same_rows",TRUE
+"august rf_legacy_B same_rows",TRUE
+"august always_zero same_rows",TRUE
+"august always_one same_rows",TRUE
+"september training_quantiles",TRUE
+"september labels",TRUE
+"september date_disjoint",TRUE
+"september glm_A same_rows",TRUE
+"september glm_B same_rows",TRUE
+"september glm_C same_rows",TRUE
+"september glmnet_A same_rows",TRUE
+"september glmnet_B same_rows",TRUE
+"september glmnet_C same_rows",TRUE
+"september ranger_A same_rows",TRUE
+"september ranger_B same_rows",TRUE
+"september ranger_C same_rows",TRUE
+"september rpart_A same_rows",TRUE
+"september rpart_B same_rows",TRUE
+"september rpart_C same_rows",TRUE
+"september xgboost_A same_rows",TRUE
+"september xgboost_B same_rows",TRUE
+"september xgboost_C same_rows",TRUE
+"september rf_ablation_calendar_B same_rows",TRUE
+"september rf_ablation_reference_B same_rows",TRUE
+"september rf_ablation_full_B same_rows",TRUE
+"september rf_ablation_month_B same_rows",TRUE
+"september rf_ablation_observed_B same_rows",TRUE
+"september rf_ablation_weight3_B same_rows",TRUE
+"september rf_legacy_B same_rows",TRUE
+"september always_zero same_rows",TRUE
+"september always_one same_rows",TRUE
+"q4 training_quantiles",TRUE
+"q4 labels",TRUE
+"q4 date_disjoint",TRUE
+"q4 glm_A same_rows",TRUE
+"q4 glm_B same_rows",TRUE
+"q4 glm_C same_rows",TRUE
+"q4 glmnet_A same_rows",TRUE
+"q4 glmnet_B same_rows",TRUE
+"q4 glmnet_C same_rows",TRUE
+"q4 ranger_A same_rows",TRUE
+"q4 ranger_B same_rows",TRUE
+"q4 ranger_C same_rows",TRUE
+"q4 rpart_A same_rows",TRUE
+"q4 rpart_B same_rows",TRUE
+"q4 rpart_C same_rows",TRUE
+"q4 xgboost_A same_rows",TRUE
+"q4 xgboost_B same_rows",TRUE
+"q4 xgboost_C same_rows",TRUE
+"q4 rf_ablation_calendar_B same_rows",TRUE
+"q4 rf_ablation_reference_B same_rows",TRUE
+"q4 rf_ablation_full_B same_rows",TRUE
+"q4 rf_ablation_month_B same_rows",TRUE
+"q4 rf_ablation_observed_B same_rows",TRUE
+"q4 rf_ablation_weight3_B same_rows",TRUE
+"q4 rf_legacy_B same_rows",TRUE
+"q4 always_zero same_rows",TRUE
+"q4 always_one same_rows",TRUE
+"calibrate glm_A new_process_saved_model_replay",TRUE
+"calibrate glm_B new_process_saved_model_replay",TRUE
+"calibrate glm_C new_process_saved_model_replay",TRUE
+"calibrate glmnet_A new_process_saved_model_replay",TRUE
+"calibrate glmnet_B new_process_saved_model_replay",TRUE
+"calibrate glmnet_C new_process_saved_model_replay",TRUE
+"calibrate ranger_A new_process_saved_model_replay",TRUE
+"calibrate ranger_B new_process_saved_model_replay",TRUE
+"calibrate ranger_C new_process_saved_model_replay",TRUE
+"calibrate rpart_A new_process_saved_model_replay",TRUE
+"calibrate rpart_B new_process_saved_model_replay",TRUE
+"calibrate rpart_C new_process_saved_model_replay",TRUE
+"calibrate xgboost_A new_process_saved_model_replay",TRUE
+"calibrate xgboost_B new_process_saved_model_replay",TRUE
+"calibrate xgboost_C new_process_saved_model_replay",TRUE
+"calibrate rf_ablation_calendar_B new_process_saved_model_replay",TRUE
+"calibrate rf_ablation_reference_B new_process_saved_model_replay",TRUE
+"calibrate rf_ablation_full_B new_process_saved_model_replay",TRUE
+"calibrate rf_ablation_month_B new_process_saved_model_replay",TRUE
+"calibrate rf_ablation_observed_B new_process_saved_model_replay",TRUE
+"calibrate rf_ablation_weight3_B new_process_saved_model_replay",TRUE
+"calibrate rf_legacy_B new_process_saved_model_replay",TRUE
+"august glm_A new_process_saved_model_replay",TRUE
+"august glm_B new_process_saved_model_replay",TRUE
+"august glm_C new_process_saved_model_replay",TRUE
+"august glmnet_A new_process_saved_model_replay",TRUE
+"august glmnet_B new_process_saved_model_replay",TRUE
+"august glmnet_C new_process_saved_model_replay",TRUE
+"august ranger_A new_process_saved_model_replay",TRUE
+"august ranger_B new_process_saved_model_replay",TRUE
+"august ranger_C new_process_saved_model_replay",TRUE
+"august rpart_A new_process_saved_model_replay",TRUE
+"august rpart_B new_process_saved_model_replay",TRUE
+"august rpart_C new_process_saved_model_replay",TRUE
+"august xgboost_A new_process_saved_model_replay",TRUE
+"august xgboost_B new_process_saved_model_replay",TRUE
+"august xgboost_C new_process_saved_model_replay",TRUE
+"august rf_ablation_calendar_B new_process_saved_model_replay",TRUE
+"august rf_ablation_reference_B new_process_saved_model_replay",TRUE
+"august rf_ablation_full_B new_process_saved_model_replay",TRUE
+"august rf_ablation_month_B new_process_saved_model_replay",TRUE
+"august rf_ablation_observed_B new_process_saved_model_replay",TRUE
+"august rf_ablation_weight3_B new_process_saved_model_replay",TRUE
+"august rf_legacy_B new_process_saved_model_replay",TRUE
+"september glm_A new_process_saved_model_replay",TRUE
+"september glm_B new_process_saved_model_replay",TRUE
+"september glm_C new_process_saved_model_replay",TRUE
+"september glmnet_A new_process_saved_model_replay",TRUE
+"september glmnet_B new_process_saved_model_replay",TRUE
+"september glmnet_C new_process_saved_model_replay",TRUE
+"september ranger_A new_process_saved_model_replay",TRUE
+"september ranger_B new_process_saved_model_replay",TRUE
+"september ranger_C new_process_saved_model_replay",TRUE
+"september rpart_A new_process_saved_model_replay",TRUE
+"september rpart_B new_process_saved_model_replay",TRUE
+"september rpart_C new_process_saved_model_replay",TRUE
+"september xgboost_A new_process_saved_model_replay",TRUE
+"september xgboost_B new_process_saved_model_replay",TRUE
+"september xgboost_C new_process_saved_model_replay",TRUE
+"september rf_ablation_calendar_B new_process_saved_model_replay",TRUE
+"september rf_ablation_reference_B new_process_saved_model_replay",TRUE
+"september rf_ablation_full_B new_process_saved_model_replay",TRUE
+"september rf_ablation_month_B new_process_saved_model_replay",TRUE
+"september rf_ablation_observed_B new_process_saved_model_replay",TRUE
+"september rf_ablation_weight3_B new_process_saved_model_replay",TRUE
+"september rf_legacy_B new_process_saved_model_replay",TRUE
+"q4 glm_A new_process_saved_model_replay",TRUE
+"q4 glm_B new_process_saved_model_replay",TRUE
+"q4 glm_C new_process_saved_model_replay",TRUE
+"q4 glmnet_A new_process_saved_model_replay",TRUE
+"q4 glmnet_B new_process_saved_model_replay",TRUE
+"q4 glmnet_C new_process_saved_model_replay",TRUE
+"q4 ranger_A new_process_saved_model_replay",TRUE
+"q4 ranger_B new_process_saved_model_replay",TRUE
+"q4 ranger_C new_process_saved_model_replay",TRUE
+"q4 rpart_A new_process_saved_model_replay",TRUE
+"q4 rpart_B new_process_saved_model_replay",TRUE
+"q4 rpart_C new_process_saved_model_replay",TRUE
+"q4 xgboost_A new_process_saved_model_replay",TRUE
+"q4 xgboost_B new_process_saved_model_replay",TRUE
+"q4 xgboost_C new_process_saved_model_replay",TRUE
+"q4 rf_ablation_calendar_B new_process_saved_model_replay",TRUE
+"q4 rf_ablation_reference_B new_process_saved_model_replay",TRUE
+"q4 rf_ablation_full_B new_process_saved_model_replay",TRUE
+"q4 rf_ablation_month_B new_process_saved_model_replay",TRUE
+"q4 rf_ablation_observed_B new_process_saved_model_replay",TRUE
+"q4 rf_ablation_weight3_B new_process_saved_model_replay",TRUE
+"q4 rf_legacy_B new_process_saved_model_replay",TRUE
+"probability_range",TRUE
+"tune glm_log fixed_0.5 counts",TRUE
+"tune glm_log fixed_0.5 metrics",TRUE
+"tune glm_log fixed_0.5 ranking_and_brier",TRUE
+"tune glm_interaction fixed_0.5 counts",TRUE
+"tune glm_interaction fixed_0.5 metrics",TRUE
+"tune glm_interaction fixed_0.5 ranking_and_brier",TRUE
+"tune tree_base fixed_0.5 counts",TRUE
+"tune tree_base fixed_0.5 metrics",TRUE
+"tune tree_base fixed_0.5 ranking_and_brier",TRUE
+"tune tree_finer fixed_0.5 counts",TRUE
+"tune tree_finer fixed_0.5 metrics",TRUE
+"tune tree_finer fixed_0.5 ranking_and_brier",TRUE
+"tune tree_cost3 fixed_0.5 counts",TRUE
+"tune tree_cost3 fixed_0.5 metrics",TRUE
+"tune tree_cost3 fixed_0.5 ranking_and_brier",TRUE
+"tune rf_base fixed_0.5 counts",TRUE
+"tune rf_base fixed_0.5 metrics",TRUE
+"tune rf_base fixed_0.5 ranking_and_brier",TRUE
+"tune rf_smooth fixed_0.5 counts",TRUE
+"tune rf_smooth fixed_0.5 metrics",TRUE
+"tune rf_smooth fixed_0.5 ranking_and_brier",TRUE
+"tune rf_weight3 fixed_0.5 counts",TRUE
+"tune rf_weight3 fixed_0.5 metrics",TRUE
+"tune rf_weight3 fixed_0.5 ranking_and_brier",TRUE
+"tune rf_smooth_weight3 fixed_0.5 counts",TRUE
+"tune rf_smooth_weight3 fixed_0.5 metrics",TRUE
+"tune rf_smooth_weight3 fixed_0.5 ranking_and_brier",TRUE
+"tune xgb_shallow fixed_0.5 counts",TRUE
+"tune xgb_shallow fixed_0.5 metrics",TRUE
+"tune xgb_shallow fixed_0.5 ranking_and_brier",TRUE
+"tune xgb_deeper fixed_0.5 counts",TRUE
+"tune xgb_deeper fixed_0.5 metrics",TRUE
+"tune xgb_deeper fixed_0.5 ranking_and_brier",TRUE
+"tune xgb_weight3 fixed_0.5 counts",TRUE
+"tune xgb_weight3 fixed_0.5 metrics",TRUE
+"tune xgb_weight3 fixed_0.5 ranking_and_brier",TRUE
+"tune enet_0_0.01 fixed_0.5 counts",TRUE
+"tune enet_0_0.01 fixed_0.5 metrics",TRUE
+"tune enet_0_0.01 fixed_0.5 ranking_and_brier",TRUE
+"tune enet_0_0.1 fixed_0.5 counts",TRUE
+"tune enet_0_0.1 fixed_0.5 metrics",TRUE
+"tune enet_0_0.1 fixed_0.5 ranking_and_brier",TRUE
+"tune enet_0.5_0.01 fixed_0.5 counts",TRUE
+"tune enet_0.5_0.01 fixed_0.5 metrics",TRUE
+"tune enet_0.5_0.01 fixed_0.5 ranking_and_brier",TRUE
+"tune enet_0.5_0.1 fixed_0.5 counts",TRUE
+"tune enet_0.5_0.1 fixed_0.5 metrics",TRUE
+"tune enet_0.5_0.1 fixed_0.5 ranking_and_brier",TRUE
+"tune enet_1_0.01 fixed_0.5 counts",TRUE
+"tune enet_1_0.01 fixed_0.5 metrics",TRUE
+"tune enet_1_0.01 fixed_0.5 ranking_and_brier",TRUE
+"tune enet_1_0.1 fixed_0.5 counts",TRUE
+"tune enet_1_0.1 fixed_0.5 metrics",TRUE
+"tune enet_1_0.1 fixed_0.5 ranking_and_brier",TRUE
+"calibrate glm_A fixed_0.5 counts",TRUE
+"calibrate glm_A fixed_0.5 metrics",TRUE
+"calibrate glm_A fixed_0.5 ranking_and_brier",TRUE
+"calibrate glm_A july_constrained_F1 counts",TRUE
+"calibrate glm_A july_constrained_F1 metrics",TRUE
+"calibrate glm_A july_constrained_F1 ranking_and_brier",TRUE
+"calibrate glm_A threshold_frozen",TRUE
+"calibrate glm_B fixed_0.5 counts",TRUE
+"calibrate glm_B fixed_0.5 metrics",TRUE
+"calibrate glm_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate glm_B july_constrained_F1 counts",TRUE
+"calibrate glm_B july_constrained_F1 metrics",TRUE
+"calibrate glm_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate glm_B threshold_frozen",TRUE
+"calibrate glm_C fixed_0.5 counts",TRUE
+"calibrate glm_C fixed_0.5 metrics",TRUE
+"calibrate glm_C fixed_0.5 ranking_and_brier",TRUE
+"calibrate glm_C july_constrained_F1 counts",TRUE
+"calibrate glm_C july_constrained_F1 metrics",TRUE
+"calibrate glm_C july_constrained_F1 ranking_and_brier",TRUE
+"calibrate glm_C threshold_frozen",TRUE
+"calibrate glmnet_A fixed_0.5 counts",TRUE
+"calibrate glmnet_A fixed_0.5 metrics",TRUE
+"calibrate glmnet_A fixed_0.5 ranking_and_brier",TRUE
+"calibrate glmnet_A july_constrained_F1 counts",TRUE
+"calibrate glmnet_A july_constrained_F1 metrics",TRUE
+"calibrate glmnet_A july_constrained_F1 ranking_and_brier",TRUE
+"calibrate glmnet_A threshold_frozen",TRUE
+"calibrate glmnet_B fixed_0.5 counts",TRUE
+"calibrate glmnet_B fixed_0.5 metrics",TRUE
+"calibrate glmnet_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate glmnet_B july_constrained_F1 counts",TRUE
+"calibrate glmnet_B july_constrained_F1 metrics",TRUE
+"calibrate glmnet_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate glmnet_B threshold_frozen",TRUE
+"calibrate glmnet_C fixed_0.5 counts",TRUE
+"calibrate glmnet_C fixed_0.5 metrics",TRUE
+"calibrate glmnet_C fixed_0.5 ranking_and_brier",TRUE
+"calibrate glmnet_C july_constrained_F1 counts",TRUE
+"calibrate glmnet_C july_constrained_F1 metrics",TRUE
+"calibrate glmnet_C july_constrained_F1 ranking_and_brier",TRUE
+"calibrate glmnet_C threshold_frozen",TRUE
+"calibrate ranger_A fixed_0.5 counts",TRUE
+"calibrate ranger_A fixed_0.5 metrics",TRUE
+"calibrate ranger_A fixed_0.5 ranking_and_brier",TRUE
+"calibrate ranger_A july_constrained_F1 counts",TRUE
+"calibrate ranger_A july_constrained_F1 metrics",TRUE
+"calibrate ranger_A july_constrained_F1 ranking_and_brier",TRUE
+"calibrate ranger_A threshold_frozen",TRUE
+"calibrate ranger_B fixed_0.5 counts",TRUE
+"calibrate ranger_B fixed_0.5 metrics",TRUE
+"calibrate ranger_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate ranger_B july_constrained_F1 counts",TRUE
+"calibrate ranger_B july_constrained_F1 metrics",TRUE
+"calibrate ranger_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate ranger_B threshold_frozen",TRUE
+"calibrate ranger_C fixed_0.5 counts",TRUE
+"calibrate ranger_C fixed_0.5 metrics",TRUE
+"calibrate ranger_C fixed_0.5 ranking_and_brier",TRUE
+"calibrate ranger_C july_constrained_F1 counts",TRUE
+"calibrate ranger_C july_constrained_F1 metrics",TRUE
+"calibrate ranger_C july_constrained_F1 ranking_and_brier",TRUE
+"calibrate ranger_C threshold_frozen",TRUE
+"calibrate rpart_A fixed_0.5 counts",TRUE
+"calibrate rpart_A fixed_0.5 metrics",TRUE
+"calibrate rpart_A fixed_0.5 ranking_and_brier",TRUE
+"calibrate rpart_A july_constrained_F1 counts",TRUE
+"calibrate rpart_A july_constrained_F1 metrics",TRUE
+"calibrate rpart_A july_constrained_F1 ranking_and_brier",TRUE
+"calibrate rpart_A threshold_frozen",TRUE
+"calibrate rpart_B fixed_0.5 counts",TRUE
+"calibrate rpart_B fixed_0.5 metrics",TRUE
+"calibrate rpart_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate rpart_B july_constrained_F1 counts",TRUE
+"calibrate rpart_B july_constrained_F1 metrics",TRUE
+"calibrate rpart_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate rpart_B threshold_frozen",TRUE
+"calibrate rpart_C fixed_0.5 counts",TRUE
+"calibrate rpart_C fixed_0.5 metrics",TRUE
+"calibrate rpart_C fixed_0.5 ranking_and_brier",TRUE
+"calibrate rpart_C july_constrained_F1 counts",TRUE
+"calibrate rpart_C july_constrained_F1 metrics",TRUE
+"calibrate rpart_C july_constrained_F1 ranking_and_brier",TRUE
+"calibrate rpart_C threshold_frozen",TRUE
+"calibrate xgboost_A fixed_0.5 counts",TRUE
+"calibrate xgboost_A fixed_0.5 metrics",TRUE
+"calibrate xgboost_A fixed_0.5 ranking_and_brier",TRUE
+"calibrate xgboost_A july_constrained_F1 counts",TRUE
+"calibrate xgboost_A july_constrained_F1 metrics",TRUE
+"calibrate xgboost_A july_constrained_F1 ranking_and_brier",TRUE
+"calibrate xgboost_A threshold_frozen",TRUE
+"calibrate xgboost_B fixed_0.5 counts",TRUE
+"calibrate xgboost_B fixed_0.5 metrics",TRUE
+"calibrate xgboost_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate xgboost_B july_constrained_F1 counts",TRUE
+"calibrate xgboost_B july_constrained_F1 metrics",TRUE
+"calibrate xgboost_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate xgboost_B threshold_frozen",TRUE
+"calibrate xgboost_C fixed_0.5 counts",TRUE
+"calibrate xgboost_C fixed_0.5 metrics",TRUE
+"calibrate xgboost_C fixed_0.5 ranking_and_brier",TRUE
+"calibrate xgboost_C july_constrained_F1 counts",TRUE
+"calibrate xgboost_C july_constrained_F1 metrics",TRUE
+"calibrate xgboost_C july_constrained_F1 ranking_and_brier",TRUE
+"calibrate xgboost_C threshold_frozen",TRUE
+"calibrate rf_ablation_calendar_B fixed_0.5 counts",TRUE
+"calibrate rf_ablation_calendar_B fixed_0.5 metrics",TRUE
+"calibrate rf_ablation_calendar_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate rf_ablation_calendar_B july_constrained_F1 counts",TRUE
+"calibrate rf_ablation_calendar_B july_constrained_F1 metrics",TRUE
+"calibrate rf_ablation_calendar_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate rf_ablation_calendar_B threshold_frozen",TRUE
+"calibrate rf_ablation_reference_B fixed_0.5 counts",TRUE
+"calibrate rf_ablation_reference_B fixed_0.5 metrics",TRUE
+"calibrate rf_ablation_reference_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate rf_ablation_reference_B july_constrained_F1 counts",TRUE
+"calibrate rf_ablation_reference_B july_constrained_F1 metrics",TRUE
+"calibrate rf_ablation_reference_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate rf_ablation_reference_B threshold_frozen",TRUE
+"calibrate rf_ablation_full_B fixed_0.5 counts",TRUE
+"calibrate rf_ablation_full_B fixed_0.5 metrics",TRUE
+"calibrate rf_ablation_full_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate rf_ablation_full_B july_constrained_F1 counts",TRUE
+"calibrate rf_ablation_full_B july_constrained_F1 metrics",TRUE
+"calibrate rf_ablation_full_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate rf_ablation_full_B threshold_frozen",TRUE
+"calibrate rf_ablation_month_B fixed_0.5 counts",TRUE
+"calibrate rf_ablation_month_B fixed_0.5 metrics",TRUE
+"calibrate rf_ablation_month_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate rf_ablation_month_B july_constrained_F1 counts",TRUE
+"calibrate rf_ablation_month_B july_constrained_F1 metrics",TRUE
+"calibrate rf_ablation_month_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate rf_ablation_month_B threshold_frozen",TRUE
+"calibrate rf_ablation_observed_B fixed_0.5 counts",TRUE
+"calibrate rf_ablation_observed_B fixed_0.5 metrics",TRUE
+"calibrate rf_ablation_observed_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate rf_ablation_observed_B july_constrained_F1 counts",TRUE
+"calibrate rf_ablation_observed_B july_constrained_F1 metrics",TRUE
+"calibrate rf_ablation_observed_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate rf_ablation_observed_B threshold_frozen",TRUE
+"calibrate rf_ablation_weight3_B fixed_0.5 counts",TRUE
+"calibrate rf_ablation_weight3_B fixed_0.5 metrics",TRUE
+"calibrate rf_ablation_weight3_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate rf_ablation_weight3_B july_constrained_F1 counts",TRUE
+"calibrate rf_ablation_weight3_B july_constrained_F1 metrics",TRUE
+"calibrate rf_ablation_weight3_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate rf_ablation_weight3_B threshold_frozen",TRUE
+"calibrate rf_legacy_B fixed_0.5 counts",TRUE
+"calibrate rf_legacy_B fixed_0.5 metrics",TRUE
+"calibrate rf_legacy_B fixed_0.5 ranking_and_brier",TRUE
+"calibrate rf_legacy_B july_constrained_F1 counts",TRUE
+"calibrate rf_legacy_B july_constrained_F1 metrics",TRUE
+"calibrate rf_legacy_B july_constrained_F1 ranking_and_brier",TRUE
+"calibrate rf_legacy_B threshold_frozen",TRUE
+"august glm_A fixed_0.5 counts",TRUE
+"august glm_A fixed_0.5 metrics",TRUE
+"august glm_A fixed_0.5 ranking_and_brier",TRUE
+"august glm_A july_constrained_F1 counts",TRUE
+"august glm_A july_constrained_F1 metrics",TRUE
+"august glm_A july_constrained_F1 ranking_and_brier",TRUE
+"august glm_A threshold_frozen",TRUE
+"august glm_B fixed_0.5 counts",TRUE
+"august glm_B fixed_0.5 metrics",TRUE
+"august glm_B fixed_0.5 ranking_and_brier",TRUE
+"august glm_B july_constrained_F1 counts",TRUE
+"august glm_B july_constrained_F1 metrics",TRUE
+"august glm_B july_constrained_F1 ranking_and_brier",TRUE
+"august glm_B threshold_frozen",TRUE
+"august glm_C fixed_0.5 counts",TRUE
+"august glm_C fixed_0.5 metrics",TRUE
+"august glm_C fixed_0.5 ranking_and_brier",TRUE
+"august glm_C july_constrained_F1 counts",TRUE
+"august glm_C july_constrained_F1 metrics",TRUE
+"august glm_C july_constrained_F1 ranking_and_brier",TRUE
+"august glm_C threshold_frozen",TRUE
+"august glmnet_A fixed_0.5 counts",TRUE
+"august glmnet_A fixed_0.5 metrics",TRUE
+"august glmnet_A fixed_0.5 ranking_and_brier",TRUE
+"august glmnet_A july_constrained_F1 counts",TRUE
+"august glmnet_A july_constrained_F1 metrics",TRUE
+"august glmnet_A july_constrained_F1 ranking_and_brier",TRUE
+"august glmnet_A threshold_frozen",TRUE
+"august glmnet_B fixed_0.5 counts",TRUE
+"august glmnet_B fixed_0.5 metrics",TRUE
+"august glmnet_B fixed_0.5 ranking_and_brier",TRUE
+"august glmnet_B july_constrained_F1 counts",TRUE
+"august glmnet_B july_constrained_F1 metrics",TRUE
+"august glmnet_B july_constrained_F1 ranking_and_brier",TRUE
+"august glmnet_B threshold_frozen",TRUE
+"august glmnet_C fixed_0.5 counts",TRUE
+"august glmnet_C fixed_0.5 metrics",TRUE
+"august glmnet_C fixed_0.5 ranking_and_brier",TRUE
+"august glmnet_C july_constrained_F1 counts",TRUE
+"august glmnet_C july_constrained_F1 metrics",TRUE
+"august glmnet_C july_constrained_F1 ranking_and_brier",TRUE
+"august glmnet_C threshold_frozen",TRUE
+"august ranger_A fixed_0.5 counts",TRUE
+"august ranger_A fixed_0.5 metrics",TRUE
+"august ranger_A fixed_0.5 ranking_and_brier",TRUE
+"august ranger_A july_constrained_F1 counts",TRUE
+"august ranger_A july_constrained_F1 metrics",TRUE
+"august ranger_A july_constrained_F1 ranking_and_brier",TRUE
+"august ranger_A threshold_frozen",TRUE
+"august ranger_B fixed_0.5 counts",TRUE
+"august ranger_B fixed_0.5 metrics",TRUE
+"august ranger_B fixed_0.5 ranking_and_brier",TRUE
+"august ranger_B july_constrained_F1 counts",TRUE
+"august ranger_B july_constrained_F1 metrics",TRUE
+"august ranger_B july_constrained_F1 ranking_and_brier",TRUE
+"august ranger_B threshold_frozen",TRUE
+"august ranger_C fixed_0.5 counts",TRUE
+"august ranger_C fixed_0.5 metrics",TRUE
+"august ranger_C fixed_0.5 ranking_and_brier",TRUE
+"august ranger_C july_constrained_F1 counts",TRUE
+"august ranger_C july_constrained_F1 metrics",TRUE
+"august ranger_C july_constrained_F1 ranking_and_brier",TRUE
+"august ranger_C threshold_frozen",TRUE
+"august rpart_A fixed_0.5 counts",TRUE
+"august rpart_A fixed_0.5 metrics",TRUE
+"august rpart_A fixed_0.5 ranking_and_brier",TRUE
+"august rpart_A july_constrained_F1 counts",TRUE
+"august rpart_A july_constrained_F1 metrics",TRUE
+"august rpart_A july_constrained_F1 ranking_and_brier",TRUE
+"august rpart_A threshold_frozen",TRUE
+"august rpart_B fixed_0.5 counts",TRUE
+"august rpart_B fixed_0.5 metrics",TRUE
+"august rpart_B fixed_0.5 ranking_and_brier",TRUE
+"august rpart_B july_constrained_F1 counts",TRUE
+"august rpart_B july_constrained_F1 metrics",TRUE
+"august rpart_B july_constrained_F1 ranking_and_brier",TRUE
+"august rpart_B threshold_frozen",TRUE
+"august rpart_C fixed_0.5 counts",TRUE
+"august rpart_C fixed_0.5 metrics",TRUE
+"august rpart_C fixed_0.5 ranking_and_brier",TRUE
+"august rpart_C july_constrained_F1 counts",TRUE
+"august rpart_C july_constrained_F1 metrics",TRUE
+"august rpart_C july_constrained_F1 ranking_and_brier",TRUE
+"august rpart_C threshold_frozen",TRUE
+"august xgboost_A fixed_0.5 counts",TRUE
+"august xgboost_A fixed_0.5 metrics",TRUE
+"august xgboost_A fixed_0.5 ranking_and_brier",TRUE
+"august xgboost_A july_constrained_F1 counts",TRUE
+"august xgboost_A july_constrained_F1 metrics",TRUE
+"august xgboost_A july_constrained_F1 ranking_and_brier",TRUE
+"august xgboost_A threshold_frozen",TRUE
+"august xgboost_B fixed_0.5 counts",TRUE
+"august xgboost_B fixed_0.5 metrics",TRUE
+"august xgboost_B fixed_0.5 ranking_and_brier",TRUE
+"august xgboost_B july_constrained_F1 counts",TRUE
+"august xgboost_B july_constrained_F1 metrics",TRUE
+"august xgboost_B july_constrained_F1 ranking_and_brier",TRUE
+"august xgboost_B threshold_frozen",TRUE
+"august xgboost_C fixed_0.5 counts",TRUE
+"august xgboost_C fixed_0.5 metrics",TRUE
+"august xgboost_C fixed_0.5 ranking_and_brier",TRUE
+"august xgboost_C july_constrained_F1 counts",TRUE
+"august xgboost_C july_constrained_F1 metrics",TRUE
+"august xgboost_C july_constrained_F1 ranking_and_brier",TRUE
+"august xgboost_C threshold_frozen",TRUE
+"august rf_ablation_calendar_B fixed_0.5 counts",TRUE
+"august rf_ablation_calendar_B fixed_0.5 metrics",TRUE
+"august rf_ablation_calendar_B fixed_0.5 ranking_and_brier",TRUE
+"august rf_ablation_calendar_B july_constrained_F1 counts",TRUE
+"august rf_ablation_calendar_B july_constrained_F1 metrics",TRUE
+"august rf_ablation_calendar_B july_constrained_F1 ranking_and_brier",TRUE
+"august rf_ablation_calendar_B threshold_frozen",TRUE
+"august rf_ablation_reference_B fixed_0.5 counts",TRUE
+"august rf_ablation_reference_B fixed_0.5 metrics",TRUE
+"august rf_ablation_reference_B fixed_0.5 ranking_and_brier",TRUE
+"august rf_ablation_reference_B july_constrained_F1 counts",TRUE
+"august rf_ablation_reference_B july_constrained_F1 metrics",TRUE
+"august rf_ablation_reference_B july_constrained_F1 ranking_and_brier",TRUE
+"august rf_ablation_reference_B threshold_frozen",TRUE
+"august rf_ablation_full_B fixed_0.5 counts",TRUE
+"august rf_ablation_full_B fixed_0.5 metrics",TRUE
+"august rf_ablation_full_B fixed_0.5 ranking_and_brier",TRUE
+"august rf_ablation_full_B july_constrained_F1 counts",TRUE
+"august rf_ablation_full_B july_constrained_F1 metrics",TRUE
+"august rf_ablation_full_B july_constrained_F1 ranking_and_brier",TRUE
+"august rf_ablation_full_B threshold_frozen",TRUE
+"august rf_ablation_month_B fixed_0.5 counts",TRUE
+"august rf_ablation_month_B fixed_0.5 metrics",TRUE
+"august rf_ablation_month_B fixed_0.5 ranking_and_brier",TRUE
+"august rf_ablation_month_B july_constrained_F1 counts",TRUE
+"august rf_ablation_month_B july_constrained_F1 metrics",TRUE
+"august rf_ablation_month_B july_constrained_F1 ranking_and_brier",TRUE
+"august rf_ablation_month_B threshold_frozen",TRUE
+"august rf_ablation_observed_B fixed_0.5 counts",TRUE
+"august rf_ablation_observed_B fixed_0.5 metrics",TRUE
+"august rf_ablation_observed_B fixed_0.5 ranking_and_brier",TRUE
+"august rf_ablation_observed_B july_constrained_F1 counts",TRUE
+"august rf_ablation_observed_B july_constrained_F1 metrics",TRUE
+"august rf_ablation_observed_B july_constrained_F1 ranking_and_brier",TRUE
+"august rf_ablation_observed_B threshold_frozen",TRUE
+"august rf_ablation_weight3_B fixed_0.5 counts",TRUE
+"august rf_ablation_weight3_B fixed_0.5 metrics",TRUE
+"august rf_ablation_weight3_B fixed_0.5 ranking_and_brier",TRUE
+"august rf_ablation_weight3_B july_constrained_F1 counts",TRUE
+"august rf_ablation_weight3_B july_constrained_F1 metrics",TRUE
+"august rf_ablation_weight3_B july_constrained_F1 ranking_and_brier",TRUE
+"august rf_ablation_weight3_B threshold_frozen",TRUE
+"august rf_legacy_B fixed_0.5 counts",TRUE
+"august rf_legacy_B fixed_0.5 metrics",TRUE
+"august rf_legacy_B fixed_0.5 ranking_and_brier",TRUE
+"august rf_legacy_B july_constrained_F1 counts",TRUE
+"august rf_legacy_B july_constrained_F1 metrics",TRUE
+"august rf_legacy_B july_constrained_F1 ranking_and_brier",TRUE
+"august rf_legacy_B threshold_frozen",TRUE
+"august always_zero fixed_0.5 counts",TRUE
+"august always_zero fixed_0.5 metrics",TRUE
+"august always_zero fixed_0.5 ranking_and_brier",TRUE
+"august always_one fixed_0.5 counts",TRUE
+"august always_one fixed_0.5 metrics",TRUE
+"august always_one fixed_0.5 ranking_and_brier",TRUE
+"september glm_A fixed_0.5 counts",TRUE
+"september glm_A fixed_0.5 metrics",TRUE
+"september glm_A fixed_0.5 ranking_and_brier",TRUE
+"september glm_A july_constrained_F1 counts",TRUE
+"september glm_A july_constrained_F1 metrics",TRUE
+"september glm_A july_constrained_F1 ranking_and_brier",TRUE
+"september glm_A threshold_frozen",TRUE
+"september glm_B fixed_0.5 counts",TRUE
+"september glm_B fixed_0.5 metrics",TRUE
+"september glm_B fixed_0.5 ranking_and_brier",TRUE
+"september glm_B july_constrained_F1 counts",TRUE
+"september glm_B july_constrained_F1 metrics",TRUE
+"september glm_B july_constrained_F1 ranking_and_brier",TRUE
+"september glm_B threshold_frozen",TRUE
+"september glm_C fixed_0.5 counts",TRUE
+"september glm_C fixed_0.5 metrics",TRUE
+"september glm_C fixed_0.5 ranking_and_brier",TRUE
+"september glm_C july_constrained_F1 counts",TRUE
+"september glm_C july_constrained_F1 metrics",TRUE
+"september glm_C july_constrained_F1 ranking_and_brier",TRUE
+"september glm_C threshold_frozen",TRUE
+"september glmnet_A fixed_0.5 counts",TRUE
+"september glmnet_A fixed_0.5 metrics",TRUE
+"september glmnet_A fixed_0.5 ranking_and_brier",TRUE
+"september glmnet_A july_constrained_F1 counts",TRUE
+"september glmnet_A july_constrained_F1 metrics",TRUE
+"september glmnet_A july_constrained_F1 ranking_and_brier",TRUE
+"september glmnet_A threshold_frozen",TRUE
+"september glmnet_B fixed_0.5 counts",TRUE
+"september glmnet_B fixed_0.5 metrics",TRUE
+"september glmnet_B fixed_0.5 ranking_and_brier",TRUE
+"september glmnet_B july_constrained_F1 counts",TRUE
+"september glmnet_B july_constrained_F1 metrics",TRUE
+"september glmnet_B july_constrained_F1 ranking_and_brier",TRUE
+"september glmnet_B threshold_frozen",TRUE
+"september glmnet_C fixed_0.5 counts",TRUE
+"september glmnet_C fixed_0.5 metrics",TRUE
+"september glmnet_C fixed_0.5 ranking_and_brier",TRUE
+"september glmnet_C july_constrained_F1 counts",TRUE
+"september glmnet_C july_constrained_F1 metrics",TRUE
+"september glmnet_C july_constrained_F1 ranking_and_brier",TRUE
+"september glmnet_C threshold_frozen",TRUE
+"september ranger_A fixed_0.5 counts",TRUE
+"september ranger_A fixed_0.5 metrics",TRUE
+"september ranger_A fixed_0.5 ranking_and_brier",TRUE
+"september ranger_A july_constrained_F1 counts",TRUE
+"september ranger_A july_constrained_F1 metrics",TRUE
+"september ranger_A july_constrained_F1 ranking_and_brier",TRUE
+"september ranger_A threshold_frozen",TRUE
+"september ranger_B fixed_0.5 counts",TRUE
+"september ranger_B fixed_0.5 metrics",TRUE
+"september ranger_B fixed_0.5 ranking_and_brier",TRUE
+"september ranger_B july_constrained_F1 counts",TRUE
+"september ranger_B july_constrained_F1 metrics",TRUE
+"september ranger_B july_constrained_F1 ranking_and_brier",TRUE
+"september ranger_B threshold_frozen",TRUE
+"september ranger_C fixed_0.5 counts",TRUE
+"september ranger_C fixed_0.5 metrics",TRUE
+"september ranger_C fixed_0.5 ranking_and_brier",TRUE
+"september ranger_C july_constrained_F1 counts",TRUE
+"september ranger_C july_constrained_F1 metrics",TRUE
+"september ranger_C july_constrained_F1 ranking_and_brier",TRUE
+"september ranger_C threshold_frozen",TRUE
+"september rpart_A fixed_0.5 counts",TRUE
+"september rpart_A fixed_0.5 metrics",TRUE
+"september rpart_A fixed_0.5 ranking_and_brier",TRUE
+"september rpart_A july_constrained_F1 counts",TRUE
+"september rpart_A july_constrained_F1 metrics",TRUE
+"september rpart_A july_constrained_F1 ranking_and_brier",TRUE
+"september rpart_A threshold_frozen",TRUE
+"september rpart_B fixed_0.5 counts",TRUE
+"september rpart_B fixed_0.5 metrics",TRUE
+"september rpart_B fixed_0.5 ranking_and_brier",TRUE
+"september rpart_B july_constrained_F1 counts",TRUE
+"september rpart_B july_constrained_F1 metrics",TRUE
+"september rpart_B july_constrained_F1 ranking_and_brier",TRUE
+"september rpart_B threshold_frozen",TRUE
+"september rpart_C fixed_0.5 counts",TRUE
+"september rpart_C fixed_0.5 metrics",TRUE
+"september rpart_C fixed_0.5 ranking_and_brier",TRUE
+"september rpart_C july_constrained_F1 counts",TRUE
+"september rpart_C july_constrained_F1 metrics",TRUE
+"september rpart_C july_constrained_F1 ranking_and_brier",TRUE
+"september rpart_C threshold_frozen",TRUE
+"september xgboost_A fixed_0.5 counts",TRUE
+"september xgboost_A fixed_0.5 metrics",TRUE
+"september xgboost_A fixed_0.5 ranking_and_brier",TRUE
+"september xgboost_A july_constrained_F1 counts",TRUE
+"september xgboost_A july_constrained_F1 metrics",TRUE
+"september xgboost_A july_constrained_F1 ranking_and_brier",TRUE
+"september xgboost_A threshold_frozen",TRUE
+"september xgboost_B fixed_0.5 counts",TRUE
+"september xgboost_B fixed_0.5 metrics",TRUE
+"september xgboost_B fixed_0.5 ranking_and_brier",TRUE
+"september xgboost_B july_constrained_F1 counts",TRUE
+"september xgboost_B july_constrained_F1 metrics",TRUE
+"september xgboost_B july_constrained_F1 ranking_and_brier",TRUE
+"september xgboost_B threshold_frozen",TRUE
+"september xgboost_C fixed_0.5 counts",TRUE
+"september xgboost_C fixed_0.5 metrics",TRUE
+"september xgboost_C fixed_0.5 ranking_and_brier",TRUE
+"september xgboost_C july_constrained_F1 counts",TRUE
+"september xgboost_C july_constrained_F1 metrics",TRUE
+"september xgboost_C july_constrained_F1 ranking_and_brier",TRUE
+"september xgboost_C threshold_frozen",TRUE
+"september rf_ablation_calendar_B fixed_0.5 counts",TRUE
+"september rf_ablation_calendar_B fixed_0.5 metrics",TRUE
+"september rf_ablation_calendar_B fixed_0.5 ranking_and_brier",TRUE
+"september rf_ablation_calendar_B july_constrained_F1 counts",TRUE
+"september rf_ablation_calendar_B july_constrained_F1 metrics",TRUE
+"september rf_ablation_calendar_B july_constrained_F1 ranking_and_brier",TRUE
+"september rf_ablation_calendar_B threshold_frozen",TRUE
+"september rf_ablation_reference_B fixed_0.5 counts",TRUE
+"september rf_ablation_reference_B fixed_0.5 metrics",TRUE
+"september rf_ablation_reference_B fixed_0.5 ranking_and_brier",TRUE
+"september rf_ablation_reference_B july_constrained_F1 counts",TRUE
+"september rf_ablation_reference_B july_constrained_F1 metrics",TRUE
+"september rf_ablation_reference_B july_constrained_F1 ranking_and_brier",TRUE
+"september rf_ablation_reference_B threshold_frozen",TRUE
+"september rf_ablation_full_B fixed_0.5 counts",TRUE
+"september rf_ablation_full_B fixed_0.5 metrics",TRUE
+"september rf_ablation_full_B fixed_0.5 ranking_and_brier",TRUE
+"september rf_ablation_full_B july_constrained_F1 counts",TRUE
+"september rf_ablation_full_B july_constrained_F1 metrics",TRUE
+"september rf_ablation_full_B july_constrained_F1 ranking_and_brier",TRUE
+"september rf_ablation_full_B threshold_frozen",TRUE
+"september rf_ablation_month_B fixed_0.5 counts",TRUE
+"september rf_ablation_month_B fixed_0.5 metrics",TRUE
+"september rf_ablation_month_B fixed_0.5 ranking_and_brier",TRUE
+"september rf_ablation_month_B july_constrained_F1 counts",TRUE
+"september rf_ablation_month_B july_constrained_F1 metrics",TRUE
+"september rf_ablation_month_B july_constrained_F1 ranking_and_brier",TRUE
+"september rf_ablation_month_B threshold_frozen",TRUE
+"september rf_ablation_observed_B fixed_0.5 counts",TRUE
+"september rf_ablation_observed_B fixed_0.5 metrics",TRUE
+"september rf_ablation_observed_B fixed_0.5 ranking_and_brier",TRUE
+"september rf_ablation_observed_B july_constrained_F1 counts",TRUE
+"september rf_ablation_observed_B july_constrained_F1 metrics",TRUE
+"september rf_ablation_observed_B july_constrained_F1 ranking_and_brier",TRUE
+"september rf_ablation_observed_B threshold_frozen",TRUE
+"september rf_ablation_weight3_B fixed_0.5 counts",TRUE
+"september rf_ablation_weight3_B fixed_0.5 metrics",TRUE
+"september rf_ablation_weight3_B fixed_0.5 ranking_and_brier",TRUE
+"september rf_ablation_weight3_B july_constrained_F1 counts",TRUE
+"september rf_ablation_weight3_B july_constrained_F1 metrics",TRUE
+"september rf_ablation_weight3_B july_constrained_F1 ranking_and_brier",TRUE
+"september rf_ablation_weight3_B threshold_frozen",TRUE
+"september rf_legacy_B fixed_0.5 counts",TRUE
+"september rf_legacy_B fixed_0.5 metrics",TRUE
+"september rf_legacy_B fixed_0.5 ranking_and_brier",TRUE
+"september rf_legacy_B july_constrained_F1 counts",TRUE
+"september rf_legacy_B july_constrained_F1 metrics",TRUE
+"september rf_legacy_B july_constrained_F1 ranking_and_brier",TRUE
+"september rf_legacy_B threshold_frozen",TRUE
+"september always_zero fixed_0.5 counts",TRUE
+"september always_zero fixed_0.5 metrics",TRUE
+"september always_zero fixed_0.5 ranking_and_brier",TRUE
+"september always_one fixed_0.5 counts",TRUE
+"september always_one fixed_0.5 metrics",TRUE
+"september always_one fixed_0.5 ranking_and_brier",TRUE
+"q4 glm_A fixed_0.5 counts",TRUE
+"q4 glm_A fixed_0.5 metrics",TRUE
+"q4 glm_A fixed_0.5 ranking_and_brier",TRUE
+"q4 glm_A july_constrained_F1 counts",TRUE
+"q4 glm_A july_constrained_F1 metrics",TRUE
+"q4 glm_A july_constrained_F1 ranking_and_brier",TRUE
+"q4 glm_A threshold_frozen",TRUE
+"q4 glm_B fixed_0.5 counts",TRUE
+"q4 glm_B fixed_0.5 metrics",TRUE
+"q4 glm_B fixed_0.5 ranking_and_brier",TRUE
+"q4 glm_B july_constrained_F1 counts",TRUE
+"q4 glm_B july_constrained_F1 metrics",TRUE
+"q4 glm_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 glm_B threshold_frozen",TRUE
+"q4 glm_C fixed_0.5 counts",TRUE
+"q4 glm_C fixed_0.5 metrics",TRUE
+"q4 glm_C fixed_0.5 ranking_and_brier",TRUE
+"q4 glm_C july_constrained_F1 counts",TRUE
+"q4 glm_C july_constrained_F1 metrics",TRUE
+"q4 glm_C july_constrained_F1 ranking_and_brier",TRUE
+"q4 glm_C threshold_frozen",TRUE
+"q4 glmnet_A fixed_0.5 counts",TRUE
+"q4 glmnet_A fixed_0.5 metrics",TRUE
+"q4 glmnet_A fixed_0.5 ranking_and_brier",TRUE
+"q4 glmnet_A july_constrained_F1 counts",TRUE
+"q4 glmnet_A july_constrained_F1 metrics",TRUE
+"q4 glmnet_A july_constrained_F1 ranking_and_brier",TRUE
+"q4 glmnet_A threshold_frozen",TRUE
+"q4 glmnet_B fixed_0.5 counts",TRUE
+"q4 glmnet_B fixed_0.5 metrics",TRUE
+"q4 glmnet_B fixed_0.5 ranking_and_brier",TRUE
+"q4 glmnet_B july_constrained_F1 counts",TRUE
+"q4 glmnet_B july_constrained_F1 metrics",TRUE
+"q4 glmnet_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 glmnet_B threshold_frozen",TRUE
+"q4 glmnet_C fixed_0.5 counts",TRUE
+"q4 glmnet_C fixed_0.5 metrics",TRUE
+"q4 glmnet_C fixed_0.5 ranking_and_brier",TRUE
+"q4 glmnet_C july_constrained_F1 counts",TRUE
+"q4 glmnet_C july_constrained_F1 metrics",TRUE
+"q4 glmnet_C july_constrained_F1 ranking_and_brier",TRUE
+"q4 glmnet_C threshold_frozen",TRUE
+"q4 ranger_A fixed_0.5 counts",TRUE
+"q4 ranger_A fixed_0.5 metrics",TRUE
+"q4 ranger_A fixed_0.5 ranking_and_brier",TRUE
+"q4 ranger_A july_constrained_F1 counts",TRUE
+"q4 ranger_A july_constrained_F1 metrics",TRUE
+"q4 ranger_A july_constrained_F1 ranking_and_brier",TRUE
+"q4 ranger_A threshold_frozen",TRUE
+"q4 ranger_B fixed_0.5 counts",TRUE
+"q4 ranger_B fixed_0.5 metrics",TRUE
+"q4 ranger_B fixed_0.5 ranking_and_brier",TRUE
+"q4 ranger_B july_constrained_F1 counts",TRUE
+"q4 ranger_B july_constrained_F1 metrics",TRUE
+"q4 ranger_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 ranger_B threshold_frozen",TRUE
+"q4 ranger_C fixed_0.5 counts",TRUE
+"q4 ranger_C fixed_0.5 metrics",TRUE
+"q4 ranger_C fixed_0.5 ranking_and_brier",TRUE
+"q4 ranger_C july_constrained_F1 counts",TRUE
+"q4 ranger_C july_constrained_F1 metrics",TRUE
+"q4 ranger_C july_constrained_F1 ranking_and_brier",TRUE
+"q4 ranger_C threshold_frozen",TRUE
+"q4 rpart_A fixed_0.5 counts",TRUE
+"q4 rpart_A fixed_0.5 metrics",TRUE
+"q4 rpart_A fixed_0.5 ranking_and_brier",TRUE
+"q4 rpart_A july_constrained_F1 counts",TRUE
+"q4 rpart_A july_constrained_F1 metrics",TRUE
+"q4 rpart_A july_constrained_F1 ranking_and_brier",TRUE
+"q4 rpart_A threshold_frozen",TRUE
+"q4 rpart_B fixed_0.5 counts",TRUE
+"q4 rpart_B fixed_0.5 metrics",TRUE
+"q4 rpart_B fixed_0.5 ranking_and_brier",TRUE
+"q4 rpart_B july_constrained_F1 counts",TRUE
+"q4 rpart_B july_constrained_F1 metrics",TRUE
+"q4 rpart_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 rpart_B threshold_frozen",TRUE
+"q4 rpart_C fixed_0.5 counts",TRUE
+"q4 rpart_C fixed_0.5 metrics",TRUE
+"q4 rpart_C fixed_0.5 ranking_and_brier",TRUE
+"q4 rpart_C july_constrained_F1 counts",TRUE
+"q4 rpart_C july_constrained_F1 metrics",TRUE
+"q4 rpart_C july_constrained_F1 ranking_and_brier",TRUE
+"q4 rpart_C threshold_frozen",TRUE
+"q4 xgboost_A fixed_0.5 counts",TRUE
+"q4 xgboost_A fixed_0.5 metrics",TRUE
+"q4 xgboost_A fixed_0.5 ranking_and_brier",TRUE
+"q4 xgboost_A july_constrained_F1 counts",TRUE
+"q4 xgboost_A july_constrained_F1 metrics",TRUE
+"q4 xgboost_A july_constrained_F1 ranking_and_brier",TRUE
+"q4 xgboost_A threshold_frozen",TRUE
+"q4 xgboost_B fixed_0.5 counts",TRUE
+"q4 xgboost_B fixed_0.5 metrics",TRUE
+"q4 xgboost_B fixed_0.5 ranking_and_brier",TRUE
+"q4 xgboost_B july_constrained_F1 counts",TRUE
+"q4 xgboost_B july_constrained_F1 metrics",TRUE
+"q4 xgboost_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 xgboost_B threshold_frozen",TRUE
+"q4 xgboost_C fixed_0.5 counts",TRUE
+"q4 xgboost_C fixed_0.5 metrics",TRUE
+"q4 xgboost_C fixed_0.5 ranking_and_brier",TRUE
+"q4 xgboost_C july_constrained_F1 counts",TRUE
+"q4 xgboost_C july_constrained_F1 metrics",TRUE
+"q4 xgboost_C july_constrained_F1 ranking_and_brier",TRUE
+"q4 xgboost_C threshold_frozen",TRUE
+"q4 rf_ablation_calendar_B fixed_0.5 counts",TRUE
+"q4 rf_ablation_calendar_B fixed_0.5 metrics",TRUE
+"q4 rf_ablation_calendar_B fixed_0.5 ranking_and_brier",TRUE
+"q4 rf_ablation_calendar_B july_constrained_F1 counts",TRUE
+"q4 rf_ablation_calendar_B july_constrained_F1 metrics",TRUE
+"q4 rf_ablation_calendar_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 rf_ablation_calendar_B threshold_frozen",TRUE
+"q4 rf_ablation_reference_B fixed_0.5 counts",TRUE
+"q4 rf_ablation_reference_B fixed_0.5 metrics",TRUE
+"q4 rf_ablation_reference_B fixed_0.5 ranking_and_brier",TRUE
+"q4 rf_ablation_reference_B july_constrained_F1 counts",TRUE
+"q4 rf_ablation_reference_B july_constrained_F1 metrics",TRUE
+"q4 rf_ablation_reference_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 rf_ablation_reference_B threshold_frozen",TRUE
+"q4 rf_ablation_full_B fixed_0.5 counts",TRUE
+"q4 rf_ablation_full_B fixed_0.5 metrics",TRUE
+"q4 rf_ablation_full_B fixed_0.5 ranking_and_brier",TRUE
+"q4 rf_ablation_full_B july_constrained_F1 counts",TRUE
+"q4 rf_ablation_full_B july_constrained_F1 metrics",TRUE
+"q4 rf_ablation_full_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 rf_ablation_full_B threshold_frozen",TRUE
+"q4 rf_ablation_month_B fixed_0.5 counts",TRUE
+"q4 rf_ablation_month_B fixed_0.5 metrics",TRUE
+"q4 rf_ablation_month_B fixed_0.5 ranking_and_brier",TRUE
+"q4 rf_ablation_month_B july_constrained_F1 counts",TRUE
+"q4 rf_ablation_month_B july_constrained_F1 metrics",TRUE
+"q4 rf_ablation_month_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 rf_ablation_month_B threshold_frozen",TRUE
+"q4 rf_ablation_observed_B fixed_0.5 counts",TRUE
+"q4 rf_ablation_observed_B fixed_0.5 metrics",TRUE
+"q4 rf_ablation_observed_B fixed_0.5 ranking_and_brier",TRUE
+"q4 rf_ablation_observed_B july_constrained_F1 counts",TRUE
+"q4 rf_ablation_observed_B july_constrained_F1 metrics",TRUE
+"q4 rf_ablation_observed_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 rf_ablation_observed_B threshold_frozen",TRUE
+"q4 rf_ablation_weight3_B fixed_0.5 counts",TRUE
+"q4 rf_ablation_weight3_B fixed_0.5 metrics",TRUE
+"q4 rf_ablation_weight3_B fixed_0.5 ranking_and_brier",TRUE
+"q4 rf_ablation_weight3_B july_constrained_F1 counts",TRUE
+"q4 rf_ablation_weight3_B july_constrained_F1 metrics",TRUE
+"q4 rf_ablation_weight3_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 rf_ablation_weight3_B threshold_frozen",TRUE
+"q4 rf_legacy_B fixed_0.5 counts",TRUE
+"q4 rf_legacy_B fixed_0.5 metrics",TRUE
+"q4 rf_legacy_B fixed_0.5 ranking_and_brier",TRUE
+"q4 rf_legacy_B july_constrained_F1 counts",TRUE
+"q4 rf_legacy_B july_constrained_F1 metrics",TRUE
+"q4 rf_legacy_B july_constrained_F1 ranking_and_brier",TRUE
+"q4 rf_legacy_B threshold_frozen",TRUE
+"q4 always_zero fixed_0.5 counts",TRUE
+"q4 always_zero fixed_0.5 metrics",TRUE
+"q4 always_zero fixed_0.5 ranking_and_brier",TRUE
+"q4 always_one fixed_0.5 counts",TRUE
+"q4 always_one fixed_0.5 metrics",TRUE
+"q4 always_one fixed_0.5 ranking_and_brier",TRUE
+"glm_A july_rule_recomputed",TRUE
+"glm_B july_rule_recomputed",TRUE
+"glm_C july_rule_recomputed",TRUE
+"glmnet_A july_rule_recomputed",TRUE
+"glmnet_B july_rule_recomputed",TRUE
+"glmnet_C july_rule_recomputed",TRUE
+"ranger_A july_rule_recomputed",TRUE
+"ranger_B july_rule_recomputed",TRUE
+"ranger_C july_rule_recomputed",TRUE
+"rpart_A july_rule_recomputed",TRUE
+"rpart_B july_rule_recomputed",TRUE
+"rpart_C july_rule_recomputed",TRUE
+"xgboost_A july_rule_recomputed",TRUE
+"xgboost_B july_rule_recomputed",TRUE
+"xgboost_C july_rule_recomputed",TRUE
+"rf_ablation_calendar_B july_rule_recomputed",TRUE
+"rf_ablation_reference_B july_rule_recomputed",TRUE
+"rf_ablation_full_B july_rule_recomputed",TRUE
+"rf_ablation_month_B july_rule_recomputed",TRUE
+"rf_ablation_observed_B july_rule_recomputed",TRUE
+"rf_ablation_weight3_B july_rule_recomputed",TRUE
+"rf_legacy_B july_rule_recomputed",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"report_required_text",TRUE
+"glm_A report_numeric_row",TRUE
+"glm_B report_numeric_row",TRUE
+"glm_C report_numeric_row",TRUE
+"glmnet_A report_numeric_row",TRUE
+"glmnet_B report_numeric_row",TRUE
+"glmnet_C report_numeric_row",TRUE
+"ranger_A report_numeric_row",TRUE
+"ranger_B report_numeric_row",TRUE
+"ranger_C report_numeric_row",TRUE
+"rpart_A report_numeric_row",TRUE
+"rpart_B report_numeric_row",TRUE
+"rpart_C report_numeric_row",TRUE
+"xgboost_A report_numeric_row",TRUE
+"xgboost_B report_numeric_row",TRUE
+"xgboost_C report_numeric_row",TRUE
+"existing_files_preserved",TRUE
+"seven_figures",TRUE
+"01_temporal_comparison.png",TRUE
+"02_abc_q4.png",TRUE
+"03_threshold_tradeoff.png",TRUE
+"04_pr_curves.png",TRUE
+"05_calibration.png",TRUE
+"06_confusion_recommended.png",TRUE
+"07_ablation.png",TRUE

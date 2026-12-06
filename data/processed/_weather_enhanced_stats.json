@@ -1,0 +1,137 @@
+{
+  "sensors": [
+    {
+      "serial": "OC3CL200070",
+      "address": "서울특별시 강동구 강동대로 143-22",
+      "distance_km": 0.726
+    },
+    {
+      "serial": "OC3CL200017",
+      "address": "서울특별시 강동구 강동대로 199",
+      "distance_km": 0.736
+    },
+    {
+      "serial": "V02Q1940713",
+      "address": "서울특별시 송파구 백제고분로51길 9",
+      "distance_km": 0.779
+    },
+    {
+      "serial": "V02Q1940800",
+      "address": "서울특별시 송파구 올림픽로35길 16",
+      "distance_km": 0.805
+    },
+    {
+      "serial": "V02Q1940811",
+      "address": "서울특별시 송파구 올림픽로45길 20",
+      "distance_km": 0.87
+    },
+    {
+      "serial": "OC3CL210115",
+      "address": "서울특별시 강동구 성내동 435-12",
+      "distance_km": 0.919
+    }
+  ],
+  "zip": {
+    "csv_files": 235,
+    "total_rows": 8223548,
+    "encodings": {
+      "cp949": 229,
+      "utf-8-sig": 6
+    },
+    "nearby_rows_raw": 45087
+  },
+  "parse_fail": 0,
+  "duplicates": {
+    "dup_groups": 1817,
+    "identical": 1817,
+    "conflict_set_to_missing": 0
+  },
+  "sensor_hours": {
+    "OC3CL200017": {
+      "rows": 7653,
+      "temp_hours": 1741,
+      "hum_hours": 1612,
+      "wspd_nonnull": 0
+    },
+    "OC3CL200070": {
+      "rows": 7826,
+      "temp_hours": 7826,
+      "hum_hours": 6832,
+      "wspd_nonnull": 0
+    },
+    "OC3CL210115": {
+      "rows": 7721,
+      "temp_hours": 7721,
+      "hum_hours": 6899,
+      "wspd_nonnull": 0
+    },
+    "V02Q1940713": {
+      "rows": 6491,
+      "temp_hours": 6487,
+      "hum_hours": 6295,
+      "wspd_nonnull": 0
+    },
+    "V02Q1940800": {
+      "rows": 5934,
+      "temp_hours": 5934,
+      "hum_hours": 5771,
+      "wspd_nonnull": 0
+    },
+    "V02Q1940811": {
+      "rows": 6962,
+      "temp_hours": 6962,
+      "hum_hours": 6680,
+      "wspd_nonnull": 0
+    }
+  },
+  "weather_hourly_enhanced": {
+    "rows": 8760,
+    "temp_nonnull_675": 7802,
+    "temp_nonnull_sdot": 8483,
+    "hum_nonnull_675": 7802,
+    "hum_nonnull_sdot": 8233,
+    "temp_any_source": 8742,
+    "temp_availability": {
+      "both": 7543,
+      "sdot_only": 940,
+      "675_only": 259,
+      "none": 18
+    },
+    "temp_675_missing_with_sdot": 940,
+    "sdot_missing_by_month": {
+      "3": 1,
+      "4": 1,
+      "5": 3,
+      "6": 12,
+      "7": 5,
+      "8": 7,
+      "10": 217,
+      "11": 30,
+      "12": 1
+    }
+  },
+  "agreement_vs_675": {
+    "temp_n": 7543,
+    "temp_mae": 1.416,
+    "temp_mean_diff_sdot_minus_675": 1.293,
+    "hum_n": 7302,
+    "hum_mae": 6.174,
+    "hum_mean_diff_sdot_minus_675": -5.184
+  },
+  "alignment_check_mae": {
+    "-1": 1.371,
+    "0": 1.416,
+    "1": 1.733
+  },
+  "subway_ready_v2": {
+    "rows_before": 26280,
+    "rows_after": 26280,
+    "cols": 43,
+    "dup_keys": 0,
+    "temp_675_nonnull": 0.8986,
+    "temp_sdot_nonnull": 0.9677,
+    "temp_any_nonnull": 0.9982,
+    "hum_sdot_nonnull": 0.9414,
+    "values_unchanged": true
+  }
+}

@@ -10,7 +10,7 @@
 | P0-2 API 675 누락 재검증 | 성공(검증) / 복구 0건: 원천 미제공 확인 |
 | P0-3 지하철 공통 시간대 | 성공 |
 | P0-4 변수 가용성 문서화 | 성공 (reports/feature_availability.md) |
-| P1-1 기상 보완(ASOS) | 실패: 인증키·회원 로그인 필요 |
+| P1-1 기상 보완 | 부분 성공: ASOS는 인증키 문제로 실패, 서울시 S-DoT(키 불필요)로 기온·습도 별도 컬럼 추가. 강수·바람 보완 불가 |
 | P1-2 버스 월별 분석용 | 성공 |
 | P1-3 9호선 중복 재검증 | 검증 완료 / 수정 없음(근거 불충분) |
 | P2-1 공연명 분리 확인 | 성공: 미검증 13개 모두 공식 제목과 단일 대응, 수정 0건 |
@@ -45,7 +45,15 @@
 
 - 2025년 8,760시간 기준: {'temperature': 0.1094, 'humidity': 0.1094, 'precipitation_value': 0.8732}
 - API 675 관측 7,803행 기준: {'temperature': 0.0001, 'humidity': 0.0001, 'precipitation_value': 0.8576}
-- 보완 자료(ASOS) 미확보 → 보완 후 결측률 = 보완 전과 동일
+- 675 컬럼은 변경하지 않음(결측 대체 없음). S-DoT는 별도 컬럼으로 추가
+- S-DoT(1km 6대 중앙값) 결측률, 8,760시간 기준: {'sdot_temperature': 0.0316, 'sdot_humidity': 0.0602, 'temperature_any_source': 0.0021}
+- 시간별 기온 출처 분포: {'both': 7543, 'sdot_only': 940, '675_only': 259, 'none': 18}
+- weather_hourly_enhanced의 675 기온 = 원래 park 파일 값: True
+- S-DoT 원본: CSV 235개, 8,223,548행, 측정시간 파싱 실패 0건
+- 같은 센서·시각 중복: 1817건(값 동일 1817, 값 상이로 비움 0)
+- 675와 같은 시각 일치도(평균 절대차, 평균 차이 S-DoT−675): 기온 1.416℃ / 1.293℃ (n=7,543), 습도 6.174%p / -5.184%p (n=7,302)
+- 시각 정렬 점검(시간 이동 시 기온 평균 절대차, 값은 이동하지 않음): {'-1': 1.371, '0': 1.416, '1': 1.733}
+- exit_on_subway_ready_v2: 26,280 → 26,280행, 키 중복 0, 기존 컬럼 값 동일 True, 기온 보유율 675 89.86% / S-DoT 96.77% / 둘 중 하나 99.82%
 
 ## 5. 수치 보존·결합 전후 행 수
 
@@ -136,3 +144,24 @@
 - 행 105 / 열 9 / 기간 - ~ - / 키 중복 0
 - 결측률: 없음
 - 타입: `concert_id`:str, `concert_name`:str, `was_unverified`:int64, `evt_seq`:int64, `official_title`:str, `match_score`:float64, `official_title_has_comma_space`:int64, `n_concerts_same_official_event`:int64, `verdict`:str
+
+### sdot_nearby_hourly.csv
+
+- 출처: 서울 열린데이터광장 OA-15969 S-DoT 2025
+- 행 42,587 / 열 21 / 기간 2025-01-01 ~ 2025-12-31 / 키 중복 0
+- 결측률: `temp_avg_c` 13.89%, `temp_min_c` 13.89%, `temp_max_c` 13.89%, `hum_avg_pct` 19.95%, `hum_min_pct` 19.04%, `hum_max_pct` 21.22%, `wspd_avg` 100.00%, `wdir_avg` 100.00%
+- 타입: `datetime`:str, `date`:str, `hour`:int64, `serial`:str, `distance_km`:float64, `area_type`:str, `district`:str, `dong`:str, `measured_at_raw`:str, `temp_avg_c`:float64, `temp_min_c`:float64, `temp_max_c`:float64, `hum_avg_pct`:float64, `hum_min_pct`:float64, `hum_max_pct`:float64, `wspd_avg`:float64, `wdir_avg`:float64, `n_raw_rows`:int64, `dup_conflict`:int64, `source_files`:str, `source`:str
+
+### weather_hourly_enhanced.csv
+
+- 출처: KCISA 675 + 서울시 S-DoT(별도 컬럼)
+- 행 8,760 / 열 19 / 기간 2025-01-01 ~ 2025-12-31 / 키 중복 0
+- 결측률: `temperature_c_675` 10.94%, `humidity_pct_675` 10.94%, `precipitation_mm_675` 87.32%, `wind_direction_raw_675` 10.94%, `sdot_temp_c_median_1km` 3.16%, `sdot_temp_c_min_sensor_1km` 3.16%, `sdot_temp_c_max_sensor_1km` 3.16%, `sdot_humidity_pct_median_1km` 6.02%, `sdot_temp_sensors` 3.16%, `weather_source_675` 10.92%, `weather_source_sdot` 3.16%
+- 타입: `datetime`:str, `date`:str, `hour`:int64, `api675_observed`:int64, `temperature_c_675`:float64, `humidity_pct_675`:float64, `precipitation_mm_675`:float64, `precipitation_value_present`:int64, `wind_direction_raw_675`:float64, `sdot_temp_c_median_1km`:float64, `sdot_temp_c_min_sensor_1km`:float64, `sdot_temp_c_max_sensor_1km`:float64, `sdot_temp_n_sensors`:int64, `sdot_humidity_pct_median_1km`:float64, `sdot_humidity_n_sensors`:int64, `sdot_temp_sensors`:str, `temp_availability`:str, `weather_source_675`:str, `weather_source_sdot`:str
+
+### exit_on_subway_ready_v2.csv
+
+- 출처: exit_on_subway_ready + 서울시 S-DoT 기상
+- 행 26,280 / 열 43 / 기간 2025-01-01 ~ 2025-12-31 / 키 중복 0
+- 결측률: `alighting_count` 0.27%, `holiday_name` 94.79%, `is_concert_day_enhanced` 9.32%, `concert_count_enhanced` 9.32%, `concert_count_is_lower_bound` 9.32%, `is_concert_day_original` 12.60%, `concert_count_original` 12.60%, `temperature_c_675` 10.14%, `humidity_pct_675` 10.14%, `precipitation_mm_675` 87.21%, `wind_direction_raw_675` 10.14%, `obs_parking_count_675` 10.14%, `obs_visitor_count_675` 10.14%, `obs_concert_audience_at_hour_675` 10.14%, `obs_concert_names_at_hour_675` 88.23%, `weather_source_675` 10.14%, `sdot_temp_c_median_1km` 3.23%, `sdot_temp_c_min_sensor_1km` 3.23%, `sdot_temp_c_max_sensor_1km` 3.23%, `sdot_humidity_pct_median_1km` 5.86%, `weather_source_sdot` 3.23%
+- 타입: `date`:str, `hour`:int64, `line`:str, `station_name`:str, `station_code`:str, `boarding_count`:int64, `alighting_count`:float64, `count_definition`:str, `year`:int64, `month`:int64, `day`:int64, `day_of_week`:int64, `day_name`:str, `is_weekend`:int64, `is_holiday`:int64, `holiday_name`:str, `is_concert_day_enhanced`:float64, `concert_count_enhanced`:float64, `concert_count_is_lower_bound`:float64, `concert_status_enhanced`:str, `is_concert_day_original`:float64, `concert_count_original`:float64, `temperature_c_675`:float64, `humidity_pct_675`:float64, `precipitation_mm_675`:float64, `wind_direction_raw_675`:float64, `api675_observed`:int64, `precipitation_value_present`:int64, `obs_parking_count_675`:float64, `obs_visitor_count_675`:float64, `obs_concert_audience_at_hour_675`:float64, `obs_concert_names_at_hour_675`:str, `subway_source`:str, `concert_verification_source`:str, `weather_source_675`:str, `sdot_temp_c_median_1km`:float64, `sdot_temp_c_min_sensor_1km`:float64, `sdot_temp_c_max_sensor_1km`:float64, `sdot_temp_n_sensors`:int64, `sdot_humidity_pct_median_1km`:float64, `sdot_humidity_n_sensors`:int64, `temp_availability`:str, `weather_source_sdot`:str

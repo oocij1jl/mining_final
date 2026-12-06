@@ -23,6 +23,34 @@
 | obs_concert_audience_at_hour_675, obs_concert_names_at_hour_675 | 675 시간별 관람객 수와 공연명. 사후 관측값 |
 | subway_source, concert_verification_source, weather_source | 출처 |
 
+## exit_on_subway_ready_v2.csv — 관측 단위: v1과 같음 (26,280행 × 43열)
+- v1 컬럼은 전부 그대로다. `weather_source` 는 `weather_source_675` 로 이름을 바꿨다.
+- 추가 컬럼은 아래 `weather_hourly_enhanced.csv` 의 S-DoT 컬럼 7개와 `temp_availability`, `weather_source_sdot` 이다.
+
+## weather_hourly_enhanced.csv — 관측 단위: 2025년 시간 (8,760행)
+| 컬럼 | 의미 |
+|---|---|
+| datetime, date, hour | 시각 |
+| api675_observed, temperature_c_675, humidity_pct_675, precipitation_mm_675, precipitation_value_present, wind_direction_raw_675 | 675 원값(변경 없음) |
+| sdot_temp_c_median_1km | 공원 1km 이내 S-DoT 센서들의 1시간 평균 기온 중앙값, ℃ |
+| sdot_temp_c_min_sensor_1km, sdot_temp_c_max_sensor_1km | 센서별 평균 기온 중 최솟값·최댓값 (센서 간 차이 확인용) |
+| sdot_temp_n_sensors | 그 시각 기온 값이 있는 센서 수 (0~6) |
+| sdot_humidity_pct_median_1km, sdot_humidity_n_sensors | 습도 평균값의 중앙값(%)과 센서 수 |
+| sdot_temp_sensors | 기온 값이 있는 센서 시리얼 |
+| temp_availability | `both` / `675_only` / `sdot_only` / `none` |
+| weather_source_675, weather_source_sdot | 출처 |
+
+## sdot_nearby_hourly.csv — 관측 단위: S-DoT 센서 × 시간 (1km 이내 6대)
+| 컬럼 | 의미 |
+|---|---|
+| datetime, date, hour | 측정시간을 시 단위로 내린 값 |
+| measured_at_raw | 원본 측정시간 문자열 |
+| serial, distance_km, area_type, district, dong | 센서와 공원 중심 거리, 원본 지역 구분 |
+| temp_avg_c, temp_min_c, temp_max_c, hum_avg_pct, hum_min_pct, hum_max_pct | 원본 1시간 평균·최소·최대 |
+| wspd_avg, wdir_avg | 원본 풍속·풍향 (대상 센서는 전부 빈값) |
+| n_raw_rows, dup_conflict | 같은 센서·시각 원본 행 수, 값이 다른 중복 여부(1이면 값을 비움) |
+| source_files, source | 원본 파일명과 출처 |
+
 ## subway_common_hours.csv — 관측 단위: 날짜 × 시간(6~23) × 호선 × 역 (26,280행)
 date, hour, line, station_name, station_code, boarding_count, alighting_count, count_definition, source_file. 값은 `subway_hourly.csv` 와 같다.
 

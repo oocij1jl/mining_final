@@ -31,6 +31,10 @@ FILES = {
                                  "서울교통공사 + calendar(holidays) + 675 + KSPO&CO"),
     "subway9_duplicate_verification.csv": ([], "date", "서울교통공사 OA-22441 원본 CSV"),
     "concert_name_verification.csv": (["concert_id"], None, "KCISA 675 공연명 vs KSPO&CO 공식 제목"),
+    "sdot_nearby_hourly.csv": (["serial", "datetime"], "date", "서울 열린데이터광장 OA-15969 S-DoT 2025"),
+    "weather_hourly_enhanced.csv": (["datetime"], "date", "KCISA 675 + 서울시 S-DoT(별도 컬럼)"),
+    "exit_on_subway_ready_v2.csv": (["date", "line", "station_code", "hour"], "date",
+                                    "exit_on_subway_ready + 서울시 S-DoT 기상"),
 }
 DT = {"stop_id": str, "ars_id": str, "year_month": str, "line": str, "station_code": str, "venue_code": str,
       "official_venue_code": str}
@@ -82,8 +86,21 @@ def main():
             "temperature": round(float(park.temperature_c.isna().mean()), 4),
             "humidity": round(float(park.humidity_pct.isna().mean()), 4),
             "precipitation_value": round(float(park.precipitation_mm.isna().mean()), 4)},
-        "after_enhancement": "보완 자료(ASOS) 미확보 → 보완 후 결측률 = 보완 전과 동일",
+        "after_enhancement": "675 컬럼은 변경하지 않음(결측 대체 없음). S-DoT는 별도 컬럼으로 추가",
     }
+    W = json.loads((P / "_weather_enhanced_stats.json").read_text(encoding="utf-8")) \
+        if (P / "_weather_enhanced_stats.json").exists() else None
+    if W:
+        we = pd.read_csv(P / "weather_hourly_enhanced.csv")
+        M["weather_missing"]["sdot_basis_8760_hours"] = {
+            "sdot_temperature": round(float(we.sdot_temp_c_median_1km.isna().mean()), 4),
+            "sdot_humidity": round(float(we.sdot_humidity_pct_median_1km.isna().mean()), 4),
+            "temperature_any_source": round(float((we.temperature_c_675.isna() & we.sdot_temp_c_median_1km.isna()).mean()), 4)}
+        M["weather_missing"]["temp_availability"] = we.temp_availability.value_counts().to_dict()
+        M["weather_missing"]["675_unchanged_vs_park"] = bool(
+            we.set_index("datetime").temperature_c_675.dropna().round(3).equals(
+                park.set_index("datetime").temperature_c.dropna().round(3)))
+        M["sdot"] = W
     ready = pd.read_csv(P / "exit_on_subway_ready.csv", dtype=DT)
     common = pd.read_csv(P / "subway_common_hours.csv", dtype=DT)
     sub = pd.read_csv(P / "subway_hourly.csv", dtype=DT)
@@ -119,7 +136,8 @@ def main():
         "P0-2 API 675 누락 재검증": "성공(검증) / 복구 0건: 원천 미제공 확인",
         "P0-3 지하철 공통 시간대": "성공",
         "P0-4 변수 가용성 문서화": "성공 (reports/feature_availability.md)",
-        "P1-1 기상 보완(ASOS)": "실패: 인증키·회원 로그인 필요",
+        "P1-1 기상 보완": ("부분 성공: ASOS는 인증키 문제로 실패, 서울시 S-DoT(키 불필요)로 기온·습도 별도 컬럼 추가. "
+                         "강수·바람 보완 불가") if W else "실패: 인증키·회원 로그인 필요",
         "P1-2 버스 월별 분석용": "성공",
         "P1-3 9호선 중복 재검증": "검증 완료 / 수정 없음(근거 불충분)",
         "P2-1 공연명 분리 확인": f"성공: 미검증 {I['name_verify']['unverified_total']}개 모두 공식 제목과 단일 대응, 수정 0건",
@@ -160,6 +178,15 @@ def write(M, I):
           f"- 2025년 8,760시간 기준: {M['weather_missing']['basis_8760_hours']}",
           f"- API 675 관측 7,803행 기준: {M['weather_missing']['basis_675_observed_rows']}",
           f"- {M['weather_missing']['after_enhancement']}",
+          *([f"- S-DoT(1km 6대 중앙값) 결측률, 8,760시간 기준: {M['weather_missing']['sdot_basis_8760_hours']}",
+             f"- 시간별 기온 출처 분포: {M['weather_missing']['temp_availability']}",
+             f"- weather_hourly_enhanced의 675 기온 = 원래 park 파일 값: {M['weather_missing']['675_unchanged_vs_park']}",
+             f"- S-DoT 원본: CSV {M['sdot']['zip']['csv_files']}개, {M['sdot']['zip']['total_rows']:,}행, 측정시간 파싱 실패 {M['sdot']['parse_fail']}건",
+             f"- 같은 센서·시각 중복: {M['sdot']['duplicates']['dup_groups']}건(값 동일 {M['sdot']['duplicates']['identical']}, 값 상이로 비움 {M['sdot']['duplicates']['conflict_set_to_missing']})",
+             f"- 675와 같은 시각 일치도(평균 절대차, 평균 차이 S-DoT−675): 기온 {M['sdot']['agreement_vs_675']['temp_mae']}℃ / {M['sdot']['agreement_vs_675']['temp_mean_diff_sdot_minus_675']}℃ (n={M['sdot']['agreement_vs_675']['temp_n']:,}), 습도 {M['sdot']['agreement_vs_675']['hum_mae']}%p / {M['sdot']['agreement_vs_675']['hum_mean_diff_sdot_minus_675']}%p (n={M['sdot']['agreement_vs_675']['hum_n']:,})",
+             f"- 시각 정렬 점검(시간 이동 시 기온 평균 절대차, 값은 이동하지 않음): {M['sdot']['alignment_check_mae']}",
+             f"- exit_on_subway_ready_v2: {M['sdot']['subway_ready_v2']['rows_before']:,} → {M['sdot']['subway_ready_v2']['rows_after']:,}행, 키 중복 {M['sdot']['subway_ready_v2']['dup_keys']}, 기존 컬럼 값 동일 {M['sdot']['subway_ready_v2']['values_unchanged']}, 기온 보유율 675 {M['sdot']['subway_ready_v2']['temp_675_nonnull']:.2%} / S-DoT {M['sdot']['subway_ready_v2']['temp_sdot_nonnull']:.2%} / 둘 중 하나 {M['sdot']['subway_ready_v2']['temp_any_nonnull']:.2%}"]
+            if M.get("sdot") else []),
           "", "## 5. 수치 보존·결합 전후 행 수", "",
           f"- exit_on_subway_ready: 결합 전 {M['joins']['exit_on_subway_ready'][0]:,} → 결합 후 {M['joins']['exit_on_subway_ready'][1]:,}. 모든 조인 `validate=many_to_one`/`one_to_one`, 다대다 없음",
           f"- ready와 common의 승차·하차 값 일치: {M['preservation']['ready_vs_common_boarding']} / {M['preservation']['ready_vs_common_alighting']}",

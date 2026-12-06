@@ -1,0 +1,497 @@
+{
+  "engine": "R",
+  "R_version": "R version 4.6.1 (2026-06-24)",
+  "packages": {
+    "dplyr": "1.2.1",
+    "tidyr": "1.3.2",
+    "ggplot2": "4.0.4",
+    "ranger": "0.18.0",
+    "rpart": "4.1.27",
+    "jsonlite": "2.0.0",
+    "digest": "0.6.39",
+    "gridExtra": "2.3.1"
+  },
+  "audit": {
+    "rows": 26280,
+    "columns_input": 43,
+    "period": ["2025-01-01", "2025-12-31"],
+    "concert_days": 148,
+    "nonconcert_days": 183,
+    "unknown_days": 34,
+    "conflict_dates": ["2025-06-13", "2025-10-24", "2025-11-07"],
+    "api675_missing_hours": 957,
+    "raw675_records": 7803,
+    "alighting_missing": 72,
+    "quarantined_rows": 4,
+    "official_start_known": 237,
+    "sessions": 251,
+    "common_hours_excluded": 5840,
+    "lower_bound_days": 24
+  },
+  "selected_models": {
+    "regression": "regression_ranger_A",
+    "classification": "classification_ranger_B"
+  },
+  "started_at": "2026-12-06 14:53:12.009567",
+  "ended_at": "2026-12-06 14:53:24.983791",
+  "inputs": [
+    {
+      "path": "/Users/minseo/Desktop/mining final/data_source.md",
+      "relative_path": "data_source.md",
+      "role": "documentation_or_lineage",
+      "bytes": 1128,
+      "mtime": "2026-12-06 04:32:54.222926",
+      "sha256": "19028d38d01dfb8069ebab48d9bdac487f629f252b5f8953bbc2f2b0b2c1b451"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/reports/data_dictionary_improved.md",
+      "relative_path": "reports/data_dictionary_improved.md",
+      "role": "documentation_or_lineage",
+      "bytes": 8658,
+      "mtime": "2026-12-06 14:21:40.260018",
+      "sha256": "eb89c6f0fa8bd1d00e0b5316142077e067f7bd9e09b2d95bc86239c0e3c1135b"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/reports/data_dictionary.md",
+      "relative_path": "reports/data_dictionary.md",
+      "role": "documentation_or_lineage",
+      "bytes": 7601,
+      "mtime": "2026-12-06 04:55:22.485024",
+      "sha256": "50c945253eb5315f7c7beed64c23e6ac8ab50d04268571af3161ae4873a411e7"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/reports/data_inventory.md",
+      "relative_path": "reports/data_inventory.md",
+      "role": "documentation_or_lineage",
+      "bytes": 5613,
+      "mtime": "2026-12-06 04:54:51.859553",
+      "sha256": "d4623a70445f63e67dff832e18e2b463acd2e188fae56330edff8f4baa9fa116"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/reports/data_quality_improved.md",
+      "relative_path": "reports/data_quality_improved.md",
+      "role": "documentation_or_lineage",
+      "bytes": 16323,
+      "mtime": "2026-12-06 14:21:01.060137",
+      "sha256": "b17753884c7fa14b9f6aa5636f2ae428374a12d3893634cf5d8ad21db184e1c3"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/reports/data_quality_report.md",
+      "relative_path": "reports/data_quality_report.md",
+      "role": "documentation_or_lineage",
+      "bytes": 12724,
+      "mtime": "2026-12-06 04:56:22.591953",
+      "sha256": "38db3c53b69930719ca51f0de2df6a8c1ea92762a26b20a6d15da16ac97ba8e2"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/reports/feature_availability.md",
+      "relative_path": "reports/feature_availability.md",
+      "role": "documentation_or_lineage",
+      "bytes": 5194,
+      "mtime": "2026-12-06 14:21:40.26034",
+      "sha256": "a33ab0e4064d8b6ffd7a9bc86b24f4222df18a8968a721a225292d6043711b0e"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/reports/handoff_v2.md",
+      "relative_path": "reports/handoff_v2.md",
+      "role": "documentation_or_lineage",
+      "bytes": 9105,
+      "mtime": "2026-12-06 14:21:40.259445",
+      "sha256": "cfada51ce29921ff0257a0d52fc55e83386eabb74bfb0a4c475832108929b238"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/reports/handoff.md",
+      "relative_path": "reports/handoff.md",
+      "role": "documentation_or_lineage",
+      "bytes": 9341,
+      "mtime": "2026-12-06 04:56:26.53709",
+      "sha256": "2f9607b6c33bd47bc6a28e2a716aebbf0eb730c95303bbc0145309b6877cbd81"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/reports/preprocessing_improvement_log.md",
+      "relative_path": "reports/preprocessing_improvement_log.md",
+      "role": "documentation_or_lineage",
+      "bytes": 18317,
+      "mtime": "2026-12-06 14:21:40.182715",
+      "sha256": "ca182941edd7bc4b00f4ed5acd3d2d699c701620e176f4ade2d2efb7d017d6eb"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/reports/preprocessing_log.md",
+      "relative_path": "reports/preprocessing_log.md",
+      "role": "documentation_or_lineage",
+      "bytes": 9145,
+      "mtime": "2026-12-06 04:54:51.876459",
+      "sha256": "fc2bf0e63470e2a8efc73f2ce241a529ae4451a345bd34f7d435e229a94f0473"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/scripts/preprocess_data.py",
+      "relative_path": "scripts/preprocess_data.py",
+      "role": "documentation_or_lineage",
+      "bytes": 35540,
+      "mtime": "2026-12-06 04:52:00.919534",
+      "sha256": "029b69e122b6c3d5a4e6f5347358fa478c10d6f0593648335524d92db3214ae2"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/scripts/improve_data.py",
+      "relative_path": "scripts/improve_data.py",
+      "role": "documentation_or_lineage",
+      "bytes": 40385,
+      "mtime": "2026-12-06 13:28:33.635423",
+      "sha256": "e731ffb7a65dcd1cd23d9b31fffdaf3137f95e2bc2cf2a852d389fbb3c1c8b4c"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/scripts/build_weather_enhanced.py",
+      "relative_path": "scripts/build_weather_enhanced.py",
+      "role": "documentation_or_lineage",
+      "bytes": 13172,
+      "mtime": "2026-12-06 14:19:52.897446",
+      "sha256": "ccd59ed620f840e086211c08871d851266494b287f992bf6d5f7e1094836c8fa"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/exit_on_subway_ready_v2.csv",
+      "relative_path": "data/processed/exit_on_subway_ready_v2.csv",
+      "role": "analysis_input",
+      "bytes": 14573145,
+      "mtime": "2026-12-06 14:20:31.361332",
+      "sha256": "f50b3412a9ebeba426088e1cfec63cc38b30c65f053a1aed3a0e672516b116cd"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/exit_on_subway_ready.csv",
+      "relative_path": "data/processed/exit_on_subway_ready.csv",
+      "role": "analysis_input",
+      "bytes": 10522001,
+      "mtime": "2026-12-06 13:28:35.497692",
+      "sha256": "de6495808e1369257cb892443110220c684d0db5a1f51862ba783c35313af5c2"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/subway_common_hours.csv",
+      "relative_path": "data/processed/subway_common_hours.csv",
+      "role": "analysis_input",
+      "bytes": 4562928,
+      "mtime": "2026-12-06 13:28:35.186659",
+      "sha256": "3821269c28d13f4cf1dc32a9260bd4c296ed4525c3c4d66d9c2533de1d6805c6"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/subway_hourly.csv",
+      "relative_path": "data/processed/subway_hourly.csv",
+      "role": "analysis_input",
+      "bytes": 6824081,
+      "mtime": "2026-12-06 04:56:17.387656",
+      "sha256": "fcbf852d830811b0f89c59cd4a533ce0c888fc717d94d5cccc979c4b06899ff4"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/calendar_2025.csv",
+      "relative_path": "data/processed/calendar_2025.csv",
+      "role": "analysis_input",
+      "bytes": 12054,
+      "mtime": "2026-12-06 04:56:16.265422",
+      "sha256": "693fc0c72aca5b567073d1584ac7b9a8dcfaf0c0a36062c1e813ccbb5243cde9"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/concerts_daily_enhanced.csv",
+      "relative_path": "data/processed/concerts_daily_enhanced.csv",
+      "role": "analysis_input",
+      "bytes": 121167,
+      "mtime": "2026-12-06 13:28:35.050879",
+      "sha256": "715503dd02114c318f576221897393e49d2a21f0a42a5b8eeea52af9190b1060"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/weather_hourly_enhanced.csv",
+      "relative_path": "data/processed/weather_hourly_enhanced.csv",
+      "role": "analysis_input",
+      "bytes": 2771094,
+      "mtime": "2026-12-06 14:20:31.086193",
+      "sha256": "b471fea608a8bb7508cc2d0057ac843698189916be092d4a343340b32ea2356f"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/sdot_nearby_hourly.csv",
+      "relative_path": "data/processed/sdot_nearby_hourly.csv",
+      "role": "analysis_input",
+      "bytes": 13535783,
+      "mtime": "2026-12-06 14:20:30.125317",
+      "sha256": "8cab86ee1870963974431fd708af768abbe007a3947ed32604df60070f3a76af"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/park_observation_coverage.csv",
+      "relative_path": "data/processed/park_observation_coverage.csv",
+      "role": "analysis_input",
+      "bytes": 1392882,
+      "mtime": "2026-12-06 13:28:35.119159",
+      "sha256": "9c5a368f891569a54aecf2a7f004d0ae3948077311b2fd2ed0ec99522cd38fa4"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/park_vehicle_weather_hourly.csv",
+      "relative_path": "data/processed/park_vehicle_weather_hourly.csv",
+      "role": "analysis_input",
+      "bytes": 1182614,
+      "mtime": "2026-12-06 04:56:16.473478",
+      "sha256": "4c082c7552cfb8bfbd05a26870e7d476eb1da20307598a2a398bc617aa9f93ef"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/api/675_xml/page_0001.xml",
+      "relative_path": "data/raw/api/675_xml/page_0001.xml",
+      "role": "raw_reparsed_in_R",
+      "bytes": 388638,
+      "mtime": "2026-12-06 04:43:52.12428",
+      "sha256": "bebb54e5f347602dc4ba7e4589ee7bf190e5a558b42f47c5e903603ddefcb433"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/api/675_xml/page_0002.xml",
+      "relative_path": "data/raw/api/675_xml/page_0002.xml",
+      "role": "raw_reparsed_in_R",
+      "bytes": 391944,
+      "mtime": "2026-12-06 04:44:09.043569",
+      "sha256": "e37d11c8ed9102c0b548b242c49dbf7133cd14d0f42e177f894f20f1b28ff2ab"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/api/675_xml/page_0003.xml",
+      "relative_path": "data/raw/api/675_xml/page_0003.xml",
+      "role": "raw_reparsed_in_R",
+      "bytes": 388477,
+      "mtime": "2026-12-06 04:44:25.934668",
+      "sha256": "89f9f6e90fcdf21f902028469a1c9b24a8ec0a147f44e103ccc1f463fa92841d"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/api/675_xml/page_0004.xml",
+      "relative_path": "data/raw/api/675_xml/page_0004.xml",
+      "role": "raw_reparsed_in_R",
+      "bytes": 390156,
+      "mtime": "2026-12-06 04:44:42.822897",
+      "sha256": "b4fba99202ee18b72d446e4ee22b60a8053062126a5e90fcea719939922a13a7"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/api/675_xml/page_0005.xml",
+      "relative_path": "data/raw/api/675_xml/page_0005.xml",
+      "role": "raw_reparsed_in_R",
+      "bytes": 393548,
+      "mtime": "2026-12-06 04:44:59.73312",
+      "sha256": "0e0029338a0dd40a275e09b41b13bf680b239e21a5007609449c60a6095addc4"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/api/675_xml/page_0006.xml",
+      "relative_path": "data/raw/api/675_xml/page_0006.xml",
+      "role": "raw_reparsed_in_R",
+      "bytes": 385704,
+      "mtime": "2026-12-06 04:45:16.66189",
+      "sha256": "d37185273935d2e7b4485e7e20a95b8e753caabd5f6edb11657fb6f0be767701"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/api/675_xml/page_0007.xml",
+      "relative_path": "data/raw/api/675_xml/page_0007.xml",
+      "role": "raw_reparsed_in_R",
+      "bytes": 388987,
+      "mtime": "2026-12-06 04:45:33.605151",
+      "sha256": "1bc6ed76714ab06c2458dc2bba804181b8107df413f5495a85c6c22ea50422c1"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/api/675_xml/page_0008.xml",
+      "relative_path": "data/raw/api/675_xml/page_0008.xml",
+      "role": "raw_reparsed_in_R",
+      "bytes": 310230,
+      "mtime": "2026-12-06 04:45:50.580916",
+      "sha256": "3803dab4b0755831ceaa06c5c7982e8094acbdd2075c351d8ffb0cdfd8e0676a"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/concerts_enhanced.csv",
+      "relative_path": "data/processed/concerts_enhanced.csv",
+      "role": "analysis_input",
+      "bytes": 150110,
+      "mtime": "2026-12-06 13:28:35.033152",
+      "sha256": "8b5dc22c569821e6dac4fd6226009647964b208396e933fb7c4180215c06538f"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/_quarantine_subway9_duplicates.csv",
+      "relative_path": "data/processed/_quarantine_subway9_duplicates.csv",
+      "role": "analysis_input",
+      "bytes": 1728,
+      "mtime": "2026-12-06 04:56:17.132753",
+      "sha256": "454c20ebf18d81a40cd0c8d23c9c44edd2cc33fadfbc9a558fe1e1fb36b37c90"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/subway9_duplicate_verification.csv",
+      "relative_path": "data/processed/subway9_duplicate_verification.csv",
+      "role": "analysis_input",
+      "bytes": 1293,
+      "mtime": "2026-12-06 13:28:35.327767",
+      "sha256": "32b073283d36ad7c995030f7695513865d911b9dd56783388ac157328b2a3771"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/서울교통공사_9호선2_3단계 역별일별시간대별승하차인원_20251231.csv",
+      "relative_path": "data/raw/서울교통공사_9호선2_3단계 역별일별시간대별승하차인원_20251231.csv",
+      "role": "raw_subway_lineage_not_reprocessed",
+      "bytes": 1194056,
+      "mtime": "2026-12-06 04:21:08.845993",
+      "sha256": "ba3ec930fa07575480e300a02a7b581e6ee2a5ee19eddb20912417861532899e"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/서울교통공사_역별 일별 시간대별 승하차인원 정보_20251231.csv",
+      "relative_path": "data/raw/서울교통공사_역별 일별 시간대별 승하차인원 정보_20251231.csv",
+      "role": "raw_subway_lineage_not_reprocessed",
+      "bytes": 25029452,
+      "mtime": "2026-12-06 04:16:07.96439",
+      "sha256": "99591265daf498015499f03913cd3253a57c3ff976ae182f9c4af89fcca4e5ba"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/서울교통공사_역별 일별 시간대별 승하차인원_20251231.csv",
+      "relative_path": "data/raw/서울교통공사_역별 일별 시간대별 승하차인원_20251231.csv",
+      "role": "raw_subway_lineage_not_reprocessed",
+      "bytes": 25029452,
+      "mtime": "2026-12-06 04:20:51.969811",
+      "sha256": "99591265daf498015499f03913cd3253a57c3ff976ae182f9c4af89fcca4e5ba"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202412.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202412.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 15706,
+      "mtime": "2026-12-06 13:20:57.054828",
+      "sha256": "80c88db6e185d585d0daa4c2c53679d16ed3c0ba47919cded90ce66c89d261ab"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202501.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202501.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 10849,
+      "mtime": "2026-12-06 13:20:59.160838",
+      "sha256": "4391af2b3d2a21d1c1f4a6c1f8e924cc28ba4c12a6ba37bf7feee1c8df622c41"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202502.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202502.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 10271,
+      "mtime": "2026-12-06 13:21:01.268528",
+      "sha256": "08b457e1f28395850fc04334e3fcd0fc14ac90ad88ad9982d53d7c00fa0ef345"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202503.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202503.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 11562,
+      "mtime": "2026-12-06 13:21:03.374641",
+      "sha256": "11fcc1ee1e9b5cbb4f8566b3946f4e13c35da8818973a5ce2962964414097475"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202504.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202504.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 7508,
+      "mtime": "2026-12-06 13:21:05.480885",
+      "sha256": "1a1182c8c400145ea43e0aa8f385e414f2fe261bdc6f6ae29c582b7622b14778"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202505.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202505.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 11084,
+      "mtime": "2026-12-06 13:21:07.586728",
+      "sha256": "4deb2d00ac203e70fc862cf05f48f5f555e79705528422ca7dc7d5ab6b57ef92"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202506.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202506.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 11053,
+      "mtime": "2026-12-06 13:21:09.688543",
+      "sha256": "94af1f3fd0035bdf673da42e452952bdccefdf576b7afee15c542f0bef82caf6"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202507.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202507.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 8571,
+      "mtime": "2026-12-06 13:21:11.795753",
+      "sha256": "4fd232dfeea359361c3956e8e5b60ffa0462a4f8125d2d04743cf709d74843e5"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202508.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202508.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 12240,
+      "mtime": "2026-12-06 13:21:13.901487",
+      "sha256": "1d3017923b401b5ea1c7a088dd7e7c16154612b51e389c0cc306757e77db9b71"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202509.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202509.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 6659,
+      "mtime": "2026-12-06 13:21:16.00461",
+      "sha256": "7f0b8f31f6d01c8c04fa225b2cb656d5dfc1833f5d1d771033c1671af1f11714"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202510.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202510.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 10639,
+      "mtime": "2026-12-06 13:21:18.109512",
+      "sha256": "382f73c53f054ad7c41d8d4e5e33dc3b342575d097e0f7cf6353c785e8fc5f23"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202511.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202511.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 12423,
+      "mtime": "2026-12-06 13:21:20.216148",
+      "sha256": "e3b5866e009e17e62b90d0acf72a5e4aeb0dc5edc97208367ae77f67897115cc"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/kspo_event_schedule/eventInfoListAjax_202512.json",
+      "relative_path": "data/raw/kspo_event_schedule/eventInfoListAjax_202512.json",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 12072,
+      "mtime": "2026-12-06 13:21:22.329473",
+      "sha256": "5d260661924ae7ef99a367ea18770d83781185177868898612932be95c2d572c"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/sdot/S-DoT_NATURE_2025.zip",
+      "relative_path": "data/raw/sdot/S-DoT_NATURE_2025.zip",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 298069720,
+      "mtime": "2026-12-06 14:15:01.492692",
+      "sha256": "5cefe95a89e5eaa8a16a051304e4c68934dc65444162ae2e37b41ac8c30c5dd4"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/sdot/S-DoT_OpenAPI_명세서(20250716).xlsx",
+      "relative_path": "data/raw/sdot/S-DoT_OpenAPI_명세서(20250716).xlsx",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 56832,
+      "mtime": "2026-12-06 14:14:54.009338",
+      "sha256": "57197895f157a148340dfee71bf6bf2c18329091da09ce137181cdca65743cae"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/raw/sdot/서울시 도시데이터 센서(S-DoT) 환경정보 설치 위치정보.xlsx",
+      "relative_path": "data/raw/sdot/서울시 도시데이터 센서(S-DoT) 환경정보 설치 위치정보.xlsx",
+      "role": "raw_lineage_not_reprocessed",
+      "bytes": 97020,
+      "mtime": "2026-12-06 14:14:54.005993",
+      "sha256": "ae8246f93d8f685b6f6e54630e47b59a28958ff4d510cd0dc17e0b8089f8d7c3"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/bus_monthly_ready.csv",
+      "relative_path": "data/processed/bus_monthly_ready.csv",
+      "role": "analysis_input",
+      "bytes": 3034351,
+      "mtime": "2026-12-06 13:28:35.293352",
+      "sha256": "51bec09b0edb4722f79fbf706849bc4398938ad67928e688e30586428b5846d0"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/bus_hourly.csv",
+      "relative_path": "data/processed/bus_hourly.csv",
+      "role": "analysis_input",
+      "bytes": 2813312,
+      "mtime": "2026-12-06 04:56:21.736367",
+      "sha256": "40cb8691378d8652d310a6d96204f2153eacaf0d28296b2a88dba291cf2c34be"
+    },
+    {
+      "path": "/Users/minseo/Desktop/mining final/data/processed/bus_route_hourly.csv",
+      "relative_path": "data/processed/bus_route_hourly.csv",
+      "role": "analysis_input",
+      "bytes": 9416667,
+      "mtime": "2026-12-06 04:56:21.367794",
+      "sha256": "786cdabd294bc2b998ff3446d27ae7797f9ea7c5fe09763ba6614e06591ab015"
+    }
+  ],
+  "failed_experiments": [],
+  "environment_notes": ["Initial package installation failed because sandbox could not access CRAN; succeeded after approved network access.", "Python reference script was written but not executed for EDA, modeling or evaluation. Final outputs are R-only."]
+}

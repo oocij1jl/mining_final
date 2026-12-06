@@ -341,6 +341,165 @@
       "missing_rate": {},
       "dup_keys": 0,
       "source": "KCISA 675 공연명 vs KSPO&CO 공식 제목"
+    },
+    "sdot_nearby_hourly.csv": {
+      "rows": 42587,
+      "cols": 21,
+      "dtypes": {
+        "datetime": "str",
+        "date": "str",
+        "hour": "int64",
+        "serial": "str",
+        "distance_km": "float64",
+        "area_type": "str",
+        "district": "str",
+        "dong": "str",
+        "measured_at_raw": "str",
+        "temp_avg_c": "float64",
+        "temp_min_c": "float64",
+        "temp_max_c": "float64",
+        "hum_avg_pct": "float64",
+        "hum_min_pct": "float64",
+        "hum_max_pct": "float64",
+        "wspd_avg": "float64",
+        "wdir_avg": "float64",
+        "n_raw_rows": "int64",
+        "dup_conflict": "int64",
+        "source_files": "str",
+        "source": "str"
+      },
+      "missing_rate": {
+        "temp_avg_c": 0.1389,
+        "temp_min_c": 0.1389,
+        "temp_max_c": 0.1389,
+        "hum_avg_pct": 0.1995,
+        "hum_min_pct": 0.1904,
+        "hum_max_pct": 0.2122,
+        "wspd_avg": 1.0,
+        "wdir_avg": 1.0
+      },
+      "dup_keys": 0,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "source": "서울 열린데이터광장 OA-15969 S-DoT 2025"
+    },
+    "weather_hourly_enhanced.csv": {
+      "rows": 8760,
+      "cols": 19,
+      "dtypes": {
+        "datetime": "str",
+        "date": "str",
+        "hour": "int64",
+        "api675_observed": "int64",
+        "temperature_c_675": "float64",
+        "humidity_pct_675": "float64",
+        "precipitation_mm_675": "float64",
+        "precipitation_value_present": "int64",
+        "wind_direction_raw_675": "float64",
+        "sdot_temp_c_median_1km": "float64",
+        "sdot_temp_c_min_sensor_1km": "float64",
+        "sdot_temp_c_max_sensor_1km": "float64",
+        "sdot_temp_n_sensors": "int64",
+        "sdot_humidity_pct_median_1km": "float64",
+        "sdot_humidity_n_sensors": "int64",
+        "sdot_temp_sensors": "str",
+        "temp_availability": "str",
+        "weather_source_675": "str",
+        "weather_source_sdot": "str"
+      },
+      "missing_rate": {
+        "temperature_c_675": 0.1094,
+        "humidity_pct_675": 0.1094,
+        "precipitation_mm_675": 0.8732,
+        "wind_direction_raw_675": 0.1094,
+        "sdot_temp_c_median_1km": 0.0316,
+        "sdot_temp_c_min_sensor_1km": 0.0316,
+        "sdot_temp_c_max_sensor_1km": 0.0316,
+        "sdot_humidity_pct_median_1km": 0.0602,
+        "sdot_temp_sensors": 0.0316,
+        "weather_source_675": 0.1092,
+        "weather_source_sdot": 0.0316
+      },
+      "dup_keys": 0,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "source": "KCISA 675 + 서울시 S-DoT(별도 컬럼)"
+    },
+    "exit_on_subway_ready_v2.csv": {
+      "rows": 26280,
+      "cols": 43,
+      "dtypes": {
+        "date": "str",
+        "hour": "int64",
+        "line": "str",
+        "station_name": "str",
+        "station_code": "str",
+        "boarding_count": "int64",
+        "alighting_count": "float64",
+        "count_definition": "str",
+        "year": "int64",
+        "month": "int64",
+        "day": "int64",
+        "day_of_week": "int64",
+        "day_name": "str",
+        "is_weekend": "int64",
+        "is_holiday": "int64",
+        "holiday_name": "str",
+        "is_concert_day_enhanced": "float64",
+        "concert_count_enhanced": "float64",
+        "concert_count_is_lower_bound": "float64",
+        "concert_status_enhanced": "str",
+        "is_concert_day_original": "float64",
+        "concert_count_original": "float64",
+        "temperature_c_675": "float64",
+        "humidity_pct_675": "float64",
+        "precipitation_mm_675": "float64",
+        "wind_direction_raw_675": "float64",
+        "api675_observed": "int64",
+        "precipitation_value_present": "int64",
+        "obs_parking_count_675": "float64",
+        "obs_visitor_count_675": "float64",
+        "obs_concert_audience_at_hour_675": "float64",
+        "obs_concert_names_at_hour_675": "str",
+        "subway_source": "str",
+        "concert_verification_source": "str",
+        "weather_source_675": "str",
+        "sdot_temp_c_median_1km": "float64",
+        "sdot_temp_c_min_sensor_1km": "float64",
+        "sdot_temp_c_max_sensor_1km": "float64",
+        "sdot_temp_n_sensors": "int64",
+        "sdot_humidity_pct_median_1km": "float64",
+        "sdot_humidity_n_sensors": "int64",
+        "temp_availability": "str",
+        "weather_source_sdot": "str"
+      },
+      "missing_rate": {
+        "alighting_count": 0.0027,
+        "holiday_name": 0.9479,
+        "is_concert_day_enhanced": 0.0932,
+        "concert_count_enhanced": 0.0932,
+        "concert_count_is_lower_bound": 0.0932,
+        "is_concert_day_original": 0.126,
+        "concert_count_original": 0.126,
+        "temperature_c_675": 0.1014,
+        "humidity_pct_675": 0.1014,
+        "precipitation_mm_675": 0.8721,
+        "wind_direction_raw_675": 0.1014,
+        "obs_parking_count_675": 0.1014,
+        "obs_visitor_count_675": 0.1014,
+        "obs_concert_audience_at_hour_675": 0.1014,
+        "obs_concert_names_at_hour_675": 0.8823,
+        "weather_source_675": 0.1014,
+        "sdot_temp_c_median_1km": 0.0323,
+        "sdot_temp_c_min_sensor_1km": 0.0323,
+        "sdot_temp_c_max_sensor_1km": 0.0323,
+        "sdot_humidity_pct_median_1km": 0.0586,
+        "weather_source_sdot": 0.0323
+      },
+      "dup_keys": 0,
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31",
+      "source": "exit_on_subway_ready + 서울시 S-DoT 기상"
     }
   },
   "concert_days": {
@@ -369,7 +528,156 @@
       "humidity": 0.0001,
       "precipitation_value": 0.8576
     },
-    "after_enhancement": "보완 자료(ASOS) 미확보 → 보완 후 결측률 = 보완 전과 동일"
+    "after_enhancement": "675 컬럼은 변경하지 않음(결측 대체 없음). S-DoT는 별도 컬럼으로 추가",
+    "sdot_basis_8760_hours": {
+      "sdot_temperature": 0.0316,
+      "sdot_humidity": 0.0602,
+      "temperature_any_source": 0.0021
+    },
+    "temp_availability": {
+      "both": 7543,
+      "sdot_only": 940,
+      "675_only": 259,
+      "none": 18
+    },
+    "675_unchanged_vs_park": true
+  },
+  "sdot": {
+    "sensors": [
+      {
+        "serial": "OC3CL200070",
+        "address": "서울특별시 강동구 강동대로 143-22",
+        "distance_km": 0.726
+      },
+      {
+        "serial": "OC3CL200017",
+        "address": "서울특별시 강동구 강동대로 199",
+        "distance_km": 0.736
+      },
+      {
+        "serial": "V02Q1940713",
+        "address": "서울특별시 송파구 백제고분로51길 9",
+        "distance_km": 0.779
+      },
+      {
+        "serial": "V02Q1940800",
+        "address": "서울특별시 송파구 올림픽로35길 16",
+        "distance_km": 0.805
+      },
+      {
+        "serial": "V02Q1940811",
+        "address": "서울특별시 송파구 올림픽로45길 20",
+        "distance_km": 0.87
+      },
+      {
+        "serial": "OC3CL210115",
+        "address": "서울특별시 강동구 성내동 435-12",
+        "distance_km": 0.919
+      }
+    ],
+    "zip": {
+      "csv_files": 235,
+      "total_rows": 8223548,
+      "encodings": {
+        "cp949": 229,
+        "utf-8-sig": 6
+      },
+      "nearby_rows_raw": 45087
+    },
+    "parse_fail": 0,
+    "duplicates": {
+      "dup_groups": 1817,
+      "identical": 1817,
+      "conflict_set_to_missing": 0
+    },
+    "sensor_hours": {
+      "OC3CL200017": {
+        "rows": 7653,
+        "temp_hours": 1741,
+        "hum_hours": 1612,
+        "wspd_nonnull": 0
+      },
+      "OC3CL200070": {
+        "rows": 7826,
+        "temp_hours": 7826,
+        "hum_hours": 6832,
+        "wspd_nonnull": 0
+      },
+      "OC3CL210115": {
+        "rows": 7721,
+        "temp_hours": 7721,
+        "hum_hours": 6899,
+        "wspd_nonnull": 0
+      },
+      "V02Q1940713": {
+        "rows": 6491,
+        "temp_hours": 6487,
+        "hum_hours": 6295,
+        "wspd_nonnull": 0
+      },
+      "V02Q1940800": {
+        "rows": 5934,
+        "temp_hours": 5934,
+        "hum_hours": 5771,
+        "wspd_nonnull": 0
+      },
+      "V02Q1940811": {
+        "rows": 6962,
+        "temp_hours": 6962,
+        "hum_hours": 6680,
+        "wspd_nonnull": 0
+      }
+    },
+    "weather_hourly_enhanced": {
+      "rows": 8760,
+      "temp_nonnull_675": 7802,
+      "temp_nonnull_sdot": 8483,
+      "hum_nonnull_675": 7802,
+      "hum_nonnull_sdot": 8233,
+      "temp_any_source": 8742,
+      "temp_availability": {
+        "both": 7543,
+        "sdot_only": 940,
+        "675_only": 259,
+        "none": 18
+      },
+      "temp_675_missing_with_sdot": 940,
+      "sdot_missing_by_month": {
+        "3": 1,
+        "4": 1,
+        "5": 3,
+        "6": 12,
+        "7": 5,
+        "8": 7,
+        "10": 217,
+        "11": 30,
+        "12": 1
+      }
+    },
+    "agreement_vs_675": {
+      "temp_n": 7543,
+      "temp_mae": 1.416,
+      "temp_mean_diff_sdot_minus_675": 1.293,
+      "hum_n": 7302,
+      "hum_mae": 6.174,
+      "hum_mean_diff_sdot_minus_675": -5.184
+    },
+    "alignment_check_mae": {
+      "-1": 1.371,
+      "0": 1.416,
+      "1": 1.733
+    },
+    "subway_ready_v2": {
+      "rows_before": 26280,
+      "rows_after": 26280,
+      "cols": 43,
+      "dup_keys": 0,
+      "temp_675_nonnull": 0.8986,
+      "temp_sdot_nonnull": 0.9677,
+      "temp_any_nonnull": 0.9982,
+      "hum_sdot_nonnull": 0.9414,
+      "values_unchanged": true
+    }
   },
   "preservation": {
     "subway_common_vs_subway_hourly": {
@@ -430,7 +738,7 @@
     "P0-2 API 675 누락 재검증": "성공(검증) / 복구 0건: 원천 미제공 확인",
     "P0-3 지하철 공통 시간대": "성공",
     "P0-4 변수 가용성 문서화": "성공 (reports/feature_availability.md)",
-    "P1-1 기상 보완(ASOS)": "실패: 인증키·회원 로그인 필요",
+    "P1-1 기상 보완": "부분 성공: ASOS는 인증키 문제로 실패, 서울시 S-DoT(키 불필요)로 기온·습도 별도 컬럼 추가. 강수·바람 보완 불가",
     "P1-2 버스 월별 분석용": "성공",
     "P1-3 9호선 중복 재검증": "검증 완료 / 수정 없음(근거 불충분)",
     "P2-1 공연명 분리 확인": "성공: 미검증 13개 모두 공식 제목과 단일 대응, 수정 0건",

@@ -1,0 +1,265 @@
+"experiment_id","task","slice_variable","slice_value","n_rows","MAE","RMSE","R2","Accuracy","Precision","Recall","F1","TN","FP","FN","TP"
+"regression_lm_A","regression","station_line","5 | 올림픽공원",1188,170.308110564471,305.634569834839,-0.0589953909799068,,,,,,,,
+"regression_lm_A","regression","station_line","8 | 몽촌토성",1188,136.268351667181,192.382586273893,0.262005212297982,,,,,,,,
+"regression_lm_A","regression","station_line","9 | 한성백제",1188,107.738598524049,184.947894741217,-0.152915832155769,,,,,,,,
+"regression_lm_A","regression","station_line","9 | 올림픽공원",1188,310.670580062709,754.702048232633,0.00283047303045114,,,,,,,,
+"regression_lm_A","regression","is_concert_day_enhanced","0",1872,132.013692068,170.302010982463,0.390050942637876,,,,,,,,
+"regression_lm_A","regression","is_concert_day_enhanced","1",2880,213.247676993394,532.923572416838,0.0674553622092445,,,,,,,,
+"regression_lm_A","regression","concert_count_is_lower_bound","0",3096,168.206699171424,366.546011386,0.130133107886821,,,,,,,,
+"regression_lm_A","regression","concert_count_is_lower_bound","1",1656,205.625000397066,524.904398589755,0.0759442348040774,,,,,,,,
+"regression_lm_B","regression","station_line","5 | 올림픽공원",1188,170.128191838806,305.052538611761,-0.0549658631917569,,,,,,,,
+"regression_lm_B","regression","station_line","8 | 몽촌토성",1188,137.104865725407,193.438934346915,0.253878492804982,,,,,,,,
+"regression_lm_B","regression","station_line","9 | 한성백제",1188,107.622219271125,185.214265222282,-0.156239188683091,,,,,,,,
+"regression_lm_B","regression","station_line","9 | 올림픽공원",1188,310.596570043118,754.017351506651,0.00463899865609907,,,,,,,,
+"regression_lm_B","regression","is_concert_day_enhanced","0",1872,132.001823774054,170.66199776083,0.387469579520283,,,,,,,,
+"regression_lm_B","regression","is_concert_day_enhanced","1",2880,213.447701384228,532.507094690933,0.0689123527790597,,,,,,,,
+"regression_lm_B","regression","concert_count_is_lower_bound","0",3096,168.212707606269,366.133735298214,0.132088789435293,,,,,,,,
+"regression_lm_B","regression","concert_count_is_lower_bound","1",1656,205.948219409781,524.839415151149,0.0761730178138599,,,,,,,,
+"regression_lm_C","regression","station_line","5 | 올림픽공원",1188,166.82857743275,301.232693379884,-0.0287108720168239,,,,,,,,
+"regression_lm_C","regression","station_line","8 | 몽촌토성",1188,135.552075055375,191.844915639579,0.266124541888279,,,,,,,,
+"regression_lm_C","regression","station_line","9 | 한성백제",1188,105.568705846976,183.657567494268,-0.136884838084298,,,,,,,,
+"regression_lm_C","regression","station_line","9 | 올림픽공원",1188,311.29454067848,750.552188534509,0.0137665413111556,,,,,,,,
+"regression_lm_C","regression","is_concert_day_enhanced","0",1872,130.904862979947,169.356390919779,0.39680575129986,,,,,,,,
+"regression_lm_C","regression","is_concert_day_enhanced","1",2880,211.599947406136,529.39233171645,0.079772811218184,,,,,,,,
+"regression_lm_C","regression","concert_count_is_lower_bound","0",3096,168.09295508267,365.041899826289,0.137257410773358,,,,,,,,
+"regression_lm_C","regression","concert_count_is_lower_bound","1",1656,201.718576746489,520.283392257197,0.0921425053526901,,,,,,,,
+"regression_lm_B_rain","regression","station_line","5 | 올림픽공원",1188,170.046638943725,305.046517393852,-0.0549242171416282,,,,,,,,
+"regression_lm_B_rain","regression","station_line","8 | 몽촌토성",1188,137.003779349955,193.357976996585,0.254502890167551,,,,,,,,
+"regression_lm_B_rain","regression","station_line","9 | 한성백제",1188,107.527487430166,185.15108415462,-0.155450480898067,,,,,,,,
+"regression_lm_B_rain","regression","station_line","9 | 올림픽공원",1188,310.557372070722,754.024393647847,0.00462040623132198,,,,,,,,
+"regression_lm_B_rain","regression","is_concert_day_enhanced","0",1872,131.899526825234,170.577329374407,0.388077202754587,,,,,,,,
+"regression_lm_B_rain","regression","is_concert_day_enhanced","1",2880,213.383609653857,532.50622680522,0.0689153877696403,,,,,,,,
+"regression_lm_B_rain","regression","concert_count_is_lower_bound","0",3096,168.106463242184,366.138220596107,0.132067524723558,,,,,,,,
+"regression_lm_B_rain","regression","concert_count_is_lower_bound","1",1656,205.919746269411,524.800917457079,0.0763085408067199,,,,,,,,
+"regression_lm_C_rain","regression","station_line","5 | 올림픽공원",1188,166.700295366483,301.204846431594,-0.0285206859248026,,,,,,,,
+"regression_lm_C_rain","regression","station_line","8 | 몽촌토성",1188,135.439083687788,191.739840561135,0.266928221293806,,,,,,,,
+"regression_lm_C_rain","regression","station_line","9 | 한성백제",1188,105.432128422796,183.570707547206,-0.135809724147076,,,,,,,,
+"regression_lm_C_rain","regression","station_line","9 | 올림픽공원",1188,311.26530117074,750.540051479561,0.0137984374886144,,,,,,,,
+"regression_lm_C_rain","regression","is_concert_day_enhanced","0",1872,130.766957130066,169.238380005579,0.397646094003187,,,,,,,,
+"regression_lm_C_rain","regression","is_concert_day_enhanced","1",2880,211.521661432678,529.375098136576,0.0798327234975286,,,,,,,,
+"regression_lm_C_rain","regression","concert_count_is_lower_bound","0",3096,167.947863203712,365.034905887697,0.137290469503819,,,,,,,,
+"regression_lm_C_rain","regression","concert_count_is_lower_bound","1",1656,201.697792388226,520.218657782568,0.092368405401474,,,,,,,,
+"regression_ranger_A","regression","station_line","5 | 올림픽공원",1188,107.720561492815,261.321496145424,0.225824555968343,,,,,,,,
+"regression_ranger_A","regression","station_line","8 | 몽촌토성",1188,54.8432126233973,92.4968791380818,0.829401213954691,,,,,,,,
+"regression_ranger_A","regression","station_line","9 | 한성백제",1188,38.270256028632,137.742079424408,0.36051245711803,,,,,,,,
+"regression_ranger_A","regression","station_line","9 | 올림픽공원",1188,226.915475816601,592.426182920052,0.385550168198136,,,,,,,,
+"regression_ranger_A","regression","is_concert_day_enhanced","0",1872,44.8265961868262,63.7732548359368,0.914467497701808,,,,,,,,
+"regression_ranger_A","regression","is_concert_day_enhanced","1",2880,147.309383687659,426.210938251404,0.403529525690362,,,,,,,,
+"regression_ranger_A","regression","concert_count_is_lower_bound","0",3096,86.3599357969824,263.069810093413,0.551938294107062,,,,,,,,
+"regression_ranger_A","regression","concert_count_is_lower_bound","1",1656,145.408243873635,437.190989504794,0.358967332684078,,,,,,,,
+"regression_ranger_B","regression","station_line","5 | 올림픽공원",1188,111.308593840292,256.467393587728,0.254318383761915,,,,,,,,
+"regression_ranger_B","regression","station_line","8 | 몽촌토성",1188,55.0950205949627,91.3100853268536,0.833750911030483,,,,,,,,
+"regression_ranger_B","regression","station_line","9 | 한성백제",1188,35.9524446579441,136.333084494522,0.373528468860336,,,,,,,,
+"regression_ranger_B","regression","station_line","9 | 올림픽공원",1188,234.276028636772,606.931593606218,0.355092494781575,,,,,,,,
+"regression_ranger_B","regression","is_concert_day_enhanced","0",1872,49.2309270479618,71.7078582873546,0.891859713714513,,,,,,,,
+"regression_ranger_B","regression","is_concert_day_enhanced","1",2880,148.110633607438,432.258372400887,0.386483007335026,,,,,,,,
+"regression_ranger_B","regression","concert_count_is_lower_bound","0",3096,91.1533829575,264.982566250888,0.5453989767337,,,,,,,,
+"regression_ranger_B","regression","concert_count_is_lower_bound","1",1656,142.818868711827,446.644823533036,0.330944158546849,,,,,,,,
+"regression_ranger_C","regression","station_line","5 | 올림픽공원",1188,106.758086955981,247.57716702558,0.305119222321437,,,,,,,,
+"regression_ranger_C","regression","station_line","8 | 몽촌토성",1188,55.959228243317,91.959743030134,0.831376820135691,,,,,,,,
+"regression_ranger_C","regression","station_line","9 | 한성백제",1188,35.9167154532225,136.219789616621,0.374569251071269,,,,,,,,
+"regression_ranger_C","regression","station_line","9 | 올림픽공원",1188,233.82267440369,576.882871256994,0.417369481927492,,,,,,,,
+"regression_ranger_C","regression","is_concert_day_enhanced","0",1872,46.1595698916741,64.4443701511456,0.912657829773485,,,,,,,,
+"regression_ranger_C","regression","is_concert_day_enhanced","1",2880,148.384670406099,413.526963583058,0.438503009023106,,,,,,,,
+"regression_ranger_C","regression","concert_count_is_lower_bound","0",3096,89.9730441200732,261.539053458484,0.557137506748776,,,,,,,,
+"regression_ranger_C","regression","concert_count_is_lower_bound","1",1656,142.030205924536,417.385594507114,0.415731236283703,,,,,,,,
+"regression_ranger_B_rain","regression","station_line","5 | 올림픽공원",1188,111.282787427648,255.414370177452,0.260429165947681,,,,,,,,
+"regression_ranger_B_rain","regression","station_line","8 | 몽촌토성",1188,56.3024172154423,93.7128389026585,0.824886363976112,,,,,,,,
+"regression_ranger_B_rain","regression","station_line","9 | 한성백제",1188,35.7819357650818,136.228528458473,0.374489002588525,,,,,,,,
+"regression_ranger_B_rain","regression","station_line","9 | 올림픽공원",1188,232.745592145251,603.365078087991,0.362649572661605,,,,,,,,
+"regression_ranger_B_rain","regression","is_concert_day_enhanced","0",1872,49.5233699972958,73.5724749101677,0.886162658996574,,,,,,,,
+"regression_ranger_B_rain","regression","is_concert_day_enhanced","1",2880,147.706311680045,429.930142430648,0.393074258740758,,,,,,,,
+"regression_ranger_B_rain","regression","concert_count_is_lower_bound","0",3096,91.2920001579602,261.895343815033,0.555930076276833,,,,,,,,
+"regression_ranger_B_rain","regression","concert_count_is_lower_bound","1",1656,142.187133927791,446.483768275795,0.331426580047536,,,,,,,,
+"regression_ranger_C_rain","regression","station_line","5 | 올림픽공원",1188,107.006100905502,248.586924948161,0.299439439630821,,,,,,,,
+"regression_ranger_C_rain","regression","station_line","8 | 몽촌토성",1188,56.7055510414868,94.0457534684036,0.823639972717567,,,,,,,,
+"regression_ranger_C_rain","regression","station_line","9 | 한성백제",1188,35.7656905083442,136.165032755958,0.375071964242933,,,,,,,,
+"regression_ranger_C_rain","regression","station_line","9 | 올림픽공원",1188,232.42120773069,574.896128528774,0.421375645972195,,,,,,,,
+"regression_ranger_C_rain","regression","is_concert_day_enhanced","0",1872,46.3944518888367,65.7431714988446,0.909101793611595,,,,,,,,
+"regression_ranger_C_rain","regression","is_concert_day_enhanced","1",2880,148.001758223991,412.687884278169,0.440779341912807,,,,,,,,
+"regression_ranger_C_rain","regression","concert_count_is_lower_bound","0",3096,89.8952271506321,259.235851126295,0.564903159113097,,,,,,,,
+"regression_ranger_C_rain","regression","concert_count_is_lower_bound","1",1656,141.775274373574,418.853981658236,0.411613020965467,,,,,,,,
+"regression_rpart_A","regression","station_line","5 | 올림픽공원",1188,155.730422620514,291.148046154581,0.039014400315264,,,,,,,,
+"regression_rpart_A","regression","station_line","8 | 몽촌토성",1188,91.3574318479269,127.476031947475,0.675974753569992,,,,,,,,
+"regression_rpart_A","regression","station_line","9 | 한성백제",1188,69.4550174293306,156.915876690634,0.170086949502357,,,,,,,,
+"regression_rpart_A","regression","station_line","9 | 올림픽공원",1188,252.454388992699,591.107573162112,0.38828238322336,,,,,,,,
+"regression_rpart_A","regression","is_concert_day_enhanced","0",1872,99.144356475128,130.675123742001,0.640879785377752,,,,,,,,
+"regression_rpart_A","regression","is_concert_day_enhanced","1",2880,170.267538408486,429.951090674585,0.393015112675067,,,,,,,,
+"regression_rpart_A","regression","concert_count_is_lower_bound","0",3096,130.622835432038,289.023286319995,0.459169126923525,,,,,,,,
+"regression_rpart_A","regression","concert_count_is_lower_bound","1",1656,163.985777439789,429.676901892889,0.380813081125584,,,,,,,,
+"regression_rpart_B","regression","station_line","5 | 올림픽공원",1188,155.730422620514,291.148046154581,0.039014400315264,,,,,,,,
+"regression_rpart_B","regression","station_line","8 | 몽촌토성",1188,91.3574318479269,127.476031947475,0.675974753569992,,,,,,,,
+"regression_rpart_B","regression","station_line","9 | 한성백제",1188,69.4550174293306,156.915876690634,0.170086949502357,,,,,,,,
+"regression_rpart_B","regression","station_line","9 | 올림픽공원",1188,278.018524289518,656.398329354132,0.245684772556692,,,,,,,,
+"regression_rpart_B","regression","is_concert_day_enhanced","0",1872,99.144356475128,130.675123742001,0.640879785377752,,,,,,,,
+"regression_rpart_B","regression","is_concert_day_enhanced","1",2880,180.812744218424,467.393104795737,0.282694153570522,,,,,,,,
+"regression_rpart_B","regression","concert_count_is_lower_bound","0",3096,133.76967488596,304.992394900526,0.39775413639191,,,,,,,,
+"regression_rpart_B","regression","concert_count_is_lower_bound","1",1656,176.44204421713,474.678506432458,0.244321804497849,,,,,,,,
+"regression_rpart_C","regression","station_line","5 | 올림픽공원",1188,155.730422620514,291.148046154581,0.039014400315264,,,,,,,,
+"regression_rpart_C","regression","station_line","8 | 몽촌토성",1188,91.3574318479269,127.476031947475,0.675974753569992,,,,,,,,
+"regression_rpart_C","regression","station_line","9 | 한성백제",1188,69.4550174293306,156.915876690634,0.170086949502357,,,,,,,,
+"regression_rpart_C","regression","station_line","9 | 올림픽공원",1188,281.700220652402,649.159827687413,0.262229622865366,,,,,,,,
+"regression_rpart_C","regression","is_concert_day_enhanced","0",1872,99.2291956661096,130.731850480003,0.640567925867292,,,,,,,,
+"regression_rpart_C","regression","is_concert_day_enhanced","1",2880,182.276298493975,463.193731816283,0.295525762725226,,,,,,,,
+"regression_rpart_C","regression","concert_count_is_lower_bound","0",3096,134.023002671572,306.199894347714,0.392975977224558,,,,,,,,
+"regression_rpart_C","regression","concert_count_is_lower_bound","1",1656,178.609648356534,466.004684847516,0.27168656335191,,,,,,,,
+"regression_rpart_B_rain","regression","station_line","5 | 올림픽공원",1188,155.730422620514,291.148046154581,0.039014400315264,,,,,,,,
+"regression_rpart_B_rain","regression","station_line","8 | 몽촌토성",1188,91.3574318479269,127.476031947475,0.675974753569992,,,,,,,,
+"regression_rpart_B_rain","regression","station_line","9 | 한성백제",1188,69.4550174293306,156.915876690634,0.170086949502357,,,,,,,,
+"regression_rpart_B_rain","regression","station_line","9 | 올림픽공원",1188,278.018524289518,656.398329354132,0.245684772556692,,,,,,,,
+"regression_rpart_B_rain","regression","is_concert_day_enhanced","0",1872,99.144356475128,130.675123742001,0.640879785377752,,,,,,,,
+"regression_rpart_B_rain","regression","is_concert_day_enhanced","1",2880,180.812744218424,467.393104795737,0.282694153570522,,,,,,,,
+"regression_rpart_B_rain","regression","concert_count_is_lower_bound","0",3096,133.76967488596,304.992394900526,0.39775413639191,,,,,,,,
+"regression_rpart_B_rain","regression","concert_count_is_lower_bound","1",1656,176.44204421713,474.678506432458,0.244321804497849,,,,,,,,
+"regression_rpart_C_rain","regression","station_line","5 | 올림픽공원",1188,155.730422620514,291.148046154581,0.039014400315264,,,,,,,,
+"regression_rpart_C_rain","regression","station_line","8 | 몽촌토성",1188,91.3574318479269,127.476031947475,0.675974753569992,,,,,,,,
+"regression_rpart_C_rain","regression","station_line","9 | 한성백제",1188,69.4550174293306,156.915876690634,0.170086949502357,,,,,,,,
+"regression_rpart_C_rain","regression","station_line","9 | 올림픽공원",1188,281.700220652402,649.159827687413,0.262229622865366,,,,,,,,
+"regression_rpart_C_rain","regression","is_concert_day_enhanced","0",1872,99.2291956661096,130.731850480003,0.640567925867292,,,,,,,,
+"regression_rpart_C_rain","regression","is_concert_day_enhanced","1",2880,182.276298493975,463.193731816283,0.295525762725226,,,,,,,,
+"regression_rpart_C_rain","regression","concert_count_is_lower_bound","0",3096,134.023002671572,306.199894347714,0.392975977224558,,,,,,,,
+"regression_rpart_C_rain","regression","concert_count_is_lower_bound","1",1656,178.609648356534,466.004684847516,0.27168656335191,,,,,,,,
+"classification_glm_binomial_A","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_glm_binomial_A","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_glm_binomial_A","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_glm_binomial_A","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_glm_binomial_A","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_glm_binomial_A","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_glm_binomial_A","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_glm_binomial_A","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_glm_binomial_B","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_glm_binomial_B","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_glm_binomial_B","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_glm_binomial_B","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_glm_binomial_B","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_glm_binomial_B","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_glm_binomial_B","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_glm_binomial_B","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_glm_binomial_C","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_glm_binomial_C","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_glm_binomial_C","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_glm_binomial_C","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_glm_binomial_C","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_glm_binomial_C","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_glm_binomial_C","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_glm_binomial_C","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_glm_binomial_B_rain","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_glm_binomial_B_rain","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_glm_binomial_B_rain","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_glm_binomial_B_rain","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_glm_binomial_B_rain","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_glm_binomial_B_rain","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_glm_binomial_B_rain","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_glm_binomial_B_rain","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_glm_binomial_C_rain","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_glm_binomial_C_rain","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_glm_binomial_C_rain","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_glm_binomial_C_rain","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_glm_binomial_C_rain","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_glm_binomial_C_rain","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_glm_binomial_C_rain","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_glm_binomial_C_rain","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_ranger_A","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_ranger_A","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_ranger_A","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_ranger_A","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_ranger_A","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_ranger_A","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_ranger_A","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_ranger_A","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_ranger_B","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_ranger_B","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_ranger_B","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_ranger_B","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_ranger_B","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_ranger_B","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_ranger_B","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_ranger_B","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_ranger_C","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_ranger_C","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_ranger_C","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_ranger_C","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_ranger_C","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_ranger_C","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_ranger_C","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_ranger_C","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_ranger_B_rain","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_ranger_B_rain","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_ranger_B_rain","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_ranger_B_rain","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_ranger_B_rain","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_ranger_B_rain","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_ranger_B_rain","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_ranger_B_rain","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_ranger_C_rain","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_ranger_C_rain","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_ranger_C_rain","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_ranger_C_rain","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_ranger_C_rain","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_ranger_C_rain","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_ranger_C_rain","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_ranger_C_rain","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_rpart_A","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_rpart_A","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_rpart_A","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_rpart_A","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_rpart_A","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_rpart_A","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_rpart_A","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_rpart_A","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_rpart_B","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_rpart_B","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_rpart_B","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_rpart_B","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_rpart_B","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_rpart_B","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_rpart_B","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_rpart_B","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_rpart_C","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_rpart_C","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_rpart_C","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_rpart_C","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_rpart_C","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_rpart_C","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_rpart_C","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_rpart_C","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_rpart_B_rain","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_rpart_B_rain","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_rpart_B_rain","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_rpart_B_rain","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_rpart_B_rain","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_rpart_B_rain","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_rpart_B_rain","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_rpart_B_rain","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"classification_rpart_C_rain","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_rpart_C_rain","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_rpart_C_rain","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_rpart_C_rain","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_rpart_C_rain","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_rpart_C_rain","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_rpart_C_rain","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_rpart_C_rain","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0
+"regression_GlobalMean_baseline","regression","station_line","5 | 올림픽공원",1188,176.132485651456,297.585597396379,-0.00395197061510477,,,,,,,,
+"regression_GlobalMean_baseline","regression","station_line","8 | 몽촌토성",1188,153.028758679843,228.023494378048,-0.0367665348784154,,,,,,,,
+"regression_GlobalMean_baseline","regression","station_line","9 | 한성백제",1188,193.087097259862,235.650304137779,-0.871693913441328,,,,,,,,
+"regression_GlobalMean_baseline","regression","station_line","9 | 올림픽공원",1188,347.819666858284,791.348451533711,-0.096360687880475,,,,,,,,
+"regression_GlobalMean_baseline","regression","is_concert_day_enhanced","0",1872,170.620771373312,219.623191145536,-0.0144027247585341,,,,,,,,
+"regression_GlobalMean_baseline","regression","is_concert_day_enhanced","1",2880,247.999552092743,554.844800394253,-0.0108409080371525,,,,,,,,
+"regression_GlobalMean_baseline","regression","concert_count_is_lower_bound","0",3096,205.636466845935,393.115591488735,-0.000544348370608239,,,,,,,,
+"regression_GlobalMean_baseline","regression","concert_count_is_lower_bound","1",1656,239.728437610463,548.634223742609,-0.00949354782057976,,,,,,,,
+"regression_StationWeekdayHourMean_baseline","regression","station_line","5 | 올림픽공원",1188,96.7820636579258,236.664392199006,0.365027436432667,,,,,,,,
+"regression_StationWeekdayHourMean_baseline","regression","station_line","8 | 몽촌토성",1188,60.3533365952906,122.908604407102,0.698778233101185,,,,,,,,
+"regression_StationWeekdayHourMean_baseline","regression","station_line","9 | 한성백제",1188,39.6496860366113,141.603462775476,0.324155838550764,,,,,,,,
+"regression_StationWeekdayHourMean_baseline","regression","station_line","9 | 올림픽공원",1188,210.761277457111,544.06373279667,0.481776032857969,,,,,,,,
+"regression_StationWeekdayHourMean_baseline","regression","is_concert_day_enhanced","0",1872,55.61541005291,107.926290040047,0.755032478122263,,,,,,,,
+"regression_StationWeekdayHourMean_baseline","regression","is_concert_day_enhanced","1",2880,131.962858511221,390.048447825923,0.50045240070601,,,,,,,,
+"regression_StationWeekdayHourMean_baseline","regression","concert_count_is_lower_bound","0",3096,88.8242379594626,254.605099734173,0.58030866570248,,,,,,,,
+"regression_StationWeekdayHourMean_baseline","regression","concert_count_is_lower_bound","1",1656,126.30751172033,395.679949131356,0.474919556788147,,,,,,,,
+"classification_MajorityClass_baseline","classification","station_line","5 | 올림픽공원",1188,,,,0.777777777777778,0,0,0,924,0,264,0
+"classification_MajorityClass_baseline","classification","station_line","8 | 몽촌토성",1188,,,,0.713804713804714,0,0,0,848,0,340,0
+"classification_MajorityClass_baseline","classification","station_line","9 | 한성백제",1188,,,,0.598484848484849,0,0,0,711,0,477,0
+"classification_MajorityClass_baseline","classification","station_line","9 | 올림픽공원",1188,,,,0.732323232323232,0,0,0,870,0,318,0
+"classification_MajorityClass_baseline","classification","is_concert_day_enhanced","0",1872,,,,0.719017094017094,0,0,0,1346,0,526,0
+"classification_MajorityClass_baseline","classification","is_concert_day_enhanced","1",2880,,,,0.696875,0,0,0,2007,0,873,0
+"classification_MajorityClass_baseline","classification","concert_count_is_lower_bound","0",3096,,,,0.709625322997416,0,0,0,2197,0,899,0
+"classification_MajorityClass_baseline","classification","concert_count_is_lower_bound","1",1656,,,,0.698067632850242,0,0,0,1156,0,500,0

@@ -1,0 +1,6 @@
+"stage","train_start","train_end","train_n","train_days","eval_start","eval_end","eval_n","eval_days","positive_rate","label_min_n","status"
+"tune","2025-01-01","2025-06-15",11592,161,"2025-06-16","2025-06-29",1008,14,"0.1984126984126984",21,"internal_parameter_development"
+"calibrate","2025-01-01","2025-06-29",12600,175,"2025-07-01","2025-07-30",2160,30,"0.14537037037037037",23,"internal_threshold_development"
+"august","2025-01-01","2025-07-30",14760,205,"2025-08-01","2025-08-31",2232,31,"0.10931899641577061",28,"exploratory_previously_seen_period"
+"september","2025-01-01","2025-08-31",16992,236,"2025-09-01","2025-09-29",1872,26,"0.29326923076923078",32,"exploratory_previously_seen_period"
+"q4","2025-01-01","2025-09-29",18864,262,"2025-10-01","2025-12-28",4752,66,"0.2986111111111111",34,"exploratory_previously_seen_period"

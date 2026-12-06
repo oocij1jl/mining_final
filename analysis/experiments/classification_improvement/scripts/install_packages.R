@@ -1,0 +1,13 @@
+args<-commandArgs(FALSE); script<-sub('^--file=','',args[grepl('^--file=',args)][1])
+out<-normalizePath(file.path(dirname(script),'..')); root<-normalizePath(file.path(out,'../../..'))
+lib<-file.path(out,'.Rlibrary');dir.create(lib,showWarnings=FALSE)
+.libPaths(c(lib,file.path(root,'analysis/.Rlibrary'),.libPaths()))
+needed<-c('dplyr','tidyr','ggplot2','rpart','ranger','Matrix','jsonlite','digest','xgboost','glmnet')
+missing<-needed[!vapply(needed,requireNamespace,logical(1),quietly=TRUE)]
+cat('Missing:',paste(missing,collapse=', '),'\n')
+if(length(missing))install.packages(missing,lib=lib,repos='https://cloud.r-project.org',dependencies=NA)
+status<-data.frame(package=needed,installed=vapply(needed,requireNamespace,logical(1),quietly=TRUE))
+status$version<-vapply(needed,function(p)if(requireNamespace(p,quietly=TRUE))as.character(packageVersion(p))else NA_character_,character(1))
+write.csv(status,file.path(out,'tables/package_status.csv'),row.names=FALSE)
+print(status)
+if(any(!status$installed))quit(status=1)

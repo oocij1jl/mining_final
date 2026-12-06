@@ -33,8 +33,8 @@ reports/           data_inventory · preprocessing_log · data_quality_report ·
 먼저 `reports/handoff.md` 를 읽을 것.
 
 ## 2차 품질 개선 (2026-12-06)
-- 권장 분석 준비 파일: `data/processed/exit_on_subway_ready.csv`(6~23시 공통), `data/processed/bus_monthly_ready.csv`
-- 개선 스크립트: `scripts/improve_data.py`, `scripts/validate_improved.py`
+- 권장 분석 준비 파일: `data/processed/exit_on_subway_ready_v2.csv`(6~23시 공통 + S-DoT 기상), `data/processed/bus_monthly_ready.csv`
+- 개선 스크립트: `scripts/improve_data.py`, `scripts/build_weather_enhanced.py`, `scripts/validate_improved.py`
 - 문서: `reports/handoff_v2.md`, `reports/feature_availability.md`
 
 ## 보안

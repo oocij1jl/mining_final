@@ -1,0 +1,112 @@
+{
+  "glm_A": {
+    "threshold": 0.23000000000000001,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "glm_B": {
+    "threshold": 0.37,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "glm_C": {
+    "threshold": 0.37,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "glmnet_A": {
+    "threshold": 0.20000000000000001,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "glmnet_B": {
+    "threshold": 0.37,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "glmnet_C": {
+    "threshold": 0.35999999999999999,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "ranger_A": {
+    "threshold": 0.26000000000000001,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "ranger_B": {
+    "threshold": 0.27000000000000002,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "ranger_C": {
+    "threshold": 0.25,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "rpart_A": {
+    "threshold": 0.25,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "rpart_B": {
+    "threshold": 0.28999999999999998,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "rpart_C": {
+    "threshold": 0.25,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "xgboost_A": {
+    "threshold": 0.28999999999999998,
+    "feasible": true,
+    "precision_floor": 0.34999999999999998
+  },
+  "xgboost_B": {
+    "threshold": 0.19,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "xgboost_C": {
+    "threshold": 0.19,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "rf_ablation_calendar_B": {
+    "threshold": 0.22,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "rf_ablation_reference_B": {
+    "threshold": 0.28999999999999998,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "rf_ablation_full_B": {
+    "threshold": 0.28999999999999998,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "rf_ablation_month_B": {
+    "threshold": 0.28999999999999998,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "rf_ablation_observed_B": {
+    "threshold": 0.28000000000000003,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "rf_ablation_weight3_B": {
+    "threshold": 0.27000000000000002,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  },
+  "rf_legacy_B": {
+    "threshold": 0.32000000000000001,
+    "feasible": false,
+    "precision_floor": 0.34999999999999998
+  }
+}
